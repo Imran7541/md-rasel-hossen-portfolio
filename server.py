@@ -30,7 +30,6 @@ class PortfolioHTTPRequestHandler(SimpleHTTPRequestHandler):
 def is_port_free(port):
     with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
         try:
-            s.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
             s.bind(('0.0.0.0', port))
             return True
         except OSError:
@@ -63,13 +62,13 @@ def run():
     httpd = HTTPServer(('0.0.0.0', port), PortfolioHTTPRequestHandler)
 
     url = f"http://localhost:{port}"
-    print("\n\x1b[32m===============================================================\x1b[0m")
-    print("\x1b[1m\x1b[32m  🚀 MD RASEL HOSSEN - PORTFOLIO LOCALHOST SERVER READY\x1b[0m")
-    print("\x1b[32m===============================================================\x1b[0m")
-    print(f"\n  \x1b[1m\x1b[36m👉 Local URL:\x1b[0m   \x1b[4m\x1b[36m${url}\x1b[0m")
-    print(f"  \x1b[90m📁 Serving:\x1b[0m     {ROOT_DIR}")
-    print(f"  \x1b[90m🐍 Engine:\x1b[0m      Python {sys.version.split()[0]} HTTP Server")
-    print("\n  \x1b[33mPress Ctrl+C to terminate the server.\x1b[0m\n")
+    print("\n\x1b[32m===============================================================\x1b[0m", flush=True)
+    print("\x1b[1m\x1b[32m  🚀 MD RASEL HOSSEN - PORTFOLIO LOCALHOST SERVER READY\x1b[0m", flush=True)
+    print("\x1b[32m===============================================================\x1b[0m", flush=True)
+    print(f"\n  \x1b[1m\x1b[36m👉 Local URL:\x1b[0m   \x1b[4m\x1b[36m{url}\x1b[0m", flush=True)
+    print(f"  \x1b[90m📁 Serving:\x1b[0m     {ROOT_DIR}", flush=True)
+    print(f"  \x1b[90m🐍 Engine:\x1b[0m      Python {sys.version.split()[0]} HTTP Server", flush=True)
+    print("\n  \x1b[33mPress Ctrl+C to terminate the server.\x1b[0m\n", flush=True)
 
     try:
         httpd.serve_forever()
