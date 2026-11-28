@@ -33,10 +33,12 @@
 - [x] Verify mobile responsiveness and cross-browser visual fidelity
 
 ### Phase 3: Quality Assurance & Verification (@verifier)
-- [ ] Verify accurate client data (Name, 2 phone numbers, email, village/upazila/district)
-- [ ] Verify academic degrees and GPA scores against spec
-- [ ] Verify professional certifications (NSDA Level-3, As-Sunnah, Darul Qirat)
-- [ ] Verify profile picture rendering and asset path integrity
-- [ ] Verify clipboard copy functionality and notifications
-- [ ] Verify print layout styling
-- [ ] Verify zero JavaScript console errors and clean markup validation
+- [x] Verify accurate client data (Name, 2 phone numbers, email, village/upazila/district)
+- [x] Verify academic degrees and GPA scores against spec
+- [x] Verify professional certifications (NSDA Level-3, As-Sunnah, Darul Qirat)
+- [x] Verify profile picture rendering and asset path integrity
+- [x] Verify clipboard copy functionality and notifications
+- [x] Verify print layout styling
+- [x] Verify zero JavaScript console errors and clean markup validation
+- [x] Automated headless CDP browser testing suite executed (`tests/verify_portfolio.js`)
+- [x] Mobile and desktop verification screenshots captured
