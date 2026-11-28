@@ -1,0 +1,1262 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MD Rasel Hossen | Aspiring Entrepreneur & Business Operations Specialist</title>
+  <meta name="description" content="Professional portfolio and interactive CV of MD Rasel Hossen — Honours student at Dhaka Govt Alia Madrasah, NSDA Level-3 Certified Computer Operator, and As-Sunnah Small Business Management certified professional.">
+  <meta name="keywords" content="MD Rasel Hossen, Business Operations, NSDA Level-3, Computer Operator, As-Sunnah Skill Development, Dhaka Govt Alia Madrasah, Cumilla, Nangalkot">
+  <meta name="author" content="MD Rasel Hossen">
+  
+  <!-- Open Graph / Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MD Rasel Hossen | Aspiring Entrepreneur & Business Operations Specialist">
+  <meta property="og:description" content="Personal portfolio and curriculum vitae of MD Rasel Hossen. Certified in NSDA Computer Operation Level-3 and Small Business Management.">
+  <meta property="og:image" content="assets/images/profile.jpg">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome 6.5.1 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#ecfdf5',
+              100: '#d1fae5',
+              200: '#a7f3d0',
+              300: '#6ee7b7',
+              400: '#34d399',
+              500: '#10b981',
+              600: '#059669',
+              700: '#047857',
+              800: '#065f46',
+              900: '#064e3b',
+              950: '#022c22',
+            },
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            heading: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300 font-sans antialiased selection:bg-brand-500 selection:text-white">
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="fixed top-5 right-5 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none" aria-live="polite"></div>
+
+  <!-- Header / Navigation Bar -->
+  <header class="sticky top-0 z-40 w-full backdrop-blur-md bg-white/85 dark:bg-slate-900/85 border-b border-slate-200/80 dark:border-slate-800/80 transition-colors duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Logo / Name & Status -->
+        <a href="#hero" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-600 to-teal-500 text-white font-heading font-extrabold flex items-center justify-center shadow-md shadow-brand-500/20 group-hover:scale-105 transition-transform">
+            RH
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="font-heading font-extrabold text-lg tracking-tight text-slate-900 dark:text-white">MD RASEL HOSSEN</span>
+              <span class="hidden sm:inline-flex items-center px-2 py-0.5 text-xs font-semibold rounded-full bg-brand-100 text-brand-800 dark:bg-brand-900/50 dark:text-brand-300 border border-brand-200 dark:border-brand-800">
+                <span class="w-1.5 h-1.5 rounded-full bg-brand-500 mr-1.5 animate-pulse"></span>
+                Available
+              </span>
+            </div>
+            <p class="text-xs text-slate-500 dark:text-slate-400 font-medium hidden md:block">Business Operations & IT Professional</p>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-8 font-medium text-sm text-slate-600 dark:text-slate-300">
+          <a href="#about" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">About</a>
+          <a href="#skills" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Skills</a>
+          <a href="#education" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Education</a>
+          <a href="#certifications" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Certifications</a>
+          <a href="#vision" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Vision</a>
+          <a href="#cv-preview" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">CV Preview</a>
+          <a href="#contact" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Contact</a>
+        </nav>
+
+        <!-- Right Side Utility Actions -->
+        <div class="flex items-center gap-3">
+          <!-- Theme Toggle Button -->
+          <button type="button" class="theme-toggle-btn p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300 transition-all focus:outline-none focus:ring-2 focus:ring-brand-500" aria-label="Toggle Dark / Light Theme" title="Toggle Theme">
+            <i class="theme-toggle-icon fa-solid fa-moon text-lg"></i>
+          </button>
+
+          <!-- Quick Print CV CTA -->
+          <button onclick="printCV()" type="button" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 text-sm font-semibold text-white bg-slate-900 hover:bg-slate-800 dark:bg-brand-600 dark:hover:bg-brand-500 rounded-xl shadow-sm transition-all hover:shadow-md focus:outline-none focus:ring-2 focus:ring-brand-500" title="Print or Save CV as PDF">
+            <i class="fa-solid fa-print"></i>
+            <span>Print CV</span>
+          </button>
+
+          <!-- Mobile Menu Hamburger Button -->
+          <button id="mobile-menu-btn" type="button" class="lg:hidden p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 transition-all" aria-expanded="false" aria-label="Open Navigation Menu">
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md px-4 pt-3 pb-6 space-y-2">
+      <a href="#about" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">About</a>
+      <a href="#skills" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Skills</a>
+      <a href="#education" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Education</a>
+      <a href="#certifications" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Certifications</a>
+      <a href="#vision" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Vision</a>
+      <a href="#cv-preview" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">CV Preview</a>
+      <a href="#contact" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Contact</a>
+      <div class="pt-4 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between">
+        <button onclick="printCV()" type="button" class="w-full flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-semibold bg-brand-600 text-white shadow-md">
+          <i class="fa-solid fa-print"></i>
+          <span>Print / Save CV PDF</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="relative overflow-hidden pt-12 pb-20 md:pt-20 md:pb-32">
+    <!-- Subtle Background Elements -->
+    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-brand-500/10 dark:bg-brand-500/15 rounded-full blur-3xl pointer-events-none -z-10"></div>
+    <div class="absolute top-1/2 right-10 w-72 h-72 bg-teal-500/10 dark:bg-teal-500/15 rounded-full blur-3xl pointer-events-none -z-10"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        
+        <!-- Left Column: Biography & Value Proposition -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <!-- Availability Pill -->
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/80 text-xs font-semibold text-slate-700 dark:text-slate-300">
+            <span class="w-2 h-2 rounded-full bg-brand-500 animate-ping"></span>
+            <span>Open for Business Operations & Administrative Roles</span>
+          </div>
+
+          <!-- Main Headline -->
+          <div class="space-y-2">
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-heading font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">
+              MD RASEL <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 to-teal-500 dark:from-brand-400 dark:to-teal-300">HOSSEN</span>
+            </h1>
+            <p class="text-xl sm:text-2xl font-heading font-semibold text-slate-700 dark:text-slate-200">
+              Aspiring Entrepreneur & Business Operations Specialist
+            </p>
+          </div>
+
+          <!-- Professional Tagline & Bio -->
+          <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+            Honours student at <strong class="text-slate-900 dark:text-white">Dhaka Govt Alia Madrasah</strong>, certified in <strong class="text-slate-900 dark:text-white">NSDA Computer Operation Level-3</strong>, and trained in <strong class="text-slate-900 dark:text-white">Small Business Management</strong> by As-Sunnah Skill Development Institute. Dedicated to driving enterprise efficiency, disciplined accounting, and ethical operations.
+          </p>
+
+          <!-- Action Buttons -->
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+            <a href="#cv-preview" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl font-semibold text-white bg-gradient-to-r from-brand-600 to-teal-600 hover:from-brand-500 hover:to-teal-500 shadow-lg shadow-brand-500/25 hover:shadow-brand-500/40 hover:-translate-y-0.5 transition-all focus:ring-2 focus:ring-brand-500">
+              <i class="fa-solid fa-file-lines"></i>
+              <span>View & Print CV</span>
+            </a>
+
+            <a href="#contact" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl font-semibold text-slate-800 dark:text-slate-100 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700/80 shadow-sm hover:shadow hover:-translate-y-0.5 transition-all">
+              <i class="fa-regular fa-paper-plane"></i>
+              <span>Contact Me</span>
+            </a>
+
+            <a href="tel:01765338338" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl font-semibold text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 transition-colors">
+              <i class="fa-solid fa-phone"></i>
+              <span>01765338338</span>
+            </a>
+          </div>
+
+          <!-- Key Metrics Grid -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 pt-6 border-t border-slate-200 dark:border-slate-800">
+            <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 text-center shadow-sm">
+              <div class="text-2xl font-heading font-extrabold text-brand-600 dark:text-brand-400">5.00</div>
+              <div class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider mt-1">GPA (Dakhil Golden)</div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 text-center shadow-sm">
+              <div class="text-2xl font-heading font-extrabold text-teal-600 dark:text-teal-400">4.71</div>
+              <div class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider mt-1">GPA (Alim Exam)</div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 text-center shadow-sm">
+              <div class="text-2xl font-heading font-extrabold text-brand-600 dark:text-brand-400">Level-3</div>
+              <div class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider mt-1">NSDA Certified</div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 text-center shadow-sm">
+              <div class="text-2xl font-heading font-extrabold text-teal-600 dark:text-teal-400">Business</div>
+              <div class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider mt-1">As-Sunnah Trained</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Client Portrait & Interactive Visual Card -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-full max-w-sm sm:max-w-md">
+            <!-- Glow background -->
+            <div class="absolute -inset-1.5 bg-gradient-to-r from-brand-500 to-teal-500 rounded-3xl blur-xl opacity-30 group-hover:opacity-100 transition duration-1000 group-hover:duration-200 animate-tilt"></div>
+            
+            <div class="relative rounded-3xl overflow-hidden bg-white dark:bg-slate-900 border-2 border-slate-200/80 dark:border-slate-800 shadow-2xl p-3">
+              <div class="aspect-[3/4] rounded-2xl overflow-hidden relative group">
+                <img src="assets/images/profile.jpg" alt="MD Rasel Hossen - Professional Portrait" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" loading="eager">
+                
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent opacity-80"></div>
+                
+                <div class="absolute bottom-4 left-4 right-4 text-white">
+                  <p class="text-xs uppercase tracking-widest font-semibold text-brand-300">Dhaka Govt Alia Madrasah</p>
+                  <h3 class="text-xl font-heading font-bold">MD Rasel Hossen</h3>
+                  <p class="text-xs text-slate-200">Honours in Al-Hadith & Islamic Studies</p>
+                </div>
+              </div>
+
+              <!-- Floating Badges on Card -->
+              <div class="mt-3 grid grid-cols-2 gap-2 text-xs font-medium">
+                <div class="flex items-center gap-2 p-2 rounded-xl bg-slate-100 dark:bg-slate-800/80 text-slate-700 dark:text-slate-200">
+                  <i class="fa-solid fa-certificate text-brand-500"></i>
+                  <span>NSDA Level-3 Certified</span>
+                </div>
+                <div class="flex items-center gap-2 p-2 rounded-xl bg-slate-100 dark:bg-slate-800/80 text-slate-700 dark:text-slate-200">
+                  <i class="fa-solid fa-briefcase text-teal-500"></i>
+                  <span>Business Operations</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="py-20 bg-white dark:bg-slate-900/60 border-y border-slate-200/80 dark:border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Eyebrow & Title -->
+      <div class="text-center max-w-3xl mx-auto space-y-3 mb-16">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-600 dark:text-brand-400 bg-brand-50 dark:bg-brand-950/60 px-3 py-1 rounded-full border border-brand-200 dark:border-brand-800">
+          My Journey & Background
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight">
+          Grounded in Ethics, Driven by Operational Discipline
+        </h2>
+        <p class="text-slate-600 dark:text-slate-300 text-base sm:text-lg">
+          From rural roots in Cumilla to academic honors in Dhaka, combining strong personal values with modern computing and enterprise management.
+        </p>
+      </div>
+
+      <!-- Narrative Story Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <!-- Story Column -->
+        <div class="lg:col-span-7 space-y-6 text-slate-600 dark:text-slate-300 leading-relaxed text-base">
+          <p>
+            I was born and raised in <strong class="text-slate-900 dark:text-white">Korpati, Nangalkot, Cumilla</strong>. Early on, I was taught that steadfast honesty, humility, and rigorous discipline form the foundation of any enduring enterprise. This philosophy has shaped every step of my academic and vocational journey.
+          </p>
+          <p>
+            My academic progression began with distinction at <strong class="text-slate-900 dark:text-white">Baytush Sharaf Adarsha Kamil Madrasah</strong> (PSC GPA 4.56), followed by standout achievements at <strong class="text-slate-900 dark:text-white">Abeda Noor Fazil Madrasah</strong> where I earned a <strong class="text-slate-900 dark:text-white">Golden GPA 5.00 in Dakhil</strong> and <strong class="text-slate-900 dark:text-white">GPA 4.71 in Alim</strong>. Today, I am pursuing my undergraduate Honours in Al-Hadith & Islamic Studies at the historic <strong class="text-slate-900 dark:text-white">Dhaka Govt Alia Madrasah</strong>.
+          </p>
+          <p>
+            Recognizing the demands of today's business landscape, I coupled my moral studies with rigorous technical training. I achieved national certification as an <strong class="text-slate-900 dark:text-white">NSDA Level-3 Computer Operator</strong>, mastered spreadsheet modeling and office automation, and completed professional <strong class="text-slate-900 dark:text-white">Small Business Management</strong> certification under the <strong class="text-slate-900 dark:text-white">As-Sunnah Skill Development Institute</strong>.
+          </p>
+          <p class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border-l-4 border-brand-500 text-slate-700 dark:text-slate-200 font-medium italic">
+            "My mission is to integrate ethical transparency with modern corporate efficiency—bringing precision to bookkeeping, clarity to operations, and high accountability to team goals."
+          </p>
+        </div>
+
+        <!-- 4 Core Pillars Grid -->
+        <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-800 space-y-3">
+            <div class="w-10 h-10 rounded-xl bg-brand-100 dark:bg-brand-900/50 text-brand-600 dark:text-brand-400 flex items-center justify-center text-lg">
+              <i class="fa-solid fa-scale-balanced"></i>
+            </div>
+            <h4 class="font-heading font-bold text-slate-900 dark:text-white">High Integrity</h4>
+            <p class="text-xs text-slate-500 dark:text-slate-400">Moral clarity, complete transparency in cash handling, and trustworthy record-keeping.</p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-800 space-y-3">
+            <div class="w-10 h-10 rounded-xl bg-teal-100 dark:bg-teal-900/50 text-teal-600 dark:text-teal-400 flex items-center justify-center text-lg">
+              <i class="fa-solid fa-desktop"></i>
+            </div>
+            <h4 class="font-heading font-bold text-slate-900 dark:text-white">NSDA Level-3 IT</h4>
+            <p class="text-xs text-slate-500 dark:text-slate-400">Advanced MS Office, spreadsheet data modeling, bilingual typing, and database precision.</p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-800 space-y-3">
+            <div class="w-10 h-10 rounded-xl bg-brand-100 dark:bg-brand-900/50 text-brand-600 dark:text-brand-400 flex items-center justify-center text-lg">
+              <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <h4 class="font-heading font-bold text-slate-900 dark:text-white">Business Acumen</h4>
+            <p class="text-xs text-slate-500 dark:text-slate-400">Trained in cash flow, expense monitoring, inventory controls, and commercial ethics.</p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-800 space-y-3">
+            <div class="w-10 h-10 rounded-xl bg-teal-100 dark:bg-teal-900/50 text-teal-600 dark:text-teal-400 flex items-center justify-center text-lg">
+              <i class="fa-solid fa-user-tie"></i>
+            </div>
+            <h4 class="font-heading font-bold text-slate-900 dark:text-white">Leadership</h4>
+            <p class="text-xs text-slate-500 dark:text-slate-400">Classroom teaching, Quran recitation pedagogy, active listening, and punctuality.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Core Competencies & Skills Section -->
+  <section id="skills" class="py-20 bg-slate-50 dark:bg-slate-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Eyebrow & Title -->
+      <div class="text-center max-w-3xl mx-auto space-y-3 mb-16">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-600 dark:text-brand-400 bg-brand-50 dark:bg-brand-950/60 px-3 py-1 rounded-full border border-brand-200 dark:border-brand-800">
+          Professional Expertise
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight">
+          Core Competencies & Skill Matrix
+        </h2>
+        <p class="text-slate-600 dark:text-slate-300 text-base sm:text-lg">
+          A balanced profile combining certified technical proficiency, business operations, and organizational leadership.
+        </p>
+      </div>
+
+      <!-- 3 Pillars Cards Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- Pillar 1: IT & Computing -->
+        <div class="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-8 shadow-sm hover:shadow-md transition-shadow space-y-6">
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-brand-100 dark:bg-brand-900/40 text-brand-600 dark:text-brand-400 flex items-center justify-center text-xl">
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-brand-600 dark:text-brand-400">NSDA Standard</span>
+              <h3 class="font-heading font-bold text-xl text-slate-900 dark:text-white">IT & Computing</h3>
+            </div>
+          </div>
+
+          <p class="text-sm text-slate-600 dark:text-slate-400">
+            Certified Level-3 Computer Operator under the National Skills Development Authority (NSDA), PMO Bangladesh.
+          </p>
+
+          <ul class="space-y-3.5 text-sm text-slate-700 dark:text-slate-300">
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-circle-check text-brand-500 mt-1"></i>
+              <span><strong>MS Excel:</strong> Formulas, spreadsheets, financial entries, pivot analysis</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-circle-check text-brand-500 mt-1"></i>
+              <span><strong>MS Word:</strong> Advanced formatting, formal contracts, official reporting</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-circle-check text-brand-500 mt-1"></i>
+              <span><strong>MS PowerPoint:</strong> Clean business decks and meeting presentations</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-circle-check text-brand-500 mt-1"></i>
+              <span><strong>Bilingual Typing:</strong> Rapid English and Bangla (Unicode & Bijoy)</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-circle-check text-brand-500 mt-1"></i>
+              <span><strong>Data Management:</strong> Database input, archiving, backup, and cyber safety</span>
+            </li>
+          </ul>
+
+          <div class="pt-4 border-t border-slate-100 dark:border-slate-800">
+            <span class="inline-block px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-xs font-semibold text-slate-600 dark:text-slate-300">
+              NSDA Level-3 Certified
+            </span>
+          </div>
+        </div>
+
+        <!-- Pillar 2: Business Management & Accounts -->
+        <div class="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-8 shadow-sm hover:shadow-md transition-shadow space-y-6">
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-teal-100 dark:bg-teal-900/40 text-teal-600 dark:text-teal-400 flex items-center justify-center text-xl">
+              <i class="fa-solid fa-chart-pie"></i>
+            </div>
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-teal-600 dark:text-teal-400">As-Sunnah SDI</span>
+              <h3 class="font-heading font-bold text-xl text-slate-900 dark:text-white">Business Operations</h3>
+            </div>
+          </div>
+
+          <p class="text-sm text-slate-600 dark:text-slate-400">
+            Structured training from As-Sunnah Skill Development Institute covering small enterprise execution and bookkeeping.
+          </p>
+
+          <ul class="space-y-3.5 text-sm text-slate-700 dark:text-slate-300">
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-circle-check text-teal-500 mt-1"></i>
+              <span><strong>Bookkeeping:</strong> Daily cash inflow/outflow, voucher audits, ledger balances</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-circle-check text-teal-500 mt-1"></i>
+              <span><strong>Operations Support:</strong> Office documentation, procurement, and asset logging</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-circle-check text-teal-500 mt-1"></i>
+              <span><strong>Inventory Control:</strong> Stock monitoring, requisition orders, and vendor checks</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-circle-check text-teal-500 mt-1"></i>
+              <span><strong>Business Planning:</strong> Feasibility analysis, margin calculations, cost optimization</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-circle-check text-teal-500 mt-1"></i>
+              <span><strong>Enterprise Ethics:</strong> Truthful representation, customer satisfaction, halal commerce</span>
+            </li>
+          </ul>
+
+          <div class="pt-4 border-t border-slate-100 dark:border-slate-800">
+            <span class="inline-block px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-xs font-semibold text-slate-600 dark:text-slate-300">
+              Certified Small Business Manager
+            </span>
+          </div>
+        </div>
+
+        <!-- Pillar 3: Leadership & Communication -->
+        <div class="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-8 shadow-sm hover:shadow-md transition-shadow space-y-6">
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-brand-100 dark:bg-brand-900/40 text-brand-600 dark:text-brand-400 flex items-center justify-center text-xl">
+              <i class="fa-solid fa-users-gear"></i>
+            </div>
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-brand-600 dark:text-brand-400">Interpersonal</span>
+              <h3 class="font-heading font-bold text-xl text-slate-900 dark:text-white">Leadership & Ethics</h3>
+            </div>
+          </div>
+
+          <p class="text-sm text-slate-600 dark:text-slate-400">
+            Pedagogical experience through Darul Qirat Fultoli Trust teaching appointment and community engagement.
+          </p>
+
+          <ul class="space-y-3.5 text-sm text-slate-700 dark:text-slate-300">
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-circle-check text-brand-500 mt-1"></i>
+              <span><strong>Pedagogy & Teaching:</strong> Appointed instructor for Quranic recitation (Ramadan 2026)</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-circle-check text-brand-500 mt-1"></i>
+              <span><strong>Clear Communication:</strong> Concise written reports and articulate verbal delivery</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-circle-check text-brand-500 mt-1"></i>
+              <span><strong>Process Reliability:</strong> High punctuality, strict confidentiality, and meeting deadlines</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-circle-check text-brand-500 mt-1"></i>
+              <span><strong>Team Coordination:</strong> Facilitating group projects with mutual respect and alignment</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i class="fa-solid fa-circle-check text-brand-500 mt-1"></i>
+              <span><strong>Adaptive Learner:</strong> Fast uptake of modern software tools and organizational protocols</span>
+            </li>
+          </ul>
+
+          <div class="pt-4 border-t border-slate-100 dark:border-slate-800">
+            <span class="inline-block px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-xs font-semibold text-slate-600 dark:text-slate-300">
+              Certified Instructor (Darul Qirat)
+            </span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Education Timeline Section -->
+  <section id="education" class="py-20 bg-white dark:bg-slate-900/60 border-y border-slate-200/80 dark:border-slate-800/80">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Eyebrow & Title -->
+      <div class="text-center max-w-3xl mx-auto space-y-3 mb-16">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-600 dark:text-brand-400 bg-brand-50 dark:bg-brand-950/60 px-3 py-1 rounded-full border border-brand-200 dark:border-brand-800">
+          Academic Track Record
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight">
+          Education & Academic Milestones
+        </h2>
+        <p class="text-slate-600 dark:text-slate-300 text-base sm:text-lg">
+          A continuous record of academic dedication from primary school to undergraduate studies.
+        </p>
+      </div>
+
+      <!-- Vertical Timeline -->
+      <div class="relative pl-6 sm:pl-10 space-y-8">
+        
+        <!-- Timeline Item 1: Honours -->
+        <div class="relative timeline-item pl-8 sm:pl-10 pb-8">
+          <div class="absolute -left-5 sm:-left-6 top-1 w-10 h-10 rounded-full bg-brand-600 text-white flex items-center justify-center font-bold text-sm shadow-md ring-4 ring-white dark:ring-slate-900">
+            <i class="fa-solid fa-graduation-cap text-base"></i>
+          </div>
+          <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/50 transition-colors">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <span class="px-2.5 py-1 text-xs font-bold rounded-lg bg-brand-100 text-brand-800 dark:bg-brand-950/80 dark:text-brand-300">
+                Current Program (Ongoing)
+              </span>
+              <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">
+                <i class="fa-regular fa-clock mr-1"></i>Present
+              </span>
+            </div>
+            <h3 class="text-xl font-heading font-bold text-slate-900 dark:text-white">
+              Honours (Undergraduate) in Al-Hadith & Islamic Studies
+            </h3>
+            <p class="text-base font-semibold text-brand-700 dark:text-brand-400 mt-1">
+              Dhaka Govt Alia Madrasah
+            </p>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-2">
+              Deep study of classical Hadith methodology, jurisprudence, moral ethics, Arabic literature, and critical textual evaluation.
+            </p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 2: Alim (HSC) -->
+        <div class="relative timeline-item pl-8 sm:pl-10 pb-8">
+          <div class="absolute -left-5 sm:-left-6 top-1 w-10 h-10 rounded-full bg-teal-600 text-white flex items-center justify-center font-bold text-sm shadow-md ring-4 ring-white dark:ring-slate-900">
+            <i class="fa-solid fa-award text-base"></i>
+          </div>
+          <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-800 hover:border-teal-500/50 transition-colors">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <span class="px-2.5 py-1 text-xs font-bold rounded-lg bg-teal-100 text-teal-800 dark:bg-teal-950/80 dark:text-teal-300">
+                Result: GPA 4.71 / 5.00
+              </span>
+              <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">
+                Passing Year: 2025
+              </span>
+            </div>
+            <h3 class="text-xl font-heading font-bold text-slate-900 dark:text-white">
+              Alim (HSC Equivalent)
+            </h3>
+            <p class="text-base font-semibold text-teal-700 dark:text-teal-400 mt-1">
+              Abeda Noor Fazil Madrasah
+            </p>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-2">
+              Achieved high marks across Arabic, Islamic studies, and general academic subjects, demonstrating exceptional dedication.
+            </p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 3: Dakhil (SSC) -->
+        <div class="relative timeline-item pl-8 sm:pl-10 pb-8">
+          <div class="absolute -left-5 sm:-left-6 top-1 w-10 h-10 rounded-full bg-brand-600 text-white flex items-center justify-center font-bold text-sm shadow-md ring-4 ring-white dark:ring-slate-900">
+            <i class="fa-solid fa-star text-base"></i>
+          </div>
+          <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/50 transition-colors">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <span class="px-2.5 py-1 text-xs font-bold rounded-lg bg-amber-100 text-amber-800 dark:bg-amber-950/80 dark:text-amber-300 flex items-center gap-1">
+                <i class="fa-solid fa-crown text-amber-500"></i>
+                <span>Golden GPA 5.00 / 5.00</span>
+              </span>
+              <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">
+                Passing Year: 2023
+              </span>
+            </div>
+            <h3 class="text-xl font-heading font-bold text-slate-900 dark:text-white">
+              Dakhil (SSC Equivalent)
+            </h3>
+            <p class="text-base font-semibold text-brand-700 dark:text-brand-400 mt-1">
+              Abeda Noor Fazil Madrasah
+            </p>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-2">
+              Secured the highest possible academic score (Golden GPA 5.00), demonstrating exceptional mastery across the secondary curriculum.
+            </p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 4: JDC -->
+        <div class="relative timeline-item pl-8 sm:pl-10 pb-8">
+          <div class="absolute -left-5 sm:-left-6 top-1 w-10 h-10 rounded-full bg-slate-600 text-white flex items-center justify-center font-bold text-sm shadow-md ring-4 ring-white dark:ring-slate-900">
+            <i class="fa-solid fa-book-open text-base"></i>
+          </div>
+          <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-800 hover:border-slate-400 transition-colors">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <span class="px-2.5 py-1 text-xs font-bold rounded-lg bg-slate-200 text-slate-800 dark:bg-slate-700 dark:text-slate-200">
+                Status: Passed
+              </span>
+              <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">
+                Passing Year: 2020
+              </span>
+            </div>
+            <h3 class="text-xl font-heading font-bold text-slate-900 dark:text-white">
+              JDC (Junior Dakhil Certificate)
+            </h3>
+            <p class="text-base font-semibold text-slate-700 dark:text-slate-300 mt-1">
+              Abeda Noor Fazil Madrasah
+            </p>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-2">
+              Completed junior secondary education with a solid foundation in languages, mathematics, and ethics.
+            </p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 5: PSC -->
+        <div class="relative timeline-item pl-8 sm:pl-10">
+          <div class="absolute -left-5 sm:-left-6 top-1 w-10 h-10 rounded-full bg-brand-700 text-white flex items-center justify-center font-bold text-sm shadow-md ring-4 ring-white dark:ring-slate-900">
+            <i class="fa-solid fa-school text-base"></i>
+          </div>
+          <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/50 transition-colors">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <span class="px-2.5 py-1 text-xs font-bold rounded-lg bg-brand-100 text-brand-800 dark:bg-brand-950/80 dark:text-brand-300">
+                Result: GPA 4.56 / 5.00
+              </span>
+              <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">
+                Passing Year: 2018
+              </span>
+            </div>
+            <h3 class="text-xl font-heading font-bold text-slate-900 dark:text-white">
+              PSC (Primary Samaponi Certificate)
+            </h3>
+            <p class="text-base font-semibold text-brand-700 dark:text-brand-400 mt-1">
+              Baytush Sharaf Adarsha Kamil Madrasah
+            </p>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-2">
+              Outstanding primary school completion with GPA 4.56, initiating a sustained habit of high academic achievement.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Professional Certifications & Training Section -->
+  <section id="certifications" class="py-20 bg-slate-50 dark:bg-slate-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Eyebrow & Title -->
+      <div class="text-center max-w-3xl mx-auto space-y-3 mb-16">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-600 dark:text-brand-400 bg-brand-50 dark:bg-brand-950/60 px-3 py-1 rounded-full border border-brand-200 dark:border-brand-800">
+          Recognized Credentials
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight">
+          Professional Certifications & Training
+        </h2>
+        <p class="text-slate-600 dark:text-slate-300 text-base sm:text-lg">
+          Official national and institutional credentials validating technical competence, business readiness, and leadership.
+        </p>
+      </div>
+
+      <!-- Cards Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        
+        <!-- Cert 1: NSDA Level-3 -->
+        <div class="p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:shadow-md transition-all space-y-4">
+          <div class="flex items-start justify-between gap-4">
+            <div class="w-14 h-14 rounded-2xl bg-brand-100 dark:bg-brand-900/40 text-brand-600 dark:text-brand-400 flex items-center justify-center text-2xl shrink-0">
+              <i class="fa-solid fa-id-card-clip"></i>
+            </div>
+            <span class="px-3 py-1 text-xs font-bold rounded-full bg-brand-100 text-brand-800 dark:bg-brand-950 dark:text-brand-300 border border-brand-200 dark:border-brand-800">
+              National Standard
+            </span>
+          </div>
+          <div>
+            <h3 class="text-xl font-heading font-bold text-slate-900 dark:text-white">
+              National Skills Standard Certificate - Computer Operation Level-3
+            </h3>
+            <p class="text-sm font-semibold text-brand-700 dark:text-brand-400 mt-1">
+              National Skills Development Authority (NSDA), Prime Minister's Office, Bangladesh
+            </p>
+          </div>
+          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            Standardized qualification confirming competency in professional document composition, spreadsheet formulas, database maintenance, OS handling, and office workflow automation.
+          </p>
+          <div class="flex flex-wrap gap-2 pt-2">
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">MS Office</span>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">Data Modeling</span>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">Database Management</span>
+          </div>
+        </div>
+
+        <!-- Cert 2: Small Business Management -->
+        <div class="p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:shadow-md transition-all space-y-4">
+          <div class="flex items-start justify-between gap-4">
+            <div class="w-14 h-14 rounded-2xl bg-teal-100 dark:bg-teal-900/40 text-teal-600 dark:text-teal-400 flex items-center justify-center text-2xl shrink-0">
+              <i class="fa-solid fa-briefcase"></i>
+            </div>
+            <span class="px-3 py-1 text-xs font-bold rounded-full bg-teal-100 text-teal-800 dark:bg-teal-950 dark:text-teal-300 border border-teal-200 dark:border-teal-800">
+              Professional Training
+            </span>
+          </div>
+          <div>
+            <h3 class="text-xl font-heading font-bold text-slate-900 dark:text-white">
+              Small Business Management Certification
+            </h3>
+            <p class="text-sm font-semibold text-teal-700 dark:text-teal-400 mt-1">
+              As-Sunnah Skill Development Institute
+            </p>
+          </div>
+          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            Practical enterprise curriculum covering business strategy, cash flow management, inventory controls, customer relationship building, and Islamic commercial contracts.
+          </p>
+          <div class="flex flex-wrap gap-2 pt-2">
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">Enterprise Management</span>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">Cash Flow</span>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">Bookkeeping</span>
+          </div>
+        </div>
+
+        <!-- Cert 3: Darul Qirat Course -->
+        <div class="p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:shadow-md transition-all space-y-4">
+          <div class="flex items-start justify-between gap-4">
+            <div class="w-14 h-14 rounded-2xl bg-brand-100 dark:bg-brand-900/40 text-brand-600 dark:text-brand-400 flex items-center justify-center text-2xl shrink-0">
+              <i class="fa-solid fa-book-quran"></i>
+            </div>
+            <span class="px-3 py-1 text-xs font-bold rounded-full bg-brand-100 text-brand-800 dark:bg-brand-950 dark:text-brand-300 border border-brand-200 dark:border-brand-800">
+              Year: 2025
+            </span>
+          </div>
+          <div>
+            <h3 class="text-xl font-heading font-bold text-slate-900 dark:text-white">
+              Darul Qirat Intensive Quranic Recitation & Tajweed (6-Month Course)
+            </h3>
+            <p class="text-sm font-semibold text-brand-700 dark:text-brand-400 mt-1">
+              Darul Qirat Majidiya Fultoli Trust
+            </p>
+          </div>
+          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            Completed comprehensive theoretical and practical recitation discipline under traditional sanad frameworks, instilling supreme phonetic accuracy and vocal mastery.
+          </p>
+          <div class="flex flex-wrap gap-2 pt-2">
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">Tajweed</span>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">Phonetics</span>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">Moral Discipline</span>
+          </div>
+        </div>
+
+        <!-- Cert 4: Teacher Appointment -->
+        <div class="p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:shadow-md transition-all space-y-4">
+          <div class="flex items-start justify-between gap-4">
+            <div class="w-14 h-14 rounded-2xl bg-teal-100 dark:bg-teal-900/40 text-teal-600 dark:text-teal-400 flex items-center justify-center text-2xl shrink-0">
+              <i class="fa-solid fa-chalkboard-user"></i>
+            </div>
+            <span class="px-3 py-1 text-xs font-bold rounded-full bg-teal-100 text-teal-800 dark:bg-teal-950 dark:text-teal-300 border border-teal-200 dark:border-teal-800">
+              Ramadan 2026
+            </span>
+          </div>
+          <div>
+            <h3 class="text-xl font-heading font-bold text-slate-900 dark:text-white">
+              Certified Instructor / Teacher Appointment
+            </h3>
+            <p class="text-sm font-semibold text-teal-700 dark:text-teal-400 mt-1">
+              Darul Qirat Majidiya Fultoli Trust
+            </p>
+          </div>
+          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            Official appointment to instruct students during Ramadan 2026, overseeing student progression, recitation evaluation, classroom order, and moral guidance.
+          </p>
+          <div class="flex flex-wrap gap-2 pt-2">
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">Pedagogy</span>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">Classroom Leadership</span>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">Mentorship</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Career Vision & Entrepreneurial Goals Section -->
+  <section id="vision" class="py-20 bg-white dark:bg-slate-900/60 border-y border-slate-200/80 dark:border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Eyebrow & Title -->
+      <div class="text-center max-w-3xl mx-auto space-y-3 mb-16">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-600 dark:text-brand-400 bg-brand-50 dark:bg-brand-950/60 px-3 py-1 rounded-full border border-brand-200 dark:border-brand-800">
+          Strategic Trajectory
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight">
+          Career Vision & Entrepreneurial Ambition
+        </h2>
+        <p class="text-slate-600 dark:text-slate-300 text-base sm:text-lg">
+          A phased, disciplined roadmap from corporate operational immersion to building ethical enterprises.
+        </p>
+      </div>
+
+      <!-- Two Phase Roadmap -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+        
+        <!-- Phase 1 -->
+        <div class="relative p-8 rounded-3xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-800 flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-brand-100 dark:bg-brand-950 text-brand-800 dark:text-brand-300 text-xs font-bold uppercase tracking-wider">
+              <span>Phase 1 (Immediate Target)</span>
+            </div>
+            <h3 class="text-2xl font-heading font-bold text-slate-900 dark:text-white">
+              Corporate Immersion & Operational Mastery
+            </h3>
+            <p class="text-slate-600 dark:text-slate-300 leading-relaxed text-sm">
+              Secure an active position within a dynamic corporate or growing SME environment in Dhaka. Focus on:
+            </p>
+            <ul class="space-y-2.5 text-sm text-slate-700 dark:text-slate-300">
+              <li class="flex items-center gap-2.5">
+                <i class="fa-solid fa-arrow-right text-brand-500 text-xs"></i>
+                <span>Executive office administration & multi-department communication</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i class="fa-solid fa-arrow-right text-brand-500 text-xs"></i>
+                <span>Bookkeeping, invoice verification, and financial spreadsheet modeling</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i class="fa-solid fa-arrow-right text-brand-500 text-xs"></i>
+                <span>Supply chain tracking, vendor relationships, and inventory audits</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i class="fa-solid fa-arrow-right text-brand-500 text-xs"></i>
+                <span>Mastering modern ERP workflows, reporting tools, and client coordination</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-8 pt-4 border-t border-slate-200 dark:border-slate-700/80 text-xs text-slate-500 dark:text-slate-400">
+            Goal: Deliver immediate operational value while building real-world corporate muscle.
+          </div>
+        </div>
+
+        <!-- Phase 2 -->
+        <div class="relative p-8 rounded-3xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-800 flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-teal-100 dark:bg-teal-950 text-teal-800 dark:text-teal-300 text-xs font-bold uppercase tracking-wider">
+              <span>Phase 2 (Long-Term Vision)</span>
+            </div>
+            <h3 class="text-2xl font-heading font-bold text-slate-900 dark:text-white">
+              Building Ethical Commercial Enterprises
+            </h3>
+            <p class="text-slate-600 dark:text-slate-300 leading-relaxed text-sm">
+              Translate operational expertise, Islamic commercial principles, and modern computing into sustainable businesses in Bangladesh:
+            </p>
+            <ul class="space-y-2.5 text-sm text-slate-700 dark:text-slate-300">
+              <li class="flex items-center gap-2.5">
+                <i class="fa-solid fa-arrow-right text-teal-500 text-xs"></i>
+                <span>Establishing value-driven SME businesses with transparent accounting</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i class="fa-solid fa-arrow-right text-teal-500 text-xs"></i>
+                <span>Creating dignified, fair employment opportunities for energetic youth</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i class="fa-solid fa-arrow-right text-teal-500 text-xs"></i>
+                <span>Deploying computerized inventory, cash flow, and logistics systems</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i class="fa-solid fa-arrow-right text-teal-500 text-xs"></i>
+                <span>Practicing zero-deception, halal customer service, and community uplift</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-8 pt-4 border-t border-slate-200 dark:border-slate-700/80 text-xs text-slate-500 dark:text-slate-400">
+            Goal: Build self-sustaining, ethical commercial ventures that empower society.
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Philosophy Quote Box -->
+      <div class="mt-12 p-8 rounded-3xl bg-gradient-to-r from-brand-900 to-teal-950 text-white text-center space-y-4 shadow-xl">
+        <i class="fa-solid fa-quote-left text-3xl text-brand-400 opacity-60"></i>
+        <p class="text-lg sm:text-xl font-heading font-medium max-w-3xl mx-auto leading-relaxed">
+          "True success is not merely generating revenue; it is conducting commerce with immaculate honesty, treating employees with dignity, and utilizing computing tools to maximize precision and accountability."
+        </p>
+        <p class="text-xs uppercase tracking-widest font-semibold text-brand-300">
+          — MD Rasel Hossen
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Interactive CV Preview & Printable Layout Section -->
+  <section id="cv-preview" class="py-20 bg-slate-100 dark:bg-slate-950">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Controls Bar (Hidden during Print) -->
+      <div class="no-print flex flex-wrap items-center justify-between gap-4 mb-8 bg-white dark:bg-slate-900 p-6 rounded-2xl border border-slate-200/80 dark:border-slate-800 shadow-sm">
+        <div>
+          <h2 class="text-2xl font-heading font-extrabold text-slate-900 dark:text-white">Curriculum Vitae (CV)</h2>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Review the executive summary below or print directly to clean A4 format.</p>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <button onclick="copyFullCV()" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors" title="Copy full text of CV">
+            <i class="fa-regular fa-copy"></i>
+            <span>Copy CV Text</span>
+          </button>
+
+          <button onclick="printCV()" type="button" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold text-white bg-brand-600 hover:bg-brand-500 shadow-md shadow-brand-500/20 transition-all" title="Print CV or Save as PDF">
+            <i class="fa-solid fa-print"></i>
+            <span>Print / Save PDF</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Printable A4 CV Container -->
+      <div id="printable-cv" class="bg-white text-slate-900 p-8 sm:p-12 rounded-3xl border border-slate-200 shadow-xl max-w-4xl mx-auto space-y-8 font-sans">
+        
+        <!-- CV Header -->
+        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 pb-6 border-b-2 border-slate-200">
+          <div class="space-y-1.5 flex-1">
+            <h1 class="text-3xl font-heading font-extrabold tracking-tight text-slate-950">MD RASEL HOSSEN</h1>
+            <p class="text-base font-semibold text-brand-700">Aspiring Entrepreneur & Business Operations Specialist</p>
+            <div class="pt-2 text-xs text-slate-600 space-y-1">
+              <p><i class="fa-solid fa-phone text-brand-600 w-4"></i> Phone: 01765338338, 01606245147</p>
+              <p><i class="fa-solid fa-envelope text-brand-600 w-4"></i> Email: mdraselhossen200568@gmail.com</p>
+              <p><i class="fa-solid fa-location-dot text-brand-600 w-4"></i> Address: Village: Korpati, Post Office: Chodiya Bazar, Upazila: Nangalkot, District: Cumilla, Bangladesh</p>
+              <p><i class="fa-solid fa-city text-brand-600 w-4"></i> Current Residence: Dhaka, Bangladesh</p>
+            </div>
+          </div>
+          
+          <!-- Thumbnail in CV -->
+          <div class="w-28 h-36 rounded-xl overflow-hidden border-2 border-slate-300 shadow-sm shrink-0">
+            <img src="assets/images/profile.jpg" alt="MD Rasel Hossen" class="w-full h-full object-cover">
+          </div>
+        </div>
+
+        <!-- Career Objective -->
+        <div class="space-y-2 page-break-avoid">
+          <h2 class="text-sm font-heading font-bold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 flex items-center gap-2">
+            <i class="fa-solid fa-bullseye text-brand-600"></i>
+            <span>Career Objective</span>
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed text-justify">
+            Disciplined, proactive, and detail-oriented candidate with an Honours background in Al-Hadith & Islamic Studies at Dhaka Govt Alia Madrasah, certified in NSDA Computer Operation Level-3, and trained in Small Business Management by As-Sunnah Skill Development Institute. Seeking an operational, accounts assistance, or administrative role where ethical integrity, technical computing precision, and reliable communication will contribute to measurable organizational growth.
+          </p>
+        </div>
+
+        <!-- Academic Qualifications Table -->
+        <div class="space-y-3 page-break-avoid">
+          <h2 class="text-sm font-heading font-bold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 flex items-center gap-2">
+            <i class="fa-solid fa-graduation-cap text-brand-600"></i>
+            <span>Academic Qualifications</span>
+          </h2>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left text-xs border-collapse">
+              <thead>
+                <tr class="bg-slate-100 text-slate-800 font-bold border-b border-slate-300">
+                  <th class="p-2">Exam / Degree</th>
+                  <th class="p-2">Institution</th>
+                  <th class="p-2">Passing Year</th>
+                  <th class="p-2">GPA / Result</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 text-slate-700">
+                <tr>
+                  <td class="p-2 font-semibold">Honours in Al-Hadith & Islamic Studies</td>
+                  <td class="p-2">Dhaka Govt Alia Madrasah</td>
+                  <td class="p-2">Ongoing</td>
+                  <td class="p-2 font-semibold text-brand-700">Currently Studying</td>
+                </tr>
+                <tr>
+                  <td class="p-2 font-semibold">Alim (HSC Equivalent)</td>
+                  <td class="p-2">Abeda Noor Fazil Madrasah</td>
+                  <td class="p-2">2025</td>
+                  <td class="p-2 font-semibold text-slate-900">GPA 4.71 / 5.00</td>
+                </tr>
+                <tr>
+                  <td class="p-2 font-semibold">Dakhil (SSC Equivalent)</td>
+                  <td class="p-2">Abeda Noor Fazil Madrasah</td>
+                  <td class="p-2">2023</td>
+                  <td class="p-2 font-semibold text-brand-700">Golden GPA 5.00 / 5.00</td>
+                </tr>
+                <tr>
+                  <td class="p-2 font-semibold">JDC (Junior Dakhil Certificate)</td>
+                  <td class="p-2">Abeda Noor Fazil Madrasah</td>
+                  <td class="p-2">2020</td>
+                  <td class="p-2">Passed</td>
+                </tr>
+                <tr>
+                  <td class="p-2 font-semibold">PSC (Primary Samaponi)</td>
+                  <td class="p-2">Baytush Sharaf Adarsha Kamil Madrasah</td>
+                  <td class="p-2">2018</td>
+                  <td class="p-2 font-semibold text-slate-900">GPA 4.56 / 5.00</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Professional Certifications -->
+        <div class="space-y-2 page-break-avoid">
+          <h2 class="text-sm font-heading font-bold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 flex items-center gap-2">
+            <i class="fa-solid fa-certificate text-brand-600"></i>
+            <span>Professional Certifications & Training</span>
+          </h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-slate-700">
+            <div class="p-2.5 rounded-lg border border-slate-200 bg-slate-50">
+              <strong class="text-slate-900 block">Computer Operation Level-3</strong>
+              <span>National Skills Development Authority (NSDA), PMO Bangladesh</span>
+            </div>
+            <div class="p-2.5 rounded-lg border border-slate-200 bg-slate-50">
+              <strong class="text-slate-900 block">Small Business Management</strong>
+              <span>As-Sunnah Skill Development Institute</span>
+            </div>
+            <div class="p-2.5 rounded-lg border border-slate-200 bg-slate-50">
+              <strong class="text-slate-900 block">Quranic Tajweed Course (6-Month, 2025)</strong>
+              <span>Darul Qirat Majidiya Fultoli Trust</span>
+            </div>
+            <div class="p-2.5 rounded-lg border border-slate-200 bg-slate-50">
+              <strong class="text-slate-900 block">Appointed Instructor (Ramadan 2026)</strong>
+              <span>Darul Qirat Majidiya Fultoli Trust</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Key Skills Matrix -->
+        <div class="space-y-2 page-break-avoid">
+          <h2 class="text-sm font-heading font-bold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 flex items-center gap-2">
+            <i class="fa-solid fa-wrench text-brand-600"></i>
+            <span>Technical & Operational Competencies</span>
+          </h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-2 gap-x-4 text-xs text-slate-700">
+            <div>
+              <strong class="text-slate-900">Computing Tools:</strong> MS Word, Excel (Formulas, Pivot), PowerPoint, Database Input
+            </div>
+            <div>
+              <strong class="text-slate-900">Business Skills:</strong> Cash Flow Tracking, Invoicing, Inventory, Ledger Verification
+            </div>
+            <div>
+              <strong class="text-slate-900">Typing & Language:</strong> English & Bangla (Unicode/Bijoy), Arabic Comprehension
+            </div>
+            <div>
+              <strong class="text-slate-900">Interpersonal:</strong> Classroom Instruction, Public Speaking, Punctuality, High Integrity
+            </div>
+          </div>
+        </div>
+
+        <!-- Personal Information & Declaration -->
+        <div class="space-y-2 page-break-avoid">
+          <h2 class="text-sm font-heading font-bold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 flex items-center gap-2">
+            <i class="fa-solid fa-user-check text-brand-600"></i>
+            <span>Personal Information</span>
+          </h2>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs text-slate-700">
+            <div><strong class="text-slate-900">Nationality:</strong> Bangladeshi</div>
+            <div><strong class="text-slate-900">Religion:</strong> Islam</div>
+            <div><strong class="text-slate-900">District:</strong> Cumilla</div>
+            <div><strong class="text-slate-900">Marital Status:</strong> Single</div>
+          </div>
+        </div>
+
+        <!-- Signature / Verification -->
+        <div class="pt-6 flex justify-between items-end text-xs text-slate-500 page-break-avoid">
+          <div>
+            <p>I solemnly declare that all particulars given above are true and accurate.</p>
+          </div>
+          <div class="text-right">
+            <div class="border-t border-slate-400 pt-1 font-semibold text-slate-900">
+              MD RASEL HOSSEN
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact & Connectivity Section -->
+  <section id="contact" class="py-20 bg-white dark:bg-slate-900 border-t border-slate-200/80 dark:border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Eyebrow & Title -->
+      <div class="text-center max-w-3xl mx-auto space-y-3 mb-16">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-600 dark:text-brand-400 bg-brand-50 dark:bg-brand-950/60 px-3 py-1 rounded-full border border-brand-200 dark:border-brand-800">
+          Get In Touch
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight">
+          Contact & Direct Connectivity
+        </h2>
+        <p class="text-slate-600 dark:text-slate-300 text-base sm:text-lg">
+          Reach out for business management opportunities, office administration roles, or professional networking.
+        </p>
+      </div>
+
+      <!-- Contact Grid: Left Cards + Right Message Form -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- Left: Verified Contact Cards -->
+        <div class="lg:col-span-5 space-y-4">
+          
+          <!-- Primary Phone Card -->
+          <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-800 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-3.5">
+              <div class="w-11 h-11 rounded-xl bg-brand-100 dark:bg-brand-900/40 text-brand-600 dark:text-brand-400 flex items-center justify-center text-lg">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div>
+                <p class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase">Primary Phone</p>
+                <a href="tel:01765338338" class="text-base font-bold text-slate-900 dark:text-white hover:text-brand-600 transition-colors">
+                  01765338338
+                </a>
+              </div>
+            </div>
+            <button onclick="copyToClipboard('01765338338', this)" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-700 dark:text-slate-200 hover:bg-slate-100 transition-all flex items-center gap-1" title="Copy primary phone">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy</span>
+            </button>
+          </div>
+
+          <!-- Secondary Phone Card -->
+          <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-800 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-3.5">
+              <div class="w-11 h-11 rounded-xl bg-teal-100 dark:bg-teal-900/40 text-teal-600 dark:text-teal-400 flex items-center justify-center text-lg">
+                <i class="fa-solid fa-mobile-screen"></i>
+              </div>
+              <div>
+                <p class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase">Secondary Phone</p>
+                <a href="tel:01606245147" class="text-base font-bold text-slate-900 dark:text-white hover:text-teal-600 transition-colors">
+                  01606245147
+                </a>
+              </div>
+            </div>
+            <button onclick="copyToClipboard('01606245147', this)" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-700 dark:text-slate-200 hover:bg-slate-100 transition-all flex items-center gap-1" title="Copy secondary phone">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy</span>
+            </button>
+          </div>
+
+          <!-- Email Card -->
+          <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-800 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-3.5 overflow-hidden">
+              <div class="w-11 h-11 rounded-xl bg-brand-100 dark:bg-brand-900/40 text-brand-600 dark:text-brand-400 flex items-center justify-center text-lg shrink-0">
+                <i class="fa-regular fa-envelope"></i>
+              </div>
+              <div class="truncate">
+                <p class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase">Email Address</p>
+                <a href="mailto:mdraselhossen200568@gmail.com" class="text-sm sm:text-base font-bold text-slate-900 dark:text-white hover:text-brand-600 transition-colors truncate block">
+                  mdraselhossen200568@gmail.com
+                </a>
+              </div>
+            </div>
+            <button onclick="copyToClipboard('mdraselhossen200568@gmail.com', this)" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-700 dark:text-slate-200 hover:bg-slate-100 transition-all flex items-center gap-1 shrink-0" title="Copy email address">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy</span>
+            </button>
+          </div>
+
+          <!-- Permanent Address Card -->
+          <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-800 flex items-start gap-3.5">
+            <div class="w-11 h-11 rounded-xl bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300 flex items-center justify-center text-lg shrink-0 mt-0.5">
+              <i class="fa-solid fa-map-location-dot"></i>
+            </div>
+            <div>
+              <p class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase">Permanent Address</p>
+              <p class="text-sm font-medium text-slate-800 dark:text-slate-200 mt-1">
+                Village: Korpati, Post Office: Chodiya Bazar, Upazila: Nangalkot, District: Cumilla, Bangladesh.
+              </p>
+              <p class="text-xs text-brand-600 dark:text-brand-400 font-semibold mt-1">Current Base: Dhaka, Bangladesh</p>
+            </div>
+          </div>
+
+          <!-- Social Connect Buttons -->
+          <div class="flex items-center gap-3 pt-2">
+            <a href="https://wa.me/8801765338338?text=Hello%20MD%20Rasel%20Hossen" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-emerald-600 text-white font-semibold text-sm hover:bg-emerald-500 transition-colors shadow-sm">
+              <i class="fa-brands fa-whatsapp text-lg"></i>
+              <span>WhatsApp Chat</span>
+            </a>
+
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="p-3 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:text-blue-600 dark:hover:text-blue-400 transition-colors border border-slate-200 dark:border-slate-700" title="Facebook Profile">
+              <i class="fa-brands fa-facebook-f text-lg"></i>
+            </a>
+
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="p-3 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:text-sky-600 dark:hover:text-sky-400 transition-colors border border-slate-200 dark:border-slate-700" title="LinkedIn Profile">
+              <i class="fa-brands fa-linkedin-in text-lg"></i>
+            </a>
+          </div>
+
+        </div>
+
+        <!-- Right: Message Form -->
+        <div class="lg:col-span-7 bg-slate-50 dark:bg-slate-800/40 p-8 rounded-3xl border border-slate-200/80 dark:border-slate-800">
+          <h3 class="text-xl font-heading font-bold text-slate-900 dark:text-white mb-2">Send a Direct Message</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-400 mb-6">Have an opportunity or inquiry? Send a note directly and I will respond promptly.</p>
+
+          <form id="contact-form" class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="contact-name" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 uppercase mb-1">Your Name</label>
+                <input type="text" id="contact-name" name="name" required placeholder="e.g. Tariq Ahmed" class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500">
+              </div>
+              <div>
+                <label for="contact-email" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 uppercase mb-1">Your Email</label>
+                <input type="email" id="contact-email" name="email" required placeholder="name@company.com" class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500">
+              </div>
+            </div>
+
+            <div>
+              <label for="contact-subject" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 uppercase mb-1">Subject</label>
+              <input type="text" id="contact-subject" name="subject" placeholder="e.g. Business Operations Role / Inquiry" class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500">
+            </div>
+
+            <div>
+              <label for="contact-message" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 uppercase mb-1">Message</label>
+              <textarea id="contact-message" name="message" rows="4" required placeholder="Write your message or inquiry here..." class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500"></textarea>
+            </div>
+
+            <button type="submit" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-semibold text-white bg-gradient-to-r from-brand-600 to-teal-600 hover:from-brand-500 hover:to-teal-500 shadow-md shadow-brand-500/20 transition-all hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-brand-500">
+              <i class="fa-regular fa-paper-plane"></i>
+              <span>Send Message</span>
+            </button>
+          </form>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-12 bg-slate-900 text-slate-400 text-sm border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
+        <div class="space-y-1">
+          <div class="flex items-center justify-center sm:justify-start gap-2">
+            <span class="font-heading font-extrabold text-white text-base">MD RASEL HOSSEN</span>
+            <span class="text-xs text-brand-400 font-semibold">• Portfolio & CV</span>
+          </div>
+          <p class="text-xs text-slate-500">Aspiring Entrepreneur & Business Operations Specialist | Dhaka, Bangladesh</p>
+        </div>
+
+        <div class="flex items-center gap-6 text-xs text-slate-400 font-medium">
+          <a href="#about" class="hover:text-white transition-colors">About</a>
+          <a href="#skills" class="hover:text-white transition-colors">Skills</a>
+          <a href="#education" class="hover:text-white transition-colors">Education</a>
+          <a href="#certifications" class="hover:text-white transition-colors">Certifications</a>
+          <a href="#cv-preview" class="hover:text-white transition-colors">CV</a>
+          <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+        </div>
+
+        <p class="text-xs text-slate-500">
+          &copy; 2026 MD Rasel Hossen. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back to Top Button -->
+  <button id="back-to-top" type="button" class="fixed bottom-6 right-6 z-30 p-3 rounded-full bg-brand-600 hover:bg-brand-500 text-white shadow-xl opacity-0 invisible transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-brand-400" aria-label="Back to Top" title="Back to Top">
+    <i class="fa-solid fa-arrow-up text-base"></i>
+  </button>
+
+  <!-- Application Script -->
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
