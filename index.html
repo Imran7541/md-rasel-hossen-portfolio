@@ -12,7 +12,13 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="MD Rasel Hossen | Aspiring Entrepreneur & Business Operations Specialist">
   <meta property="og:description" content="Dynamic portfolio and interactive curriculum vitae of MD Rasel Hossen. Certified in NSDA Computer Operation Level-3 and Small Business Management.">
-  <meta property="og:image" content="assets/images/profile-professional.png">
+  <meta property="og:image" content="assets/images/profile-luminous.png">
+  
+  <!-- Preload Critical Portrait Assets -->
+  <link rel="preload" as="image" href="assets/images/profile-luminous.png">
+  <link rel="preload" as="image" href="assets/images/profile-executive.png">
+  <link rel="preload" as="image" href="assets/images/profile-professional.png">
+  <link rel="preload" as="image" href="assets/images/profile.jpg">
   
   <!-- Favicon SVG -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23059669'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='900' font-size='50' fill='%23ffffff'%3ERH%3C/text%3E%3C/svg%3E">
@@ -248,15 +254,15 @@
             
             <div class="relative rounded-3xl overflow-hidden bg-white dark:bg-slate-900 border-2 border-slate-200/80 dark:border-slate-800 shadow-2xl p-3">
               <div class="aspect-[3/4] rounded-2xl overflow-hidden relative group">
-                <!-- Professional Portrait (Processed Executive Studio Image) -->
-                <img id="hero-profile-img" src="assets/images/profile-professional.png" onerror="this.onerror=null; this.src='assets/images/profile.jpg';" alt="MD Rasel Hossen - Executive Portrait" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" loading="eager">
+                <!-- Professional Portrait (Radiant Studio Backlight, Warm Smiling Expression & Crisp Collar) -->
+                <img id="hero-profile-img" src="assets/images/profile-luminous.png" onerror="this.onerror=null; this.src='assets/images/profile-executive.png';" alt="MD Rasel Hossen - Executive Portrait" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" loading="eager">
                 
                 <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent"></div>
                 
                 <div class="absolute bottom-4 left-4 right-4 text-white">
                   <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-brand-500/80 backdrop-blur-sm text-[10px] font-bold uppercase tracking-wider mb-1.5">
                     <i class="fa-solid fa-sparkles text-amber-300"></i>
-                    <span>Executive Studio Portrait</span>
+                    <span>Executive Luminous Portrait</span>
                   </div>
                   <h3 class="text-xl font-heading font-bold" data-i18n="cv_head_name">MD Rasel Hossen</h3>
                   <p class="text-xs text-brand-200 font-medium" data-i18n="hero_photo_badge_institution">Dhaka Govt Alia Madrasah</p>
@@ -276,15 +282,19 @@
                 </div>
               </div>
 
-              <!-- Interactive Portrait Mode Toggle -->
+              <!-- Interactive Portrait Mode Toggle (3 styles) -->
               <div class="mt-2.5 flex items-center justify-between gap-1 p-1 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs">
-                <button id="btn-portrait-studio" onclick="setPortraitMode('studio')" type="button" class="flex-1 py-1.5 px-2 rounded-lg font-semibold bg-brand-600 text-white transition-all text-[11px] flex items-center justify-center gap-1.5">
-                  <i class="fa-solid fa-wand-magic-sparkles text-amber-300"></i>
-                  <span>Studio Portrait</span>
+                <button id="btn-portrait-executive" onclick="setPortraitMode('executive')" type="button" class="flex-1 py-1 px-1.5 rounded-lg font-semibold bg-brand-600 text-white transition-all text-[10px] sm:text-[11px] flex items-center justify-center gap-1">
+                  <i class="fa-solid fa-sparkles text-amber-300 text-[10px]"></i>
+                  <span>Luminous</span>
                 </button>
-                <button id="btn-portrait-original" onclick="setPortraitMode('original')" type="button" class="flex-1 py-1.5 px-2 rounded-lg font-semibold bg-transparent text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-all text-[11px] flex items-center justify-center gap-1.5">
-                  <i class="fa-regular fa-image"></i>
-                  <span>Original Photo</span>
+                <button id="btn-portrait-studio" onclick="setPortraitMode('studio')" type="button" class="flex-1 py-1 px-1.5 rounded-lg font-semibold bg-transparent text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-all text-[10px] sm:text-[11px] flex items-center justify-center gap-1">
+                  <i class="fa-solid fa-camera text-[10px]"></i>
+                  <span>Studio</span>
+                </button>
+                <button id="btn-portrait-original" onclick="setPortraitMode('original')" type="button" class="flex-1 py-1 px-1.5 rounded-lg font-semibold bg-transparent text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-all text-[10px] sm:text-[11px] flex items-center justify-center gap-1">
+                  <i class="fa-regular fa-image text-[10px]"></i>
+                  <span>Original</span>
                 </button>
               </div>
             </div>

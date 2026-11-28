@@ -1,0 +1,22 @@
+{
+  "name": "md-rasel-hossen-portfolio",
+  "version": "1.0.0",
+  "description": "Professional Portfolio & Interactive CV of MD Rasel Hossen - Aspiring Entrepreneur & Business Operations Specialist",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "bash start.sh",
+    "serve": "python3 server.py",
+    "test": "node tests/verify_portfolio.js && node tests/verify_dynamic_features.js"
+  },
+  "keywords": [
+    "portfolio",
+    "cv",
+    "resume",
+    "business-operations",
+    "nsda-level-3",
+    "dhaka-govt-alia"
+  ],
+  "author": "MD Rasel Hossen",
+  "license": "MIT"
+}

@@ -162,7 +162,13 @@ async function run() {
   await new Promise(r => setTimeout(r, 200));
   const studioImg = await evaluate('document.getElementById("hero-profile-img").src');
   if (!studioImg.includes('profile-professional.png')) throw new Error('Portrait switcher failed to switch to studio portrait');
-  console.log('[PASS] Portrait switcher switched back to professional studio portrait');
+  console.log('[PASS] Portrait switcher switched to studio portrait');
+
+  await evaluate('document.getElementById("btn-portrait-executive").click()');
+  await new Promise(r => setTimeout(r, 200));
+  const luminousImg = await evaluate('document.getElementById("hero-profile-img").src');
+  if (!luminousImg.includes('profile-luminous.png')) throw new Error('Portrait switcher failed to switch to luminous portrait');
+  console.log('[PASS] Portrait switcher switched to smiling luminous executive portrait');
 
   // Capture Screenshot of Bengali state
   const bnScreenshot = await client.send('Page.captureScreenshot', { format: 'png' });

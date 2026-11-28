@@ -489,31 +489,41 @@ function toBengaliNumerals(numStr) {
   return String(numStr).replace(/[0-9]/g, digit => bnDigits[digit]);
 }
 
-// Portrait switcher (Studio vs Original)
+// Portrait switcher (Executive Smiling vs Studio vs Original)
 function setPortraitMode(mode) {
   const img = document.getElementById('hero-profile-img');
+  const btnExecutive = document.getElementById('btn-portrait-executive');
   const btnStudio = document.getElementById('btn-portrait-studio');
   const btnOriginal = document.getElementById('btn-portrait-original');
   if (!img) return;
 
+  const buttons = [btnExecutive, btnStudio, btnOriginal].filter(Boolean);
+  buttons.forEach(btn => {
+    btn.classList.remove('bg-brand-600', 'text-white');
+    btn.classList.add('bg-transparent', 'text-slate-600', 'dark:text-slate-300');
+  });
+
   if (mode === 'original') {
     img.src = 'assets/images/profile.jpg';
-    if (btnStudio && btnOriginal) {
+    if (btnOriginal) {
       btnOriginal.classList.add('bg-brand-600', 'text-white');
-      btnOriginal.classList.remove('bg-slate-100', 'dark:bg-slate-800', 'text-slate-600', 'dark:text-slate-300');
-      btnStudio.classList.remove('bg-brand-600', 'text-white');
-      btnStudio.classList.add('bg-slate-100', 'dark:bg-slate-800', 'text-slate-600', 'dark:text-slate-300');
+      btnOriginal.classList.remove('bg-transparent', 'text-slate-600', 'dark:text-slate-300');
     }
     showToast(currentLang === 'bn' ? 'মূল ছবি প্রদর্শন করা হচ্ছে' : 'Showing original photograph', 'info');
-  } else {
+  } else if (mode === 'studio') {
     img.src = 'assets/images/profile-professional.png';
-    if (btnStudio && btnOriginal) {
+    if (btnStudio) {
       btnStudio.classList.add('bg-brand-600', 'text-white');
-      btnStudio.classList.remove('bg-slate-100', 'dark:bg-slate-800', 'text-slate-600', 'dark:text-slate-300');
-      btnOriginal.classList.remove('bg-brand-600', 'text-white');
-      btnOriginal.classList.add('bg-slate-100', 'dark:bg-slate-800', 'text-slate-600', 'dark:text-slate-300');
+      btnStudio.classList.remove('bg-transparent', 'text-slate-600', 'dark:text-slate-300');
     }
-    showToast(currentLang === 'bn' ? 'স্টুডিও প্রফেশনাল পোর্ট্রেট প্রদর্শিত' : 'Showing studio executive portrait', 'info');
+    showToast(currentLang === 'bn' ? 'স্টুডিও পোর্ট্রেট প্রদর্শিত' : 'Showing studio portrait', 'info');
+  } else {
+    img.src = 'assets/images/profile-luminous.png';
+    if (btnExecutive) {
+      btnExecutive.classList.add('bg-brand-600', 'text-white');
+      btnExecutive.classList.remove('bg-transparent', 'text-slate-600', 'dark:text-slate-300');
+    }
+    showToast(currentLang === 'bn' ? 'আলোকোজ্জ্বল হাসিমুখ এক্সিকিউটিভ পোর্ট্রেট প্রদর্শিত' : 'Showing luminous smiling executive portrait', 'info');
   }
 }
 
