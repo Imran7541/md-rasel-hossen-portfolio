@@ -21,7 +21,7 @@
 ### Phase 2: Frontend Implementation (@frontend)
 - [x] Create `index.html` with semantic HTML5 structure
 - [x] Implement responsive Tailwind CSS layout with custom theme tokens
-- [x] Implement Hero section with `assets/images/profile.jpg`, headline, and CTA triggers
+- [x] Implement Hero section with headline and CTA triggers
 - [x] Implement About Me section (story from Cumilla to Dhaka Govt Alia)
 - [x] Implement Core Competencies & Skills grid (NSDA Level-3, MS Office, Business Management)
 - [x] Implement Academic Timeline (PSC 4.56, JDC, Dakhil 5.00, Alim 4.71, Honours Al-Hadith)
@@ -32,7 +32,7 @@
 - [x] Implement Dark/Light mode switcher with localStorage persistence
 - [x] Verify mobile responsiveness and cross-browser visual fidelity
 
-### Phase 3: Quality Assurance & Verification (@verifier)
+### Phase 3: Quality Assurance & Initial Verification (@verifier)
 - [x] Verify accurate client data (Name, 2 phone numbers, email, village/upazila/district)
 - [x] Verify academic degrees and GPA scores against spec
 - [x] Verify professional certifications (NSDA Level-3, As-Sunnah, Darul Qirat)
@@ -42,3 +42,13 @@
 - [x] Verify zero JavaScript console errors and clean markup validation
 - [x] Automated headless CDP browser testing suite executed (`tests/verify_portfolio.js`)
 - [x] Mobile and desktop verification screenshots captured
+
+### Phase 4: Dynamic Experience & Professional Portrait Integration (@designer, @frontend)
+- [x] Background removal and executive studio portrait creation (`assets/images/profile-transparent.png`, `assets/images/profile-professional.png`)
+- [x] Dynamic Language Switcher (বাংলা ⇄ English) with instant reactive translation across all sections
+- [x] Live Typewriter animation rotating through role titles with cursor blink
+- [x] Interactive Skill Category Filter Tabs (All, IT & Computing, Business & Accounts, Leadership & Ethics)
+- [x] Animated Statistics Counters (GPA 5.00, GPA 4.71, NSDA Level-3) with IntersectionObserver & Bengali numeral localization
+- [x] Floating Quick-Action Dock (Direct Call, WhatsApp, Email, CV Download, Language toggle)
+- [x] Portrait View Switcher (Executive Studio Portrait vs. Original Photograph)
+- [x] Automated CDP dynamic test suite passed (`tests/verify_dynamic_features.js`)

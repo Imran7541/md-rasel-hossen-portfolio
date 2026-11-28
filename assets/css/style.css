@@ -41,11 +41,50 @@ h1, h2, h3, h4, h5, h6, .font-heading {
 
 /* Glow effects and gradients */
 .glow-emerald {
-  box-shadow: 0 0 30px -5px rgba(16, 185, 129, 0.3);
+  box-shadow: 0 0 35px -5px rgba(16, 185, 129, 0.35);
 }
 
 .glow-teal {
-  box-shadow: 0 0 30px -5px rgba(20, 184, 166, 0.3);
+  box-shadow: 0 0 35px -5px rgba(20, 184, 166, 0.35);
+}
+
+/* Typewriter Cursor */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+.typewriter-cursor {
+  display: inline-block;
+  margin-left: 2px;
+  animation: blink 0.9s infinite;
+  color: #10b981;
+}
+
+/* Floating Dock Animation */
+@keyframes floatDock {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 25px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+#quick-dock {
+  animation: floatDock 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Skill Card Filter Transitions */
+.skill-card {
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.skill-card.is-hidden {
+  opacity: 0;
+  transform: scale(0.92);
+  pointer-events: none;
+  position: absolute;
+  visibility: hidden;
 }
 
 /* Timeline connector styling */
@@ -69,13 +108,13 @@ h1, h2, h3, h4, h5, h6, .font-heading {
 @media print {
   @page {
     size: A4;
-    margin: 12mm 15mm;
+    margin: 10mm 15mm;
   }
   
   body {
     background-color: #ffffff !important;
     color: #0f172a !important;
-    font-size: 11pt !important;
+    font-size: 10.5pt !important;
     line-height: 1.4 !important;
   }
 
@@ -89,7 +128,9 @@ h1, h2, h3, h4, h5, h6, .font-heading {
   #certifications,
   #vision,
   #contact,
-  #toast,
+  #toast-container,
+  #quick-dock,
+  #back-to-top,
   .no-print,
   .print-hide {
     display: none !important;
