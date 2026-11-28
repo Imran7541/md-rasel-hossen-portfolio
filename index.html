@@ -39,6 +39,20 @@
       theme: {
         extend: {
           colors: {
+            zinc: {
+              950: '#09090b',
+              900: '#18181b',
+              850: '#202023',
+              800: '#27272a',
+              700: '#3f3f46',
+              600: '#52525b',
+              500: '#71717a',
+              400: '#a1a1aa',
+              300: '#d4d4d8',
+              200: '#e4e4e7',
+              100: '#f4f4f5',
+              50: '#fafafa',
+            },
             brand: {
               50: '#ecfdf5',
               100: '#d1fae5',
@@ -65,13 +79,13 @@
   <!-- Custom Stylesheet -->
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
-<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300 font-sans antialiased selection:bg-brand-500 selection:text-white pb-16 lg:pb-0">
+<body class="bg-zinc-50 text-zinc-800 dark:bg-zinc-950 dark:text-zinc-100 transition-colors duration-300 font-sans antialiased selection:bg-brand-500 selection:text-white pb-16 lg:pb-0">
 
   <!-- Toast Notification Container -->
   <div id="toast-container" class="fixed top-5 right-5 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none" aria-live="polite"></div>
 
   <!-- Header / Navigation Bar -->
-  <header class="sticky top-0 z-40 w-full backdrop-blur-md bg-white/85 dark:bg-slate-900/85 border-b border-slate-200/80 dark:border-slate-800/80 transition-colors duration-300">
+  <header class="sticky top-0 z-40 w-full backdrop-blur-md bg-white/85 dark:bg-zinc-900/85 border-b border-zinc-200/80 dark:border-zinc-800/80 transition-colors duration-300">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-20">
         <!-- Logo / Name & Status -->
@@ -81,18 +95,18 @@
           </div>
           <div>
             <div class="flex items-center gap-2">
-              <span class="font-heading font-extrabold text-lg tracking-tight text-slate-900 dark:text-white" data-i18n="cv_head_name">MD RASEL HOSSEN</span>
+              <span class="font-heading font-extrabold text-lg tracking-tight text-zinc-900 dark:text-white" data-i18n="cv_head_name">MD RASEL HOSSEN</span>
               <span class="hidden sm:inline-flex items-center px-2 py-0.5 text-xs font-semibold rounded-full bg-brand-100 text-brand-800 dark:bg-brand-900/50 dark:text-brand-300 border border-brand-200 dark:border-brand-800">
                 <span class="w-1.5 h-1.5 rounded-full bg-brand-500 mr-1.5 animate-pulse"></span>
                 <span data-i18n="nav_status_badge">Available</span>
               </span>
             </div>
-            <p class="text-xs text-slate-500 dark:text-slate-400 font-medium hidden md:block" data-i18n="cv_head_title">Business Operations & IT Professional</p>
+            <p class="text-xs text-zinc-500 dark:text-zinc-400 font-medium hidden md:block" data-i18n="cv_head_title">Business Operations & IT Professional</p>
           </div>
         </a>
 
         <!-- Desktop Navigation Links -->
-        <nav class="hidden lg:flex items-center gap-7 font-medium text-sm text-slate-600 dark:text-slate-300">
+        <nav class="hidden lg:flex items-center gap-7 font-medium text-sm text-zinc-600 dark:text-zinc-300">
           <a href="#about" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors" data-i18n="nav_about">About</a>
           <a href="#skills" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors" data-i18n="nav_skills">Skills</a>
           <a href="#education" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors" data-i18n="nav_education">Education</a>
@@ -105,24 +119,24 @@
         <!-- Right Side Utility Actions -->
         <div class="flex items-center gap-2.5">
           <!-- Dynamic Language Switcher Button -->
-          <button type="button" class="lang-toggle-btn inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 text-xs font-bold text-slate-700 dark:text-slate-200 transition-all focus:outline-none focus:ring-2 focus:ring-brand-500 shadow-sm" aria-label="Toggle Language (English / বাংলা)" title="Toggle English / বাংলা">
+          <button type="button" class="lang-toggle-btn inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border border-zinc-200 dark:border-zinc-800 hover:bg-zinc-100 dark:hover:bg-zinc-800 text-xs font-bold text-zinc-700 dark:text-zinc-200 transition-all focus:outline-none focus:ring-2 focus:ring-brand-500 shadow-sm" aria-label="Toggle Language (English / বাংলা)" title="Toggle English / বাংলা">
             <i class="fa-solid fa-language text-brand-600 dark:text-brand-400 text-sm"></i>
             <span class="lang-display-text">বাংলা</span>
           </button>
 
           <!-- Theme Toggle Button -->
-          <button type="button" class="theme-toggle-btn p-2 rounded-xl border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300 transition-all focus:outline-none focus:ring-2 focus:ring-brand-500" aria-label="Toggle Dark / Light Theme" title="Toggle Theme">
+          <button type="button" class="theme-toggle-btn p-2 rounded-xl border border-zinc-200 dark:border-zinc-800 hover:bg-zinc-100 dark:hover:bg-zinc-800 text-zinc-600 dark:text-zinc-300 transition-all focus:outline-none focus:ring-2 focus:ring-brand-500" aria-label="Toggle Dark / Light Theme" title="Toggle Theme">
             <i class="theme-toggle-icon fa-solid fa-moon text-base"></i>
           </button>
 
           <!-- Quick Print CV CTA -->
-          <button onclick="printCV()" type="button" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 text-xs font-semibold text-white bg-slate-900 hover:bg-slate-800 dark:bg-brand-600 dark:hover:bg-brand-500 rounded-xl shadow-sm transition-all hover:shadow focus:outline-none focus:ring-2 focus:ring-brand-500" title="Print or Save CV as PDF">
+          <button onclick="printCV()" type="button" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 text-xs font-semibold text-white bg-zinc-900 hover:bg-zinc-800 dark:bg-brand-600 dark:hover:bg-brand-500 rounded-xl shadow-sm transition-all hover:shadow focus:outline-none focus:ring-2 focus:ring-brand-500" title="Print or Save CV as PDF">
             <i class="fa-solid fa-print"></i>
             <span data-i18n="nav_print_cv">Print CV</span>
           </button>
 
           <!-- Mobile Menu Hamburger Button -->
-          <button id="mobile-menu-btn" type="button" class="lg:hidden p-2 rounded-xl border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 transition-all" aria-expanded="false" aria-label="Open Navigation Menu">
+          <button id="mobile-menu-btn" type="button" class="lg:hidden p-2 rounded-xl border border-zinc-200 dark:border-zinc-800 hover:bg-zinc-100 dark:hover:bg-zinc-800 text-zinc-700 dark:text-zinc-200 transition-all" aria-expanded="false" aria-label="Open Navigation Menu">
             <i class="fa-solid fa-bars text-lg"></i>
           </button>
         </div>
@@ -130,16 +144,16 @@
     </div>
 
     <!-- Mobile Drawer Menu -->
-    <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md px-4 pt-3 pb-6 space-y-2">
-      <a href="#about" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800" data-i18n="nav_about">About</a>
-      <a href="#skills" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800" data-i18n="nav_skills">Skills</a>
-      <a href="#education" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800" data-i18n="nav_education">Education</a>
-      <a href="#certifications" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800" data-i18n="nav_certifications">Certifications</a>
-      <a href="#vision" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800" data-i18n="nav_vision">Vision</a>
-      <a href="#cv-preview" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800" data-i18n="nav_cv">CV Preview</a>
-      <a href="#contact" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800" data-i18n="nav_contact">Contact</a>
-      <div class="pt-3 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between gap-3">
-        <button type="button" class="lang-toggle-btn flex-1 py-2 rounded-xl text-sm font-bold bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700">
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-zinc-200 dark:border-zinc-800 bg-white/95 dark:bg-zinc-900/95 backdrop-blur-md px-4 pt-3 pb-6 space-y-2">
+      <a href="#about" class="block px-3 py-2 rounded-lg text-base font-medium text-zinc-700 dark:text-zinc-200 hover:bg-zinc-100 dark:hover:bg-zinc-800" data-i18n="nav_about">About</a>
+      <a href="#skills" class="block px-3 py-2 rounded-lg text-base font-medium text-zinc-700 dark:text-zinc-200 hover:bg-zinc-100 dark:hover:bg-zinc-800" data-i18n="nav_skills">Skills</a>
+      <a href="#education" class="block px-3 py-2 rounded-lg text-base font-medium text-zinc-700 dark:text-zinc-200 hover:bg-zinc-100 dark:hover:bg-zinc-800" data-i18n="nav_education">Education</a>
+      <a href="#certifications" class="block px-3 py-2 rounded-lg text-base font-medium text-zinc-700 dark:text-zinc-200 hover:bg-zinc-100 dark:hover:bg-zinc-800" data-i18n="nav_certifications">Certifications</a>
+      <a href="#vision" class="block px-3 py-2 rounded-lg text-base font-medium text-zinc-700 dark:text-zinc-200 hover:bg-zinc-100 dark:hover:bg-zinc-800" data-i18n="nav_vision">Vision</a>
+      <a href="#cv-preview" class="block px-3 py-2 rounded-lg text-base font-medium text-zinc-700 dark:text-zinc-200 hover:bg-zinc-100 dark:hover:bg-zinc-800" data-i18n="nav_cv">CV Preview</a>
+      <a href="#contact" class="block px-3 py-2 rounded-lg text-base font-medium text-zinc-700 dark:text-zinc-200 hover:bg-zinc-100 dark:hover:bg-zinc-800" data-i18n="nav_contact">Contact</a>
+      <div class="pt-3 border-t border-zinc-200 dark:border-zinc-800 flex items-center justify-between gap-3">
+        <button type="button" class="lang-toggle-btn flex-1 py-2 rounded-xl text-sm font-bold bg-zinc-100 dark:bg-zinc-800 text-zinc-800 dark:text-zinc-200 border border-zinc-200 dark:border-zinc-700">
           <i class="fa-solid fa-language mr-1 text-brand-500"></i>
           <span class="lang-display-text">বাংলা</span>
         </button>
@@ -154,7 +168,7 @@
   <!-- Hero Section -->
   <section id="hero" class="relative overflow-hidden pt-10 pb-16 md:pt-16 md:pb-28">
     <!-- Subtle Background Ambient Blurs -->
-    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-brand-500/10 dark:bg-brand-500/15 rounded-full blur-3xl pointer-events-none -z-10"></div>
+    <div class="absolute top-1/4 left-1/2 -tranzinc-x-1/2 -tranzinc-y-1/2 w-96 h-96 bg-brand-500/10 dark:bg-brand-500/15 rounded-full blur-3xl pointer-events-none -z-10"></div>
     <div class="absolute top-1/2 right-10 w-72 h-72 bg-teal-500/10 dark:bg-teal-500/15 rounded-full blur-3xl pointer-events-none -z-10"></div>
 
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -164,19 +178,19 @@
         <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
           
           <!-- Availability Pill -->
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/80 text-xs font-semibold text-slate-700 dark:text-slate-300">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-zinc-100 dark:bg-zinc-800/80 border border-zinc-200 dark:border-zinc-700/80 text-xs font-semibold text-zinc-700 dark:text-zinc-300">
             <span class="w-2 h-2 rounded-full bg-brand-500 animate-ping"></span>
             <span data-i18n="hero_status">Open for Business Operations & Administrative Roles</span>
           </div>
 
           <!-- Main Headline with Dynamic Typewriter -->
           <div class="space-y-3">
-            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-heading font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-heading font-extrabold tracking-tight text-zinc-900 dark:text-white leading-tight">
               <span data-i18n="hero_name_prefix">MD RASEL</span> <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 to-teal-500 dark:from-brand-400 dark:to-teal-300" data-i18n="hero_name_suffix">HOSSEN</span>
             </h1>
             
             <!-- Typewriter Animated Line -->
-            <div class="text-xl sm:text-2xl font-heading font-semibold text-slate-700 dark:text-slate-200 flex items-center justify-center lg:justify-start flex-wrap gap-1 min-h-[2.5rem]">
+            <div class="text-xl sm:text-2xl font-heading font-semibold text-zinc-700 dark:text-zinc-200 flex items-center justify-center lg:justify-start flex-wrap gap-1 min-h-[2.5rem]">
               <span data-i18n="hero_role_lead">Aspiring Entrepreneur &</span>
               <span id="typewriter-text" class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 to-teal-500 dark:from-brand-400 dark:to-teal-300"></span>
               <span class="typewriter-cursor">|</span>
@@ -184,62 +198,62 @@
           </div>
 
           <!-- Professional Bio -->
-          <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl mx-auto lg:mx-0" data-i18n="hero_bio">
+          <p class="text-base sm:text-lg text-zinc-600 dark:text-zinc-300 leading-relaxed max-w-2xl mx-auto lg:mx-0" data-i18n="hero_bio">
             Honours student at Dhaka Govt Alia Madrasah, certified in NSDA Computer Operation Level-3, and trained in Small Business Management by As-Sunnah Skill Development Institute. Dedicated to driving enterprise efficiency, disciplined accounting, and ethical operations.
           </p>
 
           <!-- Action Buttons -->
           <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
-            <a href="#cv-preview" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl font-semibold text-white bg-gradient-to-r from-brand-600 to-teal-600 hover:from-brand-500 hover:to-teal-500 shadow-lg shadow-brand-500/25 hover:shadow-brand-500/40 hover:-translate-y-0.5 transition-all focus:ring-2 focus:ring-brand-500">
+            <a href="#cv-preview" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl font-semibold text-white bg-gradient-to-r from-brand-600 to-teal-600 hover:from-brand-500 hover:to-teal-500 shadow-lg shadow-brand-500/25 hover:shadow-brand-500/40 hover:-tranzinc-y-0.5 transition-all focus:ring-2 focus:ring-brand-500">
               <i class="fa-solid fa-file-lines"></i>
               <span data-i18n="hero_cta_cv">View & Print CV</span>
             </a>
 
-            <a href="#contact" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl font-semibold text-slate-800 dark:text-slate-100 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700/80 shadow-sm hover:shadow hover:-translate-y-0.5 transition-all">
+            <a href="#contact" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl font-semibold text-zinc-800 dark:text-zinc-100 bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 hover:bg-zinc-50 dark:hover:bg-zinc-700/80 shadow-sm hover:shadow hover:-tranzinc-y-0.5 transition-all">
               <i class="fa-regular fa-paper-plane"></i>
               <span data-i18n="hero_cta_contact">Contact Me</span>
             </a>
 
-            <a href="tel:01765338338" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl font-semibold text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 transition-colors">
+            <a href="tel:01765338338" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl font-semibold text-zinc-600 dark:text-zinc-300 hover:text-brand-600 dark:hover:text-brand-400 transition-colors">
               <i class="fa-solid fa-phone"></i>
               <span data-i18n="hero_cta_call">01765338338</span>
             </a>
           </div>
 
           <!-- Animated Statistics Counters Grid -->
-          <div id="stats-container" class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 pt-6 border-t border-slate-200 dark:border-slate-800">
-            <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 text-center shadow-sm">
+          <div id="stats-container" class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 pt-6 border-t border-zinc-200 dark:border-zinc-800">
+            <div class="p-4 rounded-2xl bg-white dark:bg-zinc-900 border border-zinc-200/80 dark:border-zinc-800 text-center shadow-sm">
               <div class="text-2xl font-heading font-extrabold text-brand-600 dark:text-brand-400">
                 <span class="counter-val" data-target="5.00" data-decimals="2">5.00</span>
               </div>
-              <div class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider mt-1" data-i18n="hero_stat_dakhil_label">
+              <div class="text-xs font-semibold text-zinc-500 dark:text-zinc-400 uppercase tracking-wider mt-1" data-i18n="hero_stat_dakhil_label">
                 GPA (Dakhil Golden)
               </div>
             </div>
 
-            <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 text-center shadow-sm">
+            <div class="p-4 rounded-2xl bg-white dark:bg-zinc-900 border border-zinc-200/80 dark:border-zinc-800 text-center shadow-sm">
               <div class="text-2xl font-heading font-extrabold text-teal-600 dark:text-teal-400">
                 <span class="counter-val" data-target="4.71" data-decimals="2">4.71</span>
               </div>
-              <div class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider mt-1" data-i18n="hero_stat_alim_label">
+              <div class="text-xs font-semibold text-zinc-500 dark:text-zinc-400 uppercase tracking-wider mt-1" data-i18n="hero_stat_alim_label">
                 GPA (Alim Exam)
               </div>
             </div>
 
-            <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 text-center shadow-sm">
+            <div class="p-4 rounded-2xl bg-white dark:bg-zinc-900 border border-zinc-200/80 dark:border-zinc-800 text-center shadow-sm">
               <div class="text-2xl font-heading font-extrabold text-brand-600 dark:text-brand-400">
                 <span data-i18n="hero_stat_nsda_val">Level-3</span>
               </div>
-              <div class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider mt-1" data-i18n="hero_stat_nsda_label">
+              <div class="text-xs font-semibold text-zinc-500 dark:text-zinc-400 uppercase tracking-wider mt-1" data-i18n="hero_stat_nsda_label">
                 NSDA Certified
               </div>
             </div>
 
-            <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 text-center shadow-sm">
+            <div class="p-4 rounded-2xl bg-white dark:bg-zinc-900 border border-zinc-200/80 dark:border-zinc-800 text-center shadow-sm">
               <div class="text-2xl font-heading font-extrabold text-teal-600 dark:text-teal-400">
                 <span data-i18n="hero_stat_biz_val">Business</span>
               </div>
-              <div class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider mt-1" data-i18n="hero_stat_biz_label">
+              <div class="text-xs font-semibold text-zinc-500 dark:text-zinc-400 uppercase tracking-wider mt-1" data-i18n="hero_stat_biz_label">
                 As-Sunnah Trained
               </div>
             </div>
@@ -252,12 +266,12 @@
             <!-- Glow ambient effect -->
             <div class="absolute -inset-1.5 bg-gradient-to-r from-brand-500 to-teal-500 rounded-3xl blur-xl opacity-35 transition duration-1000"></div>
             
-            <div class="relative rounded-3xl overflow-hidden bg-white/95 dark:bg-slate-900/95 backdrop-blur-md hero-board-shadow p-3">
+            <div class="relative rounded-3xl overflow-hidden bg-white/95 dark:bg-zinc-900/95 backdrop-blur-md hero-board-shadow p-3">
               <div class="aspect-[520/570] rounded-2xl overflow-hidden relative group shadow-md" style="aspect-ratio: 520 / 570;">
                 <!-- Professional Portrait (Client Provided Image in Exact 520x570 Dimensions with Clean Eyes & Studio Glow) -->
                 <img id="hero-profile-img" src="assets/images/profile-client.jpg?v=2" onerror="this.onerror=null; this.src='assets/images/profile-luminous.png';" alt="MD Rasel Hossen - Client Portrait" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" loading="eager">
                 
-                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-zinc-950/85 via-zinc-950/20 to-transparent"></div>
                 
                 <div class="absolute bottom-4 left-4 right-4 text-white">
                   <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-brand-500/80 backdrop-blur-sm text-[10px] font-bold uppercase tracking-wider mb-1.5">
@@ -266,33 +280,33 @@
                   </div>
                   <h3 class="text-xl font-heading font-bold" data-i18n="cv_head_name">MD Rasel Hossen</h3>
                   <p class="text-xs text-brand-200 font-medium" data-i18n="hero_photo_badge_institution">Dhaka Govt Alia Madrasah</p>
-                  <p class="text-[11px] text-slate-300" data-i18n="hero_photo_badge_program">Honours in Al-Hadith & Islamic Studies</p>
+                  <p class="text-[11px] text-zinc-300" data-i18n="hero_photo_badge_program">Honours in Al-Hadith & Islamic Studies</p>
                 </div>
               </div>
 
               <!-- Floating Badges on Card -->
               <div class="mt-3 grid grid-cols-2 gap-2 text-xs font-medium">
-                <div class="flex items-center gap-2 p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800/80 text-slate-700 dark:text-slate-200">
+                <div class="flex items-center gap-2 p-2.5 rounded-xl bg-zinc-100 dark:bg-zinc-800/80 text-zinc-700 dark:text-zinc-200">
                   <i class="fa-solid fa-certificate text-brand-500"></i>
                   <span data-i18n="hero_photo_tag_nsda">NSDA Level-3 Certified</span>
                 </div>
-                <div class="flex items-center gap-2 p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800/80 text-slate-700 dark:text-slate-200">
+                <div class="flex items-center gap-2 p-2.5 rounded-xl bg-zinc-100 dark:bg-zinc-800/80 text-zinc-700 dark:text-zinc-200">
                   <i class="fa-solid fa-briefcase text-teal-500"></i>
                   <span data-i18n="hero_photo_tag_ops">Business Operations</span>
                 </div>
               </div>
 
               <!-- Interactive Portrait Mode Toggle (3 styles) -->
-              <div class="mt-2.5 flex items-center justify-between gap-1 p-1 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs">
+              <div class="mt-2.5 flex items-center justify-between gap-1 p-1 rounded-xl bg-zinc-100 dark:bg-zinc-800 text-xs">
                 <button id="btn-portrait-client" onclick="setPortraitMode('client')" type="button" class="flex-1 py-1 px-1.5 rounded-lg font-semibold bg-brand-600 text-white transition-all text-[10px] sm:text-[11px] flex items-center justify-center gap-1">
                   <i class="fa-solid fa-check text-white text-[10px]"></i>
                   <span>Client (520x570)</span>
                 </button>
-                <button id="btn-portrait-luminous" onclick="setPortraitMode('luminous')" type="button" class="flex-1 py-1 px-1.5 rounded-lg font-semibold bg-transparent text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-all text-[10px] sm:text-[11px] flex items-center justify-center gap-1">
+                <button id="btn-portrait-luminous" onclick="setPortraitMode('luminous')" type="button" class="flex-1 py-1 px-1.5 rounded-lg font-semibold bg-transparent text-zinc-600 dark:text-zinc-300 hover:text-zinc-900 dark:hover:text-white transition-all text-[10px] sm:text-[11px] flex items-center justify-center gap-1">
                   <i class="fa-solid fa-wand-magic-sparkles text-amber-400 text-[10px]"></i>
                   <span>Luminous</span>
                 </button>
-                <button id="btn-portrait-original" onclick="setPortraitMode('original')" type="button" class="flex-1 py-1 px-1.5 rounded-lg font-semibold bg-transparent text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-all text-[10px] sm:text-[11px] flex items-center justify-center gap-1">
+                <button id="btn-portrait-original" onclick="setPortraitMode('original')" type="button" class="flex-1 py-1 px-1.5 rounded-lg font-semibold bg-transparent text-zinc-600 dark:text-zinc-300 hover:text-zinc-900 dark:hover:text-white transition-all text-[10px] sm:text-[11px] flex items-center justify-center gap-1">
                   <i class="fa-regular fa-image text-[10px]"></i>
                   <span>Original</span>
                 </button>
@@ -306,7 +320,7 @@
   </section>
 
   <!-- About Me Section -->
-  <section id="about" class="py-20 bg-white dark:bg-slate-900/60 border-y border-slate-200/80 dark:border-slate-800/80">
+  <section id="about" class="py-20 bg-white dark:bg-zinc-900/60 border-y border-zinc-200/80 dark:border-zinc-800/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <!-- Section Eyebrow & Title -->
@@ -314,10 +328,10 @@
         <span class="text-xs font-bold uppercase tracking-widest text-brand-600 dark:text-brand-400 bg-brand-50 dark:bg-brand-950/60 px-3 py-1 rounded-full border border-brand-200 dark:border-brand-800" data-i18n="about_eyebrow">
           My Journey & Background
         </span>
-        <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight" data-i18n="about_title">
+        <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-zinc-900 dark:text-white tracking-tight" data-i18n="about_title">
           Grounded in Ethics, Driven by Operational Discipline
         </h2>
-        <p class="text-slate-600 dark:text-slate-300 text-base sm:text-lg" data-i18n="about_subtitle">
+        <p class="text-zinc-600 dark:text-zinc-300 text-base sm:text-lg" data-i18n="about_subtitle">
           From rural roots in Cumilla to academic honors in Dhaka, combining strong personal values with modern computing and enterprise management.
         </p>
       </div>
@@ -325,7 +339,7 @@
       <!-- Narrative Story Grid -->
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
         <!-- Story Column -->
-        <div class="lg:col-span-7 space-y-6 text-slate-600 dark:text-slate-300 leading-relaxed text-base">
+        <div class="lg:col-span-7 space-y-6 text-zinc-600 dark:text-zinc-300 leading-relaxed text-base">
           <p data-i18n="about_p1">
             I was born and raised in Korpati, Nangalkot, Cumilla. Early on, I was taught that steadfast honesty, humility, and rigorous discipline form the foundation of any enduring enterprise. This philosophy has shaped every step of my academic and vocational journey.
           </p>
@@ -335,43 +349,43 @@
           <p data-i18n="about_p3">
             Recognizing the demands of today's business landscape, I coupled my moral studies with rigorous technical training. I achieved national certification as an NSDA Level-3 Computer Operator, mastered spreadsheet modeling and office automation, and completed professional Small Business Management certification under the As-Sunnah Skill Development Institute.
           </p>
-          <p class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border-l-4 border-brand-500 text-slate-700 dark:text-slate-200 font-medium italic" data-i18n="about_quote">
+          <p class="p-4 rounded-2xl bg-zinc-50 dark:bg-zinc-800/60 border-l-4 border-brand-500 text-zinc-700 dark:text-zinc-200 font-medium italic" data-i18n="about_quote">
             "My mission is to integrate ethical transparency with modern corporate efficiency—bringing precision to bookkeeping, clarity to operations, and high accountability to team goals."
           </p>
         </div>
 
         <!-- 4 Core Pillars Grid -->
         <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-800 space-y-3">
+          <div class="p-6 rounded-2xl bg-zinc-50 dark:bg-zinc-800/50 border border-zinc-200/80 dark:border-zinc-800 space-y-3 interactive-beam-card">
             <div class="w-10 h-10 rounded-xl bg-brand-100 dark:bg-brand-900/50 text-brand-600 dark:text-brand-400 flex items-center justify-center text-lg">
               <i class="fa-solid fa-scale-balanced"></i>
             </div>
-            <h4 class="font-heading font-bold text-slate-900 dark:text-white" data-i18n="about_card1_title">High Integrity</h4>
-            <p class="text-xs text-slate-500 dark:text-slate-400" data-i18n="about_card1_desc">Moral clarity, complete transparency in cash handling, and trustworthy record-keeping.</p>
+            <h4 class="font-heading font-bold text-zinc-900 dark:text-white" data-i18n="about_card1_title">High Integrity</h4>
+            <p class="text-xs text-zinc-500 dark:text-zinc-400" data-i18n="about_card1_desc">Moral clarity, complete transparency in cash handling, and trustworthy record-keeping.</p>
           </div>
 
-          <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-800 space-y-3">
+          <div class="p-6 rounded-2xl bg-zinc-50 dark:bg-zinc-800/50 border border-zinc-200/80 dark:border-zinc-800 space-y-3 interactive-beam-card">
             <div class="w-10 h-10 rounded-xl bg-teal-100 dark:bg-teal-900/50 text-teal-600 dark:text-teal-400 flex items-center justify-center text-lg">
               <i class="fa-solid fa-desktop"></i>
             </div>
-            <h4 class="font-heading font-bold text-slate-900 dark:text-white" data-i18n="about_card2_title">NSDA Level-3 IT</h4>
-            <p class="text-xs text-slate-500 dark:text-slate-400" data-i18n="about_card2_desc">Advanced MS Office, spreadsheet data modeling, bilingual typing, and database precision.</p>
+            <h4 class="font-heading font-bold text-zinc-900 dark:text-white" data-i18n="about_card2_title">NSDA Level-3 IT</h4>
+            <p class="text-xs text-zinc-500 dark:text-zinc-400" data-i18n="about_card2_desc">Advanced MS Office, spreadsheet data modeling, bilingual typing, and database precision.</p>
           </div>
 
-          <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-800 space-y-3">
+          <div class="p-6 rounded-2xl bg-zinc-50 dark:bg-zinc-800/50 border border-zinc-200/80 dark:border-zinc-800 space-y-3 interactive-beam-card">
             <div class="w-10 h-10 rounded-xl bg-brand-100 dark:bg-brand-900/50 text-brand-600 dark:text-brand-400 flex items-center justify-center text-lg">
               <i class="fa-solid fa-chart-line"></i>
             </div>
-            <h4 class="font-heading font-bold text-slate-900 dark:text-white" data-i18n="about_card3_title">Business Acumen</h4>
-            <p class="text-xs text-slate-500 dark:text-slate-400" data-i18n="about_card3_desc">Trained in cash flow, expense monitoring, inventory controls, and commercial ethics.</p>
+            <h4 class="font-heading font-bold text-zinc-900 dark:text-white" data-i18n="about_card3_title">Business Acumen</h4>
+            <p class="text-xs text-zinc-500 dark:text-zinc-400" data-i18n="about_card3_desc">Trained in cash flow, expense monitoring, inventory controls, and commercial ethics.</p>
           </div>
 
-          <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-800 space-y-3">
+          <div class="p-6 rounded-2xl bg-zinc-50 dark:bg-zinc-800/50 border border-zinc-200/80 dark:border-zinc-800 space-y-3 interactive-beam-card">
             <div class="w-10 h-10 rounded-xl bg-teal-100 dark:bg-teal-900/50 text-teal-600 dark:text-teal-400 flex items-center justify-center text-lg">
               <i class="fa-solid fa-user-tie"></i>
             </div>
-            <h4 class="font-heading font-bold text-slate-900 dark:text-white" data-i18n="about_card4_title">Leadership</h4>
-            <p class="text-xs text-slate-500 dark:text-slate-400" data-i18n="about_card4_desc">Classroom teaching, Quran recitation pedagogy, active listening, and punctuality.</p>
+            <h4 class="font-heading font-bold text-zinc-900 dark:text-white" data-i18n="about_card4_title">Leadership</h4>
+            <p class="text-xs text-zinc-500 dark:text-zinc-400" data-i18n="about_card4_desc">Classroom teaching, Quran recitation pedagogy, active listening, and punctuality.</p>
           </div>
         </div>
       </div>
@@ -380,7 +394,7 @@
   </section>
 
   <!-- Core Competencies & Skills Section with Dynamic Filter Tabs -->
-  <section id="skills" class="py-20 bg-slate-50 dark:bg-slate-950">
+  <section id="skills" class="py-20 bg-zinc-50 dark:bg-zinc-950">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <!-- Section Eyebrow & Title -->
@@ -388,10 +402,10 @@
         <span class="text-xs font-bold uppercase tracking-widest text-brand-600 dark:text-brand-400 bg-brand-50 dark:bg-brand-950/60 px-3 py-1 rounded-full border border-brand-200 dark:border-brand-800" data-i18n="skills_eyebrow">
           Professional Expertise
         </span>
-        <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight" data-i18n="skills_title">
+        <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-zinc-900 dark:text-white tracking-tight" data-i18n="skills_title">
           Core Competencies & Skill Matrix
         </h2>
-        <p class="text-slate-600 dark:text-slate-300 text-base sm:text-lg" data-i18n="skills_subtitle">
+        <p class="text-zinc-600 dark:text-zinc-300 text-base sm:text-lg" data-i18n="skills_subtitle">
           A balanced profile combining certified technical proficiency, business operations, and organizational leadership.
         </p>
       </div>
@@ -403,17 +417,17 @@
           <span data-i18n="skills_tab_all">All Competencies</span>
         </button>
 
-        <button type="button" data-filter="it" class="skill-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-brand-500">
+        <button type="button" data-filter="it" class="skill-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-white dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-zinc-200 dark:border-zinc-700 hover:border-brand-500">
           <i class="fa-solid fa-laptop-code mr-1.5 text-brand-500"></i>
           <span data-i18n="skills_tab_it">IT & Computing</span>
         </button>
 
-        <button type="button" data-filter="business" class="skill-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-teal-500">
+        <button type="button" data-filter="business" class="skill-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-white dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-zinc-200 dark:border-zinc-700 hover:border-teal-500">
           <i class="fa-solid fa-chart-pie mr-1.5 text-teal-500"></i>
           <span data-i18n="skills_tab_biz">Business & Accounts</span>
         </button>
 
-        <button type="button" data-filter="leadership" class="skill-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-brand-500">
+        <button type="button" data-filter="leadership" class="skill-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-white dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-zinc-200 dark:border-zinc-700 hover:border-brand-500">
           <i class="fa-solid fa-users-gear mr-1.5 text-brand-500"></i>
           <span data-i18n="skills_tab_lead">Leadership & Ethics</span>
         </button>
@@ -423,22 +437,22 @@
       <div id="skills-grid" class="grid grid-cols-1 md:grid-cols-3 gap-8 relative min-h-[460px]">
         
         <!-- Pillar 1: IT & Computing -->
-        <div class="skill-card rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-8 shadow-sm hover:shadow-md transition-shadow space-y-6" data-category="it">
+        <div class="skill-card interactive-beam-card rounded-3xl bg-white dark:bg-zinc-900 border border-zinc-200/80 dark:border-zinc-800 p-8 shadow-sm hover:shadow-md transition-shadow space-y-6" data-category="it">
           <div class="flex items-center gap-4">
             <div class="w-12 h-12 rounded-2xl bg-brand-100 dark:bg-brand-900/40 text-brand-600 dark:text-brand-400 flex items-center justify-center text-xl">
               <i class="fa-solid fa-laptop-code"></i>
             </div>
             <div>
               <span class="text-xs font-semibold uppercase tracking-wider text-brand-600 dark:text-brand-400" data-i18n="skills_p1_badge">NSDA Standard</span>
-              <h3 class="font-heading font-bold text-xl text-slate-900 dark:text-white" data-i18n="skills_p1_title">IT & Computing</h3>
+              <h3 class="font-heading font-bold text-xl text-zinc-900 dark:text-white" data-i18n="skills_p1_title">IT & Computing</h3>
             </div>
           </div>
 
-          <p class="text-sm text-slate-600 dark:text-slate-400" data-i18n="skills_p1_desc">
+          <p class="text-sm text-zinc-600 dark:text-zinc-400" data-i18n="skills_p1_desc">
             Certified Level-3 Computer Operator under the National Skills Development Authority (NSDA), PMO Bangladesh.
           </p>
 
-          <ul class="space-y-3.5 text-sm text-slate-700 dark:text-slate-300">
+          <ul class="space-y-3.5 text-sm text-zinc-700 dark:text-zinc-300">
             <li class="flex items-start gap-3">
               <i class="fa-solid fa-circle-check text-brand-500 mt-1"></i>
               <span data-i18n="skills_p1_item1"><strong>MS Excel:</strong> Formulas, spreadsheets, financial entries, pivot analysis</span>
@@ -461,30 +475,30 @@
             </li>
           </ul>
 
-          <div class="pt-4 border-t border-slate-100 dark:border-slate-800">
-            <span class="inline-block px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-xs font-semibold text-slate-600 dark:text-slate-300">
+          <div class="pt-4 border-t border-zinc-100 dark:border-zinc-800">
+            <span class="inline-block px-3 py-1 rounded-full bg-zinc-100 dark:bg-zinc-800 text-xs font-semibold text-zinc-600 dark:text-zinc-300">
               NSDA Level-3 Certified
             </span>
           </div>
         </div>
 
         <!-- Pillar 2: Business Management & Accounts -->
-        <div class="skill-card rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-8 shadow-sm hover:shadow-md transition-shadow space-y-6" data-category="business">
+        <div class="skill-card interactive-beam-card rounded-3xl bg-white dark:bg-zinc-900 border border-zinc-200/80 dark:border-zinc-800 p-8 shadow-sm hover:shadow-md transition-shadow space-y-6" data-category="business">
           <div class="flex items-center gap-4">
             <div class="w-12 h-12 rounded-2xl bg-teal-100 dark:bg-teal-900/40 text-teal-600 dark:text-teal-400 flex items-center justify-center text-xl">
               <i class="fa-solid fa-chart-pie"></i>
             </div>
             <div>
               <span class="text-xs font-semibold uppercase tracking-wider text-teal-600 dark:text-teal-400" data-i18n="skills_p2_badge">As-Sunnah SDI</span>
-              <h3 class="font-heading font-bold text-xl text-slate-900 dark:text-white" data-i18n="skills_p2_title">Business Operations</h3>
+              <h3 class="font-heading font-bold text-xl text-zinc-900 dark:text-white" data-i18n="skills_p2_title">Business Operations</h3>
             </div>
           </div>
 
-          <p class="text-sm text-slate-600 dark:text-slate-400" data-i18n="skills_p2_desc">
+          <p class="text-sm text-zinc-600 dark:text-zinc-400" data-i18n="skills_p2_desc">
             Structured training from As-Sunnah Skill Development Institute covering small enterprise execution and bookkeeping.
           </p>
 
-          <ul class="space-y-3.5 text-sm text-slate-700 dark:text-slate-300">
+          <ul class="space-y-3.5 text-sm text-zinc-700 dark:text-zinc-300">
             <li class="flex items-start gap-3">
               <i class="fa-solid fa-circle-check text-teal-500 mt-1"></i>
               <span data-i18n="skills_p2_item1"><strong>Bookkeeping:</strong> Daily cash inflow/outflow, voucher audits, ledger balances</span>
@@ -507,30 +521,30 @@
             </li>
           </ul>
 
-          <div class="pt-4 border-t border-slate-100 dark:border-slate-800">
-            <span class="inline-block px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-xs font-semibold text-slate-600 dark:text-slate-300">
+          <div class="pt-4 border-t border-zinc-100 dark:border-zinc-800">
+            <span class="inline-block px-3 py-1 rounded-full bg-zinc-100 dark:bg-zinc-800 text-xs font-semibold text-zinc-600 dark:text-zinc-300">
               Certified Small Business Manager
             </span>
           </div>
         </div>
 
         <!-- Pillar 3: Leadership & Communication -->
-        <div class="skill-card rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-8 shadow-sm hover:shadow-md transition-shadow space-y-6" data-category="leadership">
+        <div class="skill-card interactive-beam-card rounded-3xl bg-white dark:bg-zinc-900 border border-zinc-200/80 dark:border-zinc-800 p-8 shadow-sm hover:shadow-md transition-shadow space-y-6" data-category="leadership">
           <div class="flex items-center gap-4">
             <div class="w-12 h-12 rounded-2xl bg-brand-100 dark:bg-brand-900/40 text-brand-600 dark:text-brand-400 flex items-center justify-center text-xl">
               <i class="fa-solid fa-users-gear"></i>
             </div>
             <div>
               <span class="text-xs font-semibold uppercase tracking-wider text-brand-600 dark:text-brand-400" data-i18n="skills_p3_badge">Interpersonal</span>
-              <h3 class="font-heading font-bold text-xl text-slate-900 dark:text-white" data-i18n="skills_p3_title">Leadership & Ethics</h3>
+              <h3 class="font-heading font-bold text-xl text-zinc-900 dark:text-white" data-i18n="skills_p3_title">Leadership & Ethics</h3>
             </div>
           </div>
 
-          <p class="text-sm text-slate-600 dark:text-slate-400" data-i18n="skills_p3_desc">
+          <p class="text-sm text-zinc-600 dark:text-zinc-400" data-i18n="skills_p3_desc">
             Pedagogical experience through Darul Qirat Fultoli Trust teaching appointment and community engagement.
           </p>
 
-          <ul class="space-y-3.5 text-sm text-slate-700 dark:text-slate-300">
+          <ul class="space-y-3.5 text-sm text-zinc-700 dark:text-zinc-300">
             <li class="flex items-start gap-3">
               <i class="fa-solid fa-circle-check text-brand-500 mt-1"></i>
               <span data-i18n="skills_p3_item1"><strong>Pedagogy & Teaching:</strong> Appointed instructor for Quranic recitation (Ramadan 2026)</span>
@@ -553,8 +567,8 @@
             </li>
           </ul>
 
-          <div class="pt-4 border-t border-slate-100 dark:border-slate-800">
-            <span class="inline-block px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-xs font-semibold text-slate-600 dark:text-slate-300">
+          <div class="pt-4 border-t border-zinc-100 dark:border-zinc-800">
+            <span class="inline-block px-3 py-1 rounded-full bg-zinc-100 dark:bg-zinc-800 text-xs font-semibold text-zinc-600 dark:text-zinc-300">
               Certified Instructor (Darul Qirat)
             </span>
           </div>
@@ -566,7 +580,7 @@
   </section>
 
   <!-- Education Timeline Section -->
-  <section id="education" class="py-20 bg-white dark:bg-slate-900/60 border-y border-slate-200/80 dark:border-slate-800/80">
+  <section id="education" class="py-20 bg-white dark:bg-zinc-900/60 border-y border-zinc-200/80 dark:border-zinc-800/80">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <!-- Section Eyebrow & Title -->
@@ -574,10 +588,10 @@
         <span class="text-xs font-bold uppercase tracking-widest text-brand-600 dark:text-brand-400 bg-brand-50 dark:bg-brand-950/60 px-3 py-1 rounded-full border border-brand-200 dark:border-brand-800" data-i18n="edu_eyebrow">
           Academic Track Record
         </span>
-        <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight" data-i18n="edu_title">
+        <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-zinc-900 dark:text-white tracking-tight" data-i18n="edu_title">
           Education & Academic Milestones
         </h2>
-        <p class="text-slate-600 dark:text-slate-300 text-base sm:text-lg" data-i18n="edu_subtitle">
+        <p class="text-zinc-600 dark:text-zinc-300 text-base sm:text-lg" data-i18n="edu_subtitle">
           A continuous record of academic dedication from primary school to undergraduate studies.
         </p>
       </div>
@@ -587,25 +601,25 @@
         
         <!-- Timeline Item 1: Honours -->
         <div class="relative timeline-item pl-8 sm:pl-10 pb-8">
-          <div class="absolute -left-5 sm:-left-6 top-1 w-10 h-10 rounded-full bg-brand-600 text-white flex items-center justify-center font-bold text-sm shadow-md ring-4 ring-white dark:ring-slate-900">
+          <div class="absolute -left-5 sm:-left-6 top-1 w-10 h-10 rounded-full bg-brand-600 text-white flex items-center justify-center font-bold text-sm shadow-md ring-4 ring-white dark:ring-zinc-900">
             <i class="fa-solid fa-graduation-cap text-base"></i>
           </div>
-          <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/50 transition-colors">
+          <div class="p-6 rounded-2xl bg-zinc-50 dark:bg-zinc-800/60 border border-zinc-200/80 dark:border-zinc-800 hover:border-brand-500/50 transition-colors">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
               <span class="px-2.5 py-1 text-xs font-bold rounded-lg bg-brand-100 text-brand-800 dark:bg-brand-950/80 dark:text-brand-300" data-i18n="edu_1_status">
                 Current Program (Ongoing)
               </span>
-              <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">
+              <span class="text-xs font-semibold text-zinc-500 dark:text-zinc-400">
                 <i class="fa-regular fa-clock mr-1"></i><span data-i18n="edu_1_time">Present</span>
               </span>
             </div>
-            <h3 class="text-xl font-heading font-bold text-slate-900 dark:text-white" data-i18n="edu_1_title">
+            <h3 class="text-xl font-heading font-bold text-zinc-900 dark:text-white" data-i18n="edu_1_title">
               Honours (Undergraduate) in Al-Hadith & Islamic Studies
             </h3>
             <p class="text-base font-semibold text-brand-700 dark:text-brand-400 mt-1" data-i18n="edu_1_inst">
               Dhaka Govt Alia Madrasah
             </p>
-            <p class="text-sm text-slate-600 dark:text-slate-300 mt-2" data-i18n="edu_1_desc">
+            <p class="text-sm text-zinc-600 dark:text-zinc-300 mt-2" data-i18n="edu_1_desc">
               Deep study of classical Hadith methodology, jurisprudence, moral ethics, Arabic literature, and critical textual evaluation.
             </p>
           </div>
@@ -613,25 +627,25 @@
 
         <!-- Timeline Item 2: Alim (HSC) -->
         <div class="relative timeline-item pl-8 sm:pl-10 pb-8">
-          <div class="absolute -left-5 sm:-left-6 top-1 w-10 h-10 rounded-full bg-teal-600 text-white flex items-center justify-center font-bold text-sm shadow-md ring-4 ring-white dark:ring-slate-900">
+          <div class="absolute -left-5 sm:-left-6 top-1 w-10 h-10 rounded-full bg-teal-600 text-white flex items-center justify-center font-bold text-sm shadow-md ring-4 ring-white dark:ring-zinc-900">
             <i class="fa-solid fa-award text-base"></i>
           </div>
-          <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-800 hover:border-teal-500/50 transition-colors">
+          <div class="p-6 rounded-2xl bg-zinc-50 dark:bg-zinc-800/60 border border-zinc-200/80 dark:border-zinc-800 hover:border-teal-500/50 transition-colors">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
               <span class="px-2.5 py-1 text-xs font-bold rounded-lg bg-teal-100 text-teal-800 dark:bg-teal-950/80 dark:text-teal-300" data-i18n="edu_2_status">
                 Result: GPA 4.71 / 5.00
               </span>
-              <span class="text-xs font-semibold text-slate-500 dark:text-slate-400" data-i18n="edu_2_time">
+              <span class="text-xs font-semibold text-zinc-500 dark:text-zinc-400" data-i18n="edu_2_time">
                 Passing Year: 2025
               </span>
             </div>
-            <h3 class="text-xl font-heading font-bold text-slate-900 dark:text-white" data-i18n="edu_2_title">
+            <h3 class="text-xl font-heading font-bold text-zinc-900 dark:text-white" data-i18n="edu_2_title">
               Alim (HSC Equivalent)
             </h3>
             <p class="text-base font-semibold text-teal-700 dark:text-teal-400 mt-1" data-i18n="edu_2_inst">
               Abeda Noor Fazil Madrasah
             </p>
-            <p class="text-sm text-slate-600 dark:text-slate-300 mt-2" data-i18n="edu_2_desc">
+            <p class="text-sm text-zinc-600 dark:text-zinc-300 mt-2" data-i18n="edu_2_desc">
               Achieved high marks across Arabic, Islamic studies, and general academic subjects, demonstrating exceptional dedication.
             </p>
           </div>
@@ -639,26 +653,26 @@
 
         <!-- Timeline Item 3: Dakhil (SSC) -->
         <div class="relative timeline-item pl-8 sm:pl-10 pb-8">
-          <div class="absolute -left-5 sm:-left-6 top-1 w-10 h-10 rounded-full bg-brand-600 text-white flex items-center justify-center font-bold text-sm shadow-md ring-4 ring-white dark:ring-slate-900">
+          <div class="absolute -left-5 sm:-left-6 top-1 w-10 h-10 rounded-full bg-brand-600 text-white flex items-center justify-center font-bold text-sm shadow-md ring-4 ring-white dark:ring-zinc-900">
             <i class="fa-solid fa-star text-base"></i>
           </div>
-          <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/50 transition-colors">
+          <div class="p-6 rounded-2xl bg-zinc-50 dark:bg-zinc-800/60 border border-zinc-200/80 dark:border-zinc-800 hover:border-brand-500/50 transition-colors">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
               <span class="px-2.5 py-1 text-xs font-bold rounded-lg bg-amber-100 text-amber-800 dark:bg-amber-950/80 dark:text-amber-300 flex items-center gap-1">
                 <i class="fa-solid fa-crown text-amber-500"></i>
                 <span data-i18n="edu_3_status">Golden GPA 5.00 / 5.00</span>
               </span>
-              <span class="text-xs font-semibold text-slate-500 dark:text-slate-400" data-i18n="edu_3_time">
+              <span class="text-xs font-semibold text-zinc-500 dark:text-zinc-400" data-i18n="edu_3_time">
                 Passing Year: 2023
               </span>
             </div>
-            <h3 class="text-xl font-heading font-bold text-slate-900 dark:text-white" data-i18n="edu_3_title">
+            <h3 class="text-xl font-heading font-bold text-zinc-900 dark:text-white" data-i18n="edu_3_title">
               Dakhil (SSC Equivalent)
             </h3>
             <p class="text-base font-semibold text-brand-700 dark:text-brand-400 mt-1" data-i18n="edu_3_inst">
               Abeda Noor Fazil Madrasah
             </p>
-            <p class="text-sm text-slate-600 dark:text-slate-300 mt-2" data-i18n="edu_3_desc">
+            <p class="text-sm text-zinc-600 dark:text-zinc-300 mt-2" data-i18n="edu_3_desc">
               Secured the highest possible academic score (Golden GPA 5.00), demonstrating exceptional mastery across the secondary curriculum.
             </p>
           </div>
@@ -666,25 +680,25 @@
 
         <!-- Timeline Item 4: JDC -->
         <div class="relative timeline-item pl-8 sm:pl-10 pb-8">
-          <div class="absolute -left-5 sm:-left-6 top-1 w-10 h-10 rounded-full bg-slate-600 text-white flex items-center justify-center font-bold text-sm shadow-md ring-4 ring-white dark:ring-slate-900">
+          <div class="absolute -left-5 sm:-left-6 top-1 w-10 h-10 rounded-full bg-zinc-600 text-white flex items-center justify-center font-bold text-sm shadow-md ring-4 ring-white dark:ring-zinc-900">
             <i class="fa-solid fa-book-open text-base"></i>
           </div>
-          <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-800 hover:border-slate-400 transition-colors">
+          <div class="p-6 rounded-2xl bg-zinc-50 dark:bg-zinc-800/60 border border-zinc-200/80 dark:border-zinc-800 hover:border-zinc-400 transition-colors">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="px-2.5 py-1 text-xs font-bold rounded-lg bg-slate-200 text-slate-800 dark:bg-slate-700 dark:text-slate-200" data-i18n="edu_4_status">
+              <span class="px-2.5 py-1 text-xs font-bold rounded-lg bg-zinc-200 text-zinc-800 dark:bg-zinc-700 dark:text-zinc-200" data-i18n="edu_4_status">
                 Status: Passed
               </span>
-              <span class="text-xs font-semibold text-slate-500 dark:text-slate-400" data-i18n="edu_4_time">
+              <span class="text-xs font-semibold text-zinc-500 dark:text-zinc-400" data-i18n="edu_4_time">
                 Passing Year: 2020
               </span>
             </div>
-            <h3 class="text-xl font-heading font-bold text-slate-900 dark:text-white" data-i18n="edu_4_title">
+            <h3 class="text-xl font-heading font-bold text-zinc-900 dark:text-white" data-i18n="edu_4_title">
               JDC (Junior Dakhil Certificate)
             </h3>
-            <p class="text-base font-semibold text-slate-700 dark:text-slate-300 mt-1" data-i18n="edu_4_inst">
+            <p class="text-base font-semibold text-zinc-700 dark:text-zinc-300 mt-1" data-i18n="edu_4_inst">
               Abeda Noor Fazil Madrasah
             </p>
-            <p class="text-sm text-slate-600 dark:text-slate-300 mt-2" data-i18n="edu_4_desc">
+            <p class="text-sm text-zinc-600 dark:text-zinc-300 mt-2" data-i18n="edu_4_desc">
               Completed junior secondary education with a solid foundation in languages, mathematics, and ethics.
             </p>
           </div>
@@ -692,25 +706,25 @@
 
         <!-- Timeline Item 5: PSC -->
         <div class="relative timeline-item pl-8 sm:pl-10">
-          <div class="absolute -left-5 sm:-left-6 top-1 w-10 h-10 rounded-full bg-brand-700 text-white flex items-center justify-center font-bold text-sm shadow-md ring-4 ring-white dark:ring-slate-900">
+          <div class="absolute -left-5 sm:-left-6 top-1 w-10 h-10 rounded-full bg-brand-700 text-white flex items-center justify-center font-bold text-sm shadow-md ring-4 ring-white dark:ring-zinc-900">
             <i class="fa-solid fa-school text-base"></i>
           </div>
-          <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/50 transition-colors">
+          <div class="p-6 rounded-2xl bg-zinc-50 dark:bg-zinc-800/60 border border-zinc-200/80 dark:border-zinc-800 hover:border-brand-500/50 transition-colors">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
               <span class="px-2.5 py-1 text-xs font-bold rounded-lg bg-brand-100 text-brand-800 dark:bg-brand-950/80 dark:text-brand-300" data-i18n="edu_5_status">
                 Result: GPA 4.56 / 5.00
               </span>
-              <span class="text-xs font-semibold text-slate-500 dark:text-slate-400" data-i18n="edu_5_time">
+              <span class="text-xs font-semibold text-zinc-500 dark:text-zinc-400" data-i18n="edu_5_time">
                 Passing Year: 2018
               </span>
             </div>
-            <h3 class="text-xl font-heading font-bold text-slate-900 dark:text-white" data-i18n="edu_5_title">
+            <h3 class="text-xl font-heading font-bold text-zinc-900 dark:text-white" data-i18n="edu_5_title">
               PSC (Primary Samaponi Certificate)
             </h3>
             <p class="text-base font-semibold text-brand-700 dark:text-brand-400 mt-1" data-i18n="edu_5_inst">
               Baytush Sharaf Adarsha Kamil Madrasah
             </p>
-            <p class="text-sm text-slate-600 dark:text-slate-300 mt-2" data-i18n="edu_5_desc">
+            <p class="text-sm text-zinc-600 dark:text-zinc-300 mt-2" data-i18n="edu_5_desc">
               Outstanding primary school completion with GPA 4.56, initiating a sustained habit of high academic achievement.
             </p>
           </div>
@@ -722,7 +736,7 @@
   </section>
 
   <!-- Professional Certifications & Training Section -->
-  <section id="certifications" class="py-20 bg-slate-50 dark:bg-slate-950">
+  <section id="certifications" class="py-20 bg-zinc-50 dark:bg-zinc-950">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <!-- Section Eyebrow & Title -->
@@ -730,10 +744,10 @@
         <span class="text-xs font-bold uppercase tracking-widest text-brand-600 dark:text-brand-400 bg-brand-50 dark:bg-brand-950/60 px-3 py-1 rounded-full border border-brand-200 dark:border-brand-800" data-i18n="cert_eyebrow">
           Recognized Credentials
         </span>
-        <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight" data-i18n="cert_title">
+        <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-zinc-900 dark:text-white tracking-tight" data-i18n="cert_title">
           Professional Certifications & Training
         </h2>
-        <p class="text-slate-600 dark:text-slate-300 text-base sm:text-lg" data-i18n="cert_subtitle">
+        <p class="text-zinc-600 dark:text-zinc-300 text-base sm:text-lg" data-i18n="cert_subtitle">
           Official national and institutional credentials validating technical competence, business readiness, and leadership.
         </p>
       </div>
@@ -742,7 +756,7 @@
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
         
         <!-- Cert 1: NSDA Level-3 -->
-        <div class="p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:shadow-md transition-all space-y-4">
+        <div class="p-8 rounded-3xl bg-white dark:bg-zinc-900 border border-zinc-200/80 dark:border-zinc-800 shadow-sm hover:shadow-md transition-all space-y-4 interactive-beam-card">
           <div class="flex items-start justify-between gap-4">
             <div class="w-14 h-14 rounded-2xl bg-brand-100 dark:bg-brand-900/40 text-brand-600 dark:text-brand-400 flex items-center justify-center text-2xl shrink-0">
               <i class="fa-solid fa-id-card-clip"></i>
@@ -752,25 +766,25 @@
             </span>
           </div>
           <div>
-            <h3 class="text-xl font-heading font-bold text-slate-900 dark:text-white" data-i18n="cert_1_title">
+            <h3 class="text-xl font-heading font-bold text-zinc-900 dark:text-white" data-i18n="cert_1_title">
               National Skills Standard Certificate - Computer Operation Level-3
             </h3>
             <p class="text-sm font-semibold text-brand-700 dark:text-brand-400 mt-1" data-i18n="cert_1_inst">
               National Skills Development Authority (NSDA), Prime Minister's Office, Bangladesh
             </p>
           </div>
-          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed" data-i18n="cert_1_desc">
+          <p class="text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed" data-i18n="cert_1_desc">
             Standardized qualification confirming competency in professional document composition, spreadsheet formulas, database maintenance, OS handling, and office workflow automation.
           </p>
           <div class="flex flex-wrap gap-2 pt-2">
-            <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">MS Office</span>
-            <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">Data Modeling</span>
-            <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">Database Management</span>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300 font-medium">MS Office</span>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300 font-medium">Data Modeling</span>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300 font-medium">Database Management</span>
           </div>
         </div>
 
         <!-- Cert 2: Small Business Management -->
-        <div class="p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:shadow-md transition-all space-y-4">
+        <div class="p-8 rounded-3xl bg-white dark:bg-zinc-900 border border-zinc-200/80 dark:border-zinc-800 shadow-sm hover:shadow-md transition-all space-y-4 interactive-beam-card">
           <div class="flex items-start justify-between gap-4">
             <div class="w-14 h-14 rounded-2xl bg-teal-100 dark:bg-teal-900/40 text-teal-600 dark:text-teal-400 flex items-center justify-center text-2xl shrink-0">
               <i class="fa-solid fa-briefcase"></i>
@@ -780,25 +794,25 @@
             </span>
           </div>
           <div>
-            <h3 class="text-xl font-heading font-bold text-slate-900 dark:text-white" data-i18n="cert_2_title">
+            <h3 class="text-xl font-heading font-bold text-zinc-900 dark:text-white" data-i18n="cert_2_title">
               Small Business Management Certification
             </h3>
             <p class="text-sm font-semibold text-teal-700 dark:text-teal-400 mt-1" data-i18n="cert_2_inst">
               As-Sunnah Skill Development Institute
             </p>
           </div>
-          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed" data-i18n="cert_2_desc">
+          <p class="text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed" data-i18n="cert_2_desc">
             Practical enterprise curriculum covering business strategy, cash flow management, inventory controls, customer relationship building, and Islamic commercial contracts.
           </p>
           <div class="flex flex-wrap gap-2 pt-2">
-            <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">Enterprise Management</span>
-            <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">Cash Flow</span>
-            <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">Bookkeeping</span>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300 font-medium">Enterprise Management</span>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300 font-medium">Cash Flow</span>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300 font-medium">Bookkeeping</span>
           </div>
         </div>
 
         <!-- Cert 3: Darul Qirat Course -->
-        <div class="p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:shadow-md transition-all space-y-4">
+        <div class="p-8 rounded-3xl bg-white dark:bg-zinc-900 border border-zinc-200/80 dark:border-zinc-800 shadow-sm hover:shadow-md transition-all space-y-4 interactive-beam-card">
           <div class="flex items-start justify-between gap-4">
             <div class="w-14 h-14 rounded-2xl bg-brand-100 dark:bg-brand-900/40 text-brand-600 dark:text-brand-400 flex items-center justify-center text-2xl shrink-0">
               <i class="fa-solid fa-book-quran"></i>
@@ -808,25 +822,25 @@
             </span>
           </div>
           <div>
-            <h3 class="text-xl font-heading font-bold text-slate-900 dark:text-white" data-i18n="cert_3_title">
+            <h3 class="text-xl font-heading font-bold text-zinc-900 dark:text-white" data-i18n="cert_3_title">
               Darul Qirat Intensive Quranic Recitation & Tajweed (6-Month Course)
             </h3>
             <p class="text-sm font-semibold text-brand-700 dark:text-brand-400 mt-1" data-i18n="cert_3_inst">
               Darul Qirat Majidiya Fultoli Trust
             </p>
           </div>
-          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed" data-i18n="cert_3_desc">
+          <p class="text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed" data-i18n="cert_3_desc">
             Completed comprehensive theoretical and practical recitation discipline under traditional sanad frameworks, instilling supreme phonetic accuracy and vocal mastery.
           </p>
           <div class="flex flex-wrap gap-2 pt-2">
-            <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">Tajweed</span>
-            <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">Phonetics</span>
-            <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">Moral Discipline</span>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300 font-medium">Tajweed</span>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300 font-medium">Phonetics</span>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300 font-medium">Moral Discipline</span>
           </div>
         </div>
 
         <!-- Cert 4: Teacher Appointment -->
-        <div class="p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm hover:shadow-md transition-all space-y-4">
+        <div class="p-8 rounded-3xl bg-white dark:bg-zinc-900 border border-zinc-200/80 dark:border-zinc-800 shadow-sm hover:shadow-md transition-all space-y-4 interactive-beam-card">
           <div class="flex items-start justify-between gap-4">
             <div class="w-14 h-14 rounded-2xl bg-teal-100 dark:bg-teal-900/40 text-teal-600 dark:text-teal-400 flex items-center justify-center text-2xl shrink-0">
               <i class="fa-solid fa-chalkboard-user"></i>
@@ -836,20 +850,20 @@
             </span>
           </div>
           <div>
-            <h3 class="text-xl font-heading font-bold text-slate-900 dark:text-white" data-i18n="cert_4_title">
+            <h3 class="text-xl font-heading font-bold text-zinc-900 dark:text-white" data-i18n="cert_4_title">
               Certified Instructor / Teacher Appointment
             </h3>
             <p class="text-sm font-semibold text-teal-700 dark:text-teal-400 mt-1" data-i18n="cert_4_inst">
               Darul Qirat Majidiya Fultoli Trust
             </p>
           </div>
-          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed" data-i18n="cert_4_desc">
+          <p class="text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed" data-i18n="cert_4_desc">
             Official appointment to instruct students during Ramadan 2026, overseeing student progression, recitation evaluation, classroom order, and moral guidance.
           </p>
           <div class="flex flex-wrap gap-2 pt-2">
-            <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">Pedagogy</span>
-            <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">Classroom Leadership</span>
-            <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium">Mentorship</span>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300 font-medium">Pedagogy</span>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300 font-medium">Classroom Leadership</span>
+            <span class="text-xs px-2.5 py-1 rounded-lg bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300 font-medium">Mentorship</span>
           </div>
         </div>
 
@@ -859,7 +873,7 @@
   </section>
 
   <!-- Career Vision & Entrepreneurial Goals Section -->
-  <section id="vision" class="py-20 bg-white dark:bg-slate-900/60 border-y border-slate-200/80 dark:border-slate-800/80">
+  <section id="vision" class="py-20 bg-white dark:bg-zinc-900/60 border-y border-zinc-200/80 dark:border-zinc-800/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <!-- Section Eyebrow & Title -->
@@ -867,10 +881,10 @@
         <span class="text-xs font-bold uppercase tracking-widest text-brand-600 dark:text-brand-400 bg-brand-50 dark:bg-brand-950/60 px-3 py-1 rounded-full border border-brand-200 dark:border-brand-800" data-i18n="vision_eyebrow">
           Strategic Trajectory
         </span>
-        <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight" data-i18n="vision_title">
+        <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-zinc-900 dark:text-white tracking-tight" data-i18n="vision_title">
           Career Vision & Entrepreneurial Ambition
         </h2>
-        <p class="text-slate-600 dark:text-slate-300 text-base sm:text-lg" data-i18n="vision_subtitle">
+        <p class="text-zinc-600 dark:text-zinc-300 text-base sm:text-lg" data-i18n="vision_subtitle">
           A phased, disciplined roadmap from corporate operational immersion to building ethical enterprises.
         </p>
       </div>
@@ -879,18 +893,18 @@
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
         
         <!-- Phase 1 -->
-        <div class="relative p-8 rounded-3xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-800 flex flex-col justify-between">
+        <div class="relative p-8 rounded-3xl bg-zinc-50 dark:bg-zinc-800/50 border border-zinc-200/80 dark:border-zinc-800 flex flex-col justify-between">
           <div class="space-y-4">
             <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-brand-100 dark:bg-brand-950 text-brand-800 dark:text-brand-300 text-xs font-bold uppercase tracking-wider" data-i18n="vision_p1_badge">
               <span>Phase 1 (Immediate Target)</span>
             </div>
-            <h3 class="text-2xl font-heading font-bold text-slate-900 dark:text-white" data-i18n="vision_p1_title">
+            <h3 class="text-2xl font-heading font-bold text-zinc-900 dark:text-white" data-i18n="vision_p1_title">
               Corporate Immersion & Operational Mastery
             </h3>
-            <p class="text-slate-600 dark:text-slate-300 leading-relaxed text-sm" data-i18n="vision_p1_desc">
+            <p class="text-zinc-600 dark:text-zinc-300 leading-relaxed text-sm" data-i18n="vision_p1_desc">
               Secure an active position within a dynamic corporate or growing SME environment in Dhaka. Focus on:
             </p>
-            <ul class="space-y-2.5 text-sm text-slate-700 dark:text-slate-300">
+            <ul class="space-y-2.5 text-sm text-zinc-700 dark:text-zinc-300">
               <li class="flex items-center gap-2.5">
                 <i class="fa-solid fa-arrow-right text-brand-500 text-xs"></i>
                 <span data-i18n="vision_p1_item1">Executive office administration & multi-department communication</span>
@@ -910,24 +924,24 @@
             </ul>
           </div>
 
-          <div class="mt-8 pt-4 border-t border-slate-200 dark:border-slate-700/80 text-xs text-slate-500 dark:text-slate-400" data-i18n="vision_p1_goal">
+          <div class="mt-8 pt-4 border-t border-zinc-200 dark:border-zinc-700/80 text-xs text-zinc-500 dark:text-zinc-400" data-i18n="vision_p1_goal">
             Goal: Deliver immediate operational value while building real-world corporate muscle.
           </div>
         </div>
 
         <!-- Phase 2 -->
-        <div class="relative p-8 rounded-3xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-800 flex flex-col justify-between">
+        <div class="relative p-8 rounded-3xl bg-zinc-50 dark:bg-zinc-800/50 border border-zinc-200/80 dark:border-zinc-800 flex flex-col justify-between">
           <div class="space-y-4">
             <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-teal-100 dark:bg-teal-950 text-teal-800 dark:text-teal-300 text-xs font-bold uppercase tracking-wider" data-i18n="vision_p2_badge">
               <span>Phase 2 (Long-Term Vision)</span>
             </div>
-            <h3 class="text-2xl font-heading font-bold text-slate-900 dark:text-white" data-i18n="vision_p2_title">
+            <h3 class="text-2xl font-heading font-bold text-zinc-900 dark:text-white" data-i18n="vision_p2_title">
               Building Ethical Commercial Enterprises
             </h3>
-            <p class="text-slate-600 dark:text-slate-300 leading-relaxed text-sm" data-i18n="vision_p2_desc">
+            <p class="text-zinc-600 dark:text-zinc-300 leading-relaxed text-sm" data-i18n="vision_p2_desc">
               Translate operational expertise, Islamic commercial principles, and modern computing into sustainable businesses in Bangladesh:
             </p>
-            <ul class="space-y-2.5 text-sm text-slate-700 dark:text-slate-300">
+            <ul class="space-y-2.5 text-sm text-zinc-700 dark:text-zinc-300">
               <li class="flex items-center gap-2.5">
                 <i class="fa-solid fa-arrow-right text-teal-500 text-xs"></i>
                 <span data-i18n="vision_p2_item1">Establishing value-driven SME businesses with transparent accounting</span>
@@ -947,7 +961,7 @@
             </ul>
           </div>
 
-          <div class="mt-8 pt-4 border-t border-slate-200 dark:border-slate-700/80 text-xs text-slate-500 dark:text-slate-400" data-i18n="vision_p2_goal">
+          <div class="mt-8 pt-4 border-t border-zinc-200 dark:border-zinc-700/80 text-xs text-zinc-500 dark:text-zinc-400" data-i18n="vision_p2_goal">
             Goal: Build self-sustaining, ethical commercial ventures that empower society.
           </div>
         </div>
@@ -969,18 +983,18 @@
   </section>
 
   <!-- Interactive CV Preview & Printable Layout Section -->
-  <section id="cv-preview" class="py-20 bg-slate-100 dark:bg-slate-950">
+  <section id="cv-preview" class="py-20 bg-zinc-100 dark:bg-zinc-950">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <!-- Section Controls Bar (Hidden during Print) -->
-      <div class="no-print flex flex-wrap items-center justify-between gap-4 mb-8 bg-white dark:bg-slate-900 p-6 rounded-2xl border border-slate-200/80 dark:border-slate-800 shadow-sm">
+      <div class="no-print flex flex-wrap items-center justify-between gap-4 mb-8 bg-white dark:bg-zinc-900 p-6 rounded-2xl border border-zinc-200/80 dark:border-zinc-800 shadow-sm">
         <div>
-          <h2 class="text-2xl font-heading font-extrabold text-slate-900 dark:text-white" data-i18n="cv_title">Curriculum Vitae (CV)</h2>
-          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1" data-i18n="cv_subtitle">Review the executive summary below or print directly to clean A4 format.</p>
+          <h2 class="text-2xl font-heading font-extrabold text-zinc-900 dark:text-white" data-i18n="cv_title">Curriculum Vitae (CV)</h2>
+          <p class="text-xs text-zinc-500 dark:text-zinc-400 mt-1" data-i18n="cv_subtitle">Review the executive summary below or print directly to clean A4 format.</p>
         </div>
 
         <div class="flex items-center gap-3">
-          <button onclick="copyFullCV()" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors" title="Copy full text of CV">
+          <button onclick="copyFullCV()" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold text-zinc-700 dark:text-zinc-200 bg-zinc-100 dark:bg-zinc-800 hover:bg-zinc-200 dark:hover:bg-zinc-700 transition-colors" title="Copy full text of CV">
             <i class="fa-regular fa-copy"></i>
             <span data-i18n="cv_btn_copy">Copy CV Text</span>
           </button>
@@ -993,56 +1007,56 @@
       </div>
 
       <!-- Printable A4 CV Container -->
-      <div id="printable-cv" class="bg-white text-slate-900 p-8 sm:p-12 rounded-3xl border border-slate-200 shadow-xl max-w-4xl mx-auto space-y-8 font-sans">
+      <div id="printable-cv" class="bg-white text-zinc-900 p-8 sm:p-12 rounded-3xl border border-zinc-200 shadow-xl max-w-4xl mx-auto space-y-8 font-sans">
         
-        <!-- CV Header -->
-        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 pb-6 border-b-2 border-slate-200">
-          <div class="space-y-1.5 flex-1">
-            <h1 class="text-3xl font-heading font-extrabold tracking-tight text-slate-950" data-i18n="cv_head_name">MD RASEL HOSSEN</h1>
-            <p class="text-base font-semibold text-brand-700" data-i18n="cv_head_title">Aspiring Entrepreneur & Business Operations Specialist</p>
-            <div class="pt-2 text-xs text-slate-600 space-y-1">
-              <p><i class="fa-solid fa-phone text-brand-600 w-4"></i> <span data-i18n="cv_head_phone_label">Phone:</span> 01765338338, 01606245147</p>
-              <p><i class="fa-solid fa-envelope text-brand-600 w-4"></i> <span data-i18n="cv_head_email_label">Email:</span> mdraselhossen200568@gmail.com</p>
-              <p><i class="fa-solid fa-location-dot text-brand-600 w-4"></i> <span data-i18n="cv_head_addr_label">Permanent Address:</span> <span data-i18n="cv_head_addr_val">Village: Korpati, Post Office: Chodiya Bazar, Upazila: Nangalkot, District: Cumilla, Bangladesh</span></p>
-              <p><i class="fa-solid fa-city text-brand-600 w-4"></i> <span data-i18n="cv_head_current_label">Current Residence:</span> <span data-i18n="cv_head_current_val">Dhaka, Bangladesh</span></p>
+        <!-- CV Header (Pristine Typographic Executive Document - Zero Images) -->
+        <div class="space-y-4 pb-6 border-b-2 border-zinc-200 dark:border-zinc-800">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-3">
+            <div>
+              <h1 class="text-3xl sm:text-4xl font-heading font-extrabold tracking-tight text-zinc-950" data-i18n="cv_head_name">MD RASEL HOSSEN</h1>
+              <p class="text-base font-semibold text-brand-700 mt-1" data-i18n="cv_head_title">Aspiring Entrepreneur & Business Operations Specialist</p>
+            </div>
+            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-zinc-100 text-zinc-800 text-xs font-bold border border-zinc-200 self-start sm:self-auto">
+              <span class="w-2 h-2 rounded-full bg-brand-500 animate-pulse"></span>
+              <span>National ID Verified • NSDA Level-3</span>
             </div>
           </div>
-          
-          <!-- Thumbnail in CV (Exact 520x570 Aspect Ratio) -->
-          <div class="w-28 sm:w-32 rounded-xl overflow-hidden border-2 border-slate-300 shadow-sm shrink-0" style="aspect-ratio: 520 / 570;">
-            <img src="assets/images/profile-client.jpg" onerror="this.onerror=null; this.src='assets/images/profile.jpg';" alt="MD Rasel Hossen" class="w-full h-full object-cover">
-            <img src="assets/images/profile.jpg" alt="Original Photo" class="hidden" aria-hidden="true">
+          <div class="pt-2 text-xs text-zinc-700 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 border-t border-zinc-100 pt-3">
+            <p><i class="fa-solid fa-phone text-brand-600 w-4"></i> <span data-i18n="cv_head_phone_label">Phone:</span> 01765338338, 01606245147</p>
+            <p><i class="fa-solid fa-envelope text-brand-600 w-4"></i> <span data-i18n="cv_head_email_label">Email:</span> mdraselhossen200568@gmail.com</p>
+            <p><i class="fa-solid fa-location-dot text-brand-600 w-4"></i> <span data-i18n="cv_head_addr_label">Permanent Address:</span> <span data-i18n="cv_head_addr_val">Nangalkot, Cumilla</span></p>
+            <p><i class="fa-solid fa-city text-brand-600 w-4"></i> <span data-i18n="cv_head_current_label">Current Residence:</span> <span data-i18n="cv_head_current_val">Dhaka, Bangladesh</span></p>
           </div>
         </div>
 
         <!-- Career Objective -->
         <div class="space-y-2 page-break-avoid">
-          <h2 class="text-sm font-heading font-bold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 flex items-center gap-2">
+          <h2 class="text-sm font-heading font-bold uppercase tracking-wider text-zinc-900 border-b border-zinc-200 pb-1 flex items-center gap-2">
             <i class="fa-solid fa-bullseye text-brand-600"></i>
             <span data-i18n="cv_sec_obj">Career Objective</span>
           </h2>
-          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed text-justify" data-i18n="cv_obj_text">
+          <p class="text-xs sm:text-sm text-zinc-700 leading-relaxed text-justify" data-i18n="cv_obj_text">
             Disciplined, proactive, and detail-oriented candidate with an Honours background in Al-Hadith & Islamic Studies at Dhaka Govt Alia Madrasah, certified in NSDA Computer Operation Level-3, and trained in Small Business Management by As-Sunnah Skill Development Institute. Seeking an operational, accounts assistance, or administrative role where ethical integrity, technical computing precision, and reliable communication will contribute to measurable organizational growth.
           </p>
         </div>
 
         <!-- Academic Qualifications Table -->
         <div class="space-y-3 page-break-avoid">
-          <h2 class="text-sm font-heading font-bold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 flex items-center gap-2">
+          <h2 class="text-sm font-heading font-bold uppercase tracking-wider text-zinc-900 border-b border-zinc-200 pb-1 flex items-center gap-2">
             <i class="fa-solid fa-graduation-cap text-brand-600"></i>
             <span data-i18n="cv_sec_edu">Academic Qualifications</span>
           </h2>
           <div class="overflow-x-auto">
             <table class="w-full text-left text-xs border-collapse">
               <thead>
-                <tr class="bg-slate-100 text-slate-800 font-bold border-b border-slate-300">
+                <tr class="bg-zinc-100 text-zinc-800 font-bold border-b border-zinc-300">
                   <th class="p-2" data-i18n="cv_th_exam">Exam / Degree</th>
                   <th class="p-2" data-i18n="cv_th_inst">Institution</th>
                   <th class="p-2" data-i18n="cv_th_year">Passing Year</th>
                   <th class="p-2" data-i18n="cv_th_res">GPA / Result</th>
                 </tr>
               </thead>
-              <tbody class="divide-y divide-slate-200 text-slate-700">
+              <tbody class="divide-y divide-zinc-200 text-zinc-700">
                 <tr>
                   <td class="p-2 font-semibold" data-i18n="edu_1_title">Honours in Al-Hadith & Islamic Studies</td>
                   <td class="p-2" data-i18n="edu_1_inst">Dhaka Govt Alia Madrasah</td>
@@ -1053,7 +1067,7 @@
                   <td class="p-2 font-semibold" data-i18n="edu_2_title">Alim (HSC Equivalent)</td>
                   <td class="p-2" data-i18n="edu_2_inst">Abeda Noor Fazil Madrasah</td>
                   <td class="p-2">2025</td>
-                  <td class="p-2 font-semibold text-slate-900" data-i18n="edu_2_status">GPA 4.71 / 5.00</td>
+                  <td class="p-2 font-semibold text-zinc-900" data-i18n="edu_2_status">GPA 4.71 / 5.00</td>
                 </tr>
                 <tr>
                   <td class="p-2 font-semibold" data-i18n="edu_3_title">Dakhil (SSC Equivalent)</td>
@@ -1071,7 +1085,7 @@
                   <td class="p-2 font-semibold" data-i18n="edu_5_title">PSC (Primary Samaponi)</td>
                   <td class="p-2" data-i18n="edu_5_inst">Baytush Sharaf Adarsha Kamil Madrasah</td>
                   <td class="p-2">2018</td>
-                  <td class="p-2 font-semibold text-slate-900" data-i18n="edu_5_status">GPA 4.56 / 5.00</td>
+                  <td class="p-2 font-semibold text-zinc-900" data-i18n="edu_5_status">GPA 4.56 / 5.00</td>
                 </tr>
               </tbody>
             </table>
@@ -1080,25 +1094,25 @@
 
         <!-- Professional Certifications -->
         <div class="space-y-2 page-break-avoid">
-          <h2 class="text-sm font-heading font-bold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 flex items-center gap-2">
+          <h2 class="text-sm font-heading font-bold uppercase tracking-wider text-zinc-900 border-b border-zinc-200 pb-1 flex items-center gap-2">
             <i class="fa-solid fa-certificate text-brand-600"></i>
             <span data-i18n="cv_sec_cert">Professional Certifications & Training</span>
           </h2>
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-slate-700">
-            <div class="p-2.5 rounded-lg border border-slate-200 bg-slate-50">
-              <strong class="text-slate-900 block" data-i18n="cert_1_title">Computer Operation Level-3</strong>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-zinc-700">
+            <div class="p-2.5 rounded-lg border border-zinc-200 bg-zinc-50">
+              <strong class="text-zinc-900 block" data-i18n="cert_1_title">Computer Operation Level-3</strong>
               <span data-i18n="cert_1_inst">National Skills Development Authority (NSDA), PMO Bangladesh</span>
             </div>
-            <div class="p-2.5 rounded-lg border border-slate-200 bg-slate-50">
-              <strong class="text-slate-900 block" data-i18n="cert_2_title">Small Business Management</strong>
+            <div class="p-2.5 rounded-lg border border-zinc-200 bg-zinc-50">
+              <strong class="text-zinc-900 block" data-i18n="cert_2_title">Small Business Management</strong>
               <span data-i18n="cert_2_inst">As-Sunnah Skill Development Institute</span>
             </div>
-            <div class="p-2.5 rounded-lg border border-slate-200 bg-slate-50">
-              <strong class="text-slate-900 block" data-i18n="cert_3_title">Quranic Tajweed Course (6-Month, 2025)</strong>
+            <div class="p-2.5 rounded-lg border border-zinc-200 bg-zinc-50">
+              <strong class="text-zinc-900 block" data-i18n="cert_3_title">Quranic Tajweed Course (6-Month, 2025)</strong>
               <span data-i18n="cert_3_inst">Darul Qirat Majidiya Fultoli Trust</span>
             </div>
-            <div class="p-2.5 rounded-lg border border-slate-200 bg-slate-50">
-              <strong class="text-slate-900 block" data-i18n="cert_4_title">Appointed Instructor (Ramadan 2026)</strong>
+            <div class="p-2.5 rounded-lg border border-zinc-200 bg-zinc-50">
+              <strong class="text-zinc-900 block" data-i18n="cert_4_title">Appointed Instructor (Ramadan 2026)</strong>
               <span data-i18n="cert_4_inst">Darul Qirat Majidiya Fultoli Trust</span>
             </div>
           </div>
@@ -1106,47 +1120,47 @@
 
         <!-- Key Skills Matrix -->
         <div class="space-y-2 page-break-avoid">
-          <h2 class="text-sm font-heading font-bold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 flex items-center gap-2">
+          <h2 class="text-sm font-heading font-bold uppercase tracking-wider text-zinc-900 border-b border-zinc-200 pb-1 flex items-center gap-2">
             <i class="fa-solid fa-wrench text-brand-600"></i>
             <span data-i18n="cv_sec_skills">Technical & Operational Competencies</span>
           </h2>
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-2 gap-x-4 text-xs text-slate-700">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-2 gap-x-4 text-xs text-zinc-700">
             <div>
-              <strong class="text-slate-900">Computing Tools:</strong> MS Word, Excel (Formulas, Pivot), PowerPoint, Database Input
+              <strong class="text-zinc-900">Computing Tools:</strong> MS Word, Excel (Formulas, Pivot), PowerPoint, Database Input
             </div>
             <div>
-              <strong class="text-slate-900">Business Skills:</strong> Cash Flow Tracking, Invoicing, Inventory, Ledger Verification
+              <strong class="text-zinc-900">Business Skills:</strong> Cash Flow Tracking, Invoicing, Inventory, Ledger Verification
             </div>
             <div>
-              <strong class="text-slate-900">Typing & Language:</strong> English & Bangla (Unicode/Bijoy), Arabic Comprehension
+              <strong class="text-zinc-900">Typing & Language:</strong> English & Bangla (Unicode/Bijoy), Arabic Comprehension
             </div>
             <div>
-              <strong class="text-slate-900">Interpersonal:</strong> Classroom Instruction, Public Speaking, Punctuality, High Integrity
+              <strong class="text-zinc-900">Interpersonal:</strong> Classroom Instruction, Public Speaking, Punctuality, High Integrity
             </div>
           </div>
         </div>
 
         <!-- Personal Information & Declaration -->
         <div class="space-y-2 page-break-avoid">
-          <h2 class="text-sm font-heading font-bold uppercase tracking-wider text-slate-900 border-b border-slate-200 pb-1 flex items-center gap-2">
+          <h2 class="text-sm font-heading font-bold uppercase tracking-wider text-zinc-900 border-b border-zinc-200 pb-1 flex items-center gap-2">
             <i class="fa-solid fa-user-check text-brand-600"></i>
             <span data-i18n="cv_sec_personal">Personal Information</span>
           </h2>
-          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs text-slate-700">
-            <div><strong class="text-slate-900">Nationality:</strong> <span data-i18n="cv_p_nat">Bangladeshi</span></div>
-            <div><strong class="text-slate-900">Religion:</strong> <span data-i18n="cv_p_rel">Islam</span></div>
-            <div><strong class="text-slate-900">District:</strong> <span data-i18n="cv_p_dist">Cumilla</span></div>
-            <div><strong class="text-slate-900">Marital Status:</strong> <span data-i18n="cv_p_mar">Single</span></div>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs text-zinc-700">
+            <div><strong class="text-zinc-900">Nationality:</strong> <span data-i18n="cv_p_nat">Bangladeshi</span></div>
+            <div><strong class="text-zinc-900">Religion:</strong> <span data-i18n="cv_p_rel">Islam</span></div>
+            <div><strong class="text-zinc-900">District:</strong> <span data-i18n="cv_p_dist">Cumilla</span></div>
+            <div><strong class="text-zinc-900">Marital Status:</strong> <span data-i18n="cv_p_mar">Single</span></div>
           </div>
         </div>
 
         <!-- Signature / Verification -->
-        <div class="pt-6 flex justify-between items-end text-xs text-slate-500 page-break-avoid">
+        <div class="pt-6 flex justify-between items-end text-xs text-zinc-500 page-break-avoid">
           <div>
             <p data-i18n="cv_declaration">I solemnly declare that all particulars given above are true and accurate.</p>
           </div>
           <div class="text-right">
-            <div class="border-t border-slate-400 pt-1 font-semibold text-slate-900" data-i18n="cv_head_name">
+            <div class="border-t border-zinc-400 pt-1 font-semibold text-zinc-900" data-i18n="cv_head_name">
               MD RASEL HOSSEN
             </div>
           </div>
@@ -1158,7 +1172,7 @@
   </section>
 
   <!-- Contact & Connectivity Section -->
-  <section id="contact" class="py-20 bg-white dark:bg-slate-900 border-t border-slate-200/80 dark:border-slate-800/80">
+  <section id="contact" class="py-20 bg-white dark:bg-zinc-900 border-t border-zinc-200/80 dark:border-zinc-800/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
       <!-- Section Eyebrow & Title -->
@@ -1166,10 +1180,10 @@
         <span class="text-xs font-bold uppercase tracking-widest text-brand-600 dark:text-brand-400 bg-brand-50 dark:bg-brand-950/60 px-3 py-1 rounded-full border border-brand-200 dark:border-brand-800" data-i18n="contact_eyebrow">
           Get In Touch
         </span>
-        <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-slate-900 dark:text-white tracking-tight" data-i18n="contact_title">
+        <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-zinc-900 dark:text-white tracking-tight" data-i18n="contact_title">
           Contact & Direct Connectivity
         </h2>
-        <p class="text-slate-600 dark:text-slate-300 text-base sm:text-lg" data-i18n="contact_subtitle">
+        <p class="text-zinc-600 dark:text-zinc-300 text-base sm:text-lg" data-i18n="contact_subtitle">
           Reach out for business management opportunities, office administration roles, or professional networking.
         </p>
       </div>
@@ -1181,70 +1195,70 @@
         <div class="lg:col-span-5 space-y-4">
           
           <!-- Primary Phone Card -->
-          <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-800 flex items-center justify-between gap-4">
+          <div class="p-5 rounded-2xl bg-zinc-50 dark:bg-zinc-800/60 border border-zinc-200/80 dark:border-zinc-800 flex items-center justify-between gap-4">
             <div class="flex items-center gap-3.5">
               <div class="w-11 h-11 rounded-xl bg-brand-100 dark:bg-brand-900/40 text-brand-600 dark:text-brand-400 flex items-center justify-center text-lg">
                 <i class="fa-solid fa-phone"></i>
               </div>
               <div>
-                <p class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase" data-i18n="contact_p1_label">Primary Phone</p>
-                <a href="tel:01765338338" class="text-base font-bold text-slate-900 dark:text-white hover:text-brand-600 transition-colors">
+                <p class="text-xs font-semibold text-zinc-500 dark:text-zinc-400 uppercase" data-i18n="contact_p1_label">Primary Phone</p>
+                <a href="tel:01765338338" class="text-base font-bold text-zinc-900 dark:text-white hover:text-brand-600 transition-colors">
                   01765338338
                 </a>
               </div>
             </div>
-            <button onclick="copyToClipboard('01765338338', this)" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-700 dark:text-slate-200 hover:bg-slate-100 transition-all flex items-center gap-1" title="Copy primary phone">
+            <button onclick="copyToClipboard('01765338338', this)" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-zinc-700 border border-zinc-200 dark:border-zinc-600 text-zinc-700 dark:text-zinc-200 hover:bg-zinc-100 transition-all flex items-center gap-1" title="Copy primary phone">
               <i class="fa-regular fa-copy"></i>
               <span data-i18n="contact_btn_copy">Copy</span>
             </button>
           </div>
 
           <!-- Secondary Phone Card -->
-          <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-800 flex items-center justify-between gap-4">
+          <div class="p-5 rounded-2xl bg-zinc-50 dark:bg-zinc-800/60 border border-zinc-200/80 dark:border-zinc-800 flex items-center justify-between gap-4">
             <div class="flex items-center gap-3.5">
               <div class="w-11 h-11 rounded-xl bg-teal-100 dark:bg-teal-900/40 text-teal-600 dark:text-teal-400 flex items-center justify-center text-lg">
                 <i class="fa-solid fa-mobile-screen"></i>
               </div>
               <div>
-                <p class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase" data-i18n="contact_p2_label">Secondary Phone</p>
-                <a href="tel:01606245147" class="text-base font-bold text-slate-900 dark:text-white hover:text-teal-600 transition-colors">
+                <p class="text-xs font-semibold text-zinc-500 dark:text-zinc-400 uppercase" data-i18n="contact_p2_label">Secondary Phone</p>
+                <a href="tel:01606245147" class="text-base font-bold text-zinc-900 dark:text-white hover:text-teal-600 transition-colors">
                   01606245147
                 </a>
               </div>
             </div>
-            <button onclick="copyToClipboard('01606245147', this)" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-700 dark:text-slate-200 hover:bg-slate-100 transition-all flex items-center gap-1" title="Copy secondary phone">
+            <button onclick="copyToClipboard('01606245147', this)" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-zinc-700 border border-zinc-200 dark:border-zinc-600 text-zinc-700 dark:text-zinc-200 hover:bg-zinc-100 transition-all flex items-center gap-1" title="Copy secondary phone">
               <i class="fa-regular fa-copy"></i>
               <span data-i18n="contact_btn_copy">Copy</span>
             </button>
           </div>
 
           <!-- Email Card -->
-          <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-800 flex items-center justify-between gap-4">
+          <div class="p-5 rounded-2xl bg-zinc-50 dark:bg-zinc-800/60 border border-zinc-200/80 dark:border-zinc-800 flex items-center justify-between gap-4">
             <div class="flex items-center gap-3.5 overflow-hidden">
               <div class="w-11 h-11 rounded-xl bg-brand-100 dark:bg-brand-900/40 text-brand-600 dark:text-brand-400 flex items-center justify-center text-lg shrink-0">
                 <i class="fa-regular fa-envelope"></i>
               </div>
               <div class="truncate">
-                <p class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase" data-i18n="contact_email_label">Email Address</p>
-                <a href="mailto:mdraselhossen200568@gmail.com" class="text-sm sm:text-base font-bold text-slate-900 dark:text-white hover:text-brand-600 transition-colors truncate block">
+                <p class="text-xs font-semibold text-zinc-500 dark:text-zinc-400 uppercase" data-i18n="contact_email_label">Email Address</p>
+                <a href="mailto:mdraselhossen200568@gmail.com" class="text-sm sm:text-base font-bold text-zinc-900 dark:text-white hover:text-brand-600 transition-colors truncate block">
                   mdraselhossen200568@gmail.com
                 </a>
               </div>
             </div>
-            <button onclick="copyToClipboard('mdraselhossen200568@gmail.com', this)" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-700 dark:text-slate-200 hover:bg-slate-100 transition-all flex items-center gap-1 shrink-0" title="Copy email address">
+            <button onclick="copyToClipboard('mdraselhossen200568@gmail.com', this)" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-zinc-700 border border-zinc-200 dark:border-zinc-600 text-zinc-700 dark:text-zinc-200 hover:bg-zinc-100 transition-all flex items-center gap-1 shrink-0" title="Copy email address">
               <i class="fa-regular fa-copy"></i>
               <span data-i18n="contact_btn_copy">Copy</span>
             </button>
           </div>
 
           <!-- Permanent Address Card -->
-          <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-800 flex items-start gap-3.5">
-            <div class="w-11 h-11 rounded-xl bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300 flex items-center justify-center text-lg shrink-0 mt-0.5">
+          <div class="p-5 rounded-2xl bg-zinc-50 dark:bg-zinc-800/60 border border-zinc-200/80 dark:border-zinc-800 flex items-start gap-3.5">
+            <div class="w-11 h-11 rounded-xl bg-zinc-200 dark:bg-zinc-700 text-zinc-700 dark:text-zinc-300 flex items-center justify-center text-lg shrink-0 mt-0.5">
               <i class="fa-solid fa-map-location-dot"></i>
             </div>
             <div>
-              <p class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase" data-i18n="contact_addr_label">Permanent Address</p>
-              <p class="text-sm font-medium text-slate-800 dark:text-slate-200 mt-1" data-i18n="contact_addr_val">
+              <p class="text-xs font-semibold text-zinc-500 dark:text-zinc-400 uppercase" data-i18n="contact_addr_label">Permanent Address</p>
+              <p class="text-sm font-medium text-zinc-800 dark:text-zinc-200 mt-1" data-i18n="contact_addr_val">
                 Village: Korpati, Post Office: Chodiya Bazar, Upazila: Nangalkot, District: Cumilla, Bangladesh.
               </p>
               <p class="text-xs text-brand-600 dark:text-brand-400 font-semibold mt-1" data-i18n="contact_curr_val">Current Base: Dhaka, Bangladesh</p>
@@ -1258,11 +1272,11 @@
               <span data-i18n="contact_wa_btn">WhatsApp Chat</span>
             </a>
 
-            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="p-3 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:text-blue-600 dark:hover:text-blue-400 transition-colors border border-slate-200 dark:border-slate-700" title="Facebook Profile">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="p-3 rounded-xl bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-200 hover:text-blue-600 dark:hover:text-blue-400 transition-colors border border-zinc-200 dark:border-zinc-700" title="Facebook Profile">
               <i class="fa-brands fa-facebook-f text-lg"></i>
             </a>
 
-            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="p-3 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:text-sky-600 dark:hover:text-sky-400 transition-colors border border-slate-200 dark:border-slate-700" title="LinkedIn Profile">
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="p-3 rounded-xl bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-200 hover:text-sky-600 dark:hover:text-sky-400 transition-colors border border-zinc-200 dark:border-zinc-700" title="LinkedIn Profile">
               <i class="fa-brands fa-linkedin-in text-lg"></i>
             </a>
           </div>
@@ -1270,30 +1284,30 @@
         </div>
 
         <!-- Right: Message Form -->
-        <div class="lg:col-span-7 bg-slate-50 dark:bg-slate-800/40 p-8 rounded-3xl border border-slate-200/80 dark:border-slate-800">
-          <h3 class="text-xl font-heading font-bold text-slate-900 dark:text-white mb-2" data-i18n="contact_form_title">Send a Direct Message</h3>
-          <p class="text-sm text-slate-600 dark:text-slate-400 mb-6" data-i18n="contact_form_subtitle">Have an opportunity or inquiry? Send a note directly and I will respond promptly.</p>
+        <div class="lg:col-span-7 bg-zinc-50 dark:bg-zinc-800/40 p-8 rounded-3xl border border-zinc-200/80 dark:border-zinc-800">
+          <h3 class="text-xl font-heading font-bold text-zinc-900 dark:text-white mb-2" data-i18n="contact_form_title">Send a Direct Message</h3>
+          <p class="text-sm text-zinc-600 dark:text-zinc-400 mb-6" data-i18n="contact_form_subtitle">Have an opportunity or inquiry? Send a note directly and I will respond promptly.</p>
 
           <form id="contact-form" class="space-y-4">
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label for="contact-name" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 uppercase mb-1" data-i18n="contact_lbl_name">Your Name</label>
-                <input type="text" id="contact-name" name="name" required placeholder="e.g. Tariq Ahmed" data-i18n-placeholder="contact_ph_name" class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500">
+                <label for="contact-name" class="block text-xs font-semibold text-zinc-700 dark:text-zinc-300 uppercase mb-1" data-i18n="contact_lbl_name">Your Name</label>
+                <input type="text" id="contact-name" name="name" required placeholder="e.g. Tariq Ahmed" data-i18n-placeholder="contact_ph_name" class="w-full px-4 py-3 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 text-sm text-zinc-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500">
               </div>
               <div>
-                <label for="contact-email" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 uppercase mb-1" data-i18n="contact_lbl_email">Your Email</label>
-                <input type="email" id="contact-email" name="email" required placeholder="name@company.com" data-i18n-placeholder="contact_ph_email" class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500">
+                <label for="contact-email" class="block text-xs font-semibold text-zinc-700 dark:text-zinc-300 uppercase mb-1" data-i18n="contact_lbl_email">Your Email</label>
+                <input type="email" id="contact-email" name="email" required placeholder="name@company.com" data-i18n-placeholder="contact_ph_email" class="w-full px-4 py-3 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 text-sm text-zinc-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500">
               </div>
             </div>
 
             <div>
-              <label for="contact-subject" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 uppercase mb-1" data-i18n="contact_lbl_subject">Subject</label>
-              <input type="text" id="contact-subject" name="subject" placeholder="e.g. Business Operations Role / Inquiry" data-i18n-placeholder="contact_ph_subject" class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500">
+              <label for="contact-subject" class="block text-xs font-semibold text-zinc-700 dark:text-zinc-300 uppercase mb-1" data-i18n="contact_lbl_subject">Subject</label>
+              <input type="text" id="contact-subject" name="subject" placeholder="e.g. Business Operations Role / Inquiry" data-i18n-placeholder="contact_ph_subject" class="w-full px-4 py-3 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 text-sm text-zinc-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500">
             </div>
 
             <div>
-              <label for="contact-message" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 uppercase mb-1" data-i18n="contact_lbl_msg">Message</label>
-              <textarea id="contact-message" name="message" rows="4" required placeholder="Write your message or inquiry here..." data-i18n-placeholder="contact_ph_msg" class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500"></textarea>
+              <label for="contact-message" class="block text-xs font-semibold text-zinc-700 dark:text-zinc-300 uppercase mb-1" data-i18n="contact_lbl_msg">Message</label>
+              <textarea id="contact-message" name="message" rows="4" required placeholder="Write your message or inquiry here..." data-i18n-placeholder="contact_ph_msg" class="w-full px-4 py-3 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 text-sm text-zinc-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500"></textarea>
             </div>
 
             <button type="submit" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-semibold text-white bg-gradient-to-r from-brand-600 to-teal-600 hover:from-brand-500 hover:to-teal-500 shadow-md shadow-brand-500/20 transition-all hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-brand-500">
@@ -1309,7 +1323,7 @@
   </section>
 
   <!-- Footer -->
-  <footer class="py-12 bg-slate-900 text-slate-400 text-sm border-t border-slate-800">
+  <footer class="py-12 bg-zinc-900 text-zinc-400 text-sm border-t border-zinc-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
         <div class="space-y-1">
@@ -1317,10 +1331,10 @@
             <span class="font-heading font-extrabold text-white text-base" data-i18n="cv_head_name">MD RASEL HOSSEN</span>
             <span class="text-xs text-brand-400 font-semibold">• Portfolio & CV</span>
           </div>
-          <p class="text-xs text-slate-500" data-i18n="footer_role">Aspiring Entrepreneur & Business Operations Specialist | Dhaka, Bangladesh</p>
+          <p class="text-xs text-zinc-500" data-i18n="footer_role">Aspiring Entrepreneur & Business Operations Specialist | Dhaka, Bangladesh</p>
         </div>
 
-        <div class="flex items-center gap-6 text-xs text-slate-400 font-medium">
+        <div class="flex items-center gap-6 text-xs text-zinc-400 font-medium">
           <a href="#about" class="hover:text-white transition-colors" data-i18n="nav_about">About</a>
           <a href="#skills" class="hover:text-white transition-colors" data-i18n="nav_skills">Skills</a>
           <a href="#education" class="hover:text-white transition-colors" data-i18n="nav_education">Education</a>
@@ -1329,7 +1343,7 @@
           <a href="#contact" class="hover:text-white transition-colors" data-i18n="nav_contact">Contact</a>
         </div>
 
-        <p class="text-xs text-slate-500">
+        <p class="text-xs text-zinc-500">
           &copy; 2026 MD Rasel Hossen. <span data-i18n="footer_rights">All rights reserved.</span>
         </p>
       </div>
@@ -1337,7 +1351,7 @@
   </footer>
 
   <!-- Floating Quick-Action Dock (Desktop & Mobile) -->
-  <aside id="quick-dock" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-40 no-print flex items-center gap-1.5 sm:gap-2 p-1.5 sm:p-2 rounded-full bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl border border-slate-200/80 dark:border-slate-700/80 shadow-2xl transition-all duration-300">
+  <aside id="quick-dock" class="fixed bottom-5 left-1/2 -tranzinc-x-1/2 z-40 no-print flex items-center gap-1.5 sm:gap-2 p-1.5 sm:p-2 rounded-full bg-white/90 dark:bg-zinc-900/90 backdrop-blur-xl border border-zinc-200/80 dark:border-zinc-700/80 shadow-2xl transition-all duration-300">
     <!-- Call Action -->
     <a href="tel:01765338338" class="px-3 py-2 rounded-full bg-brand-50 hover:bg-brand-100 dark:bg-brand-950/60 dark:hover:bg-brand-900/80 text-brand-700 dark:text-brand-300 flex items-center gap-1.5 text-xs font-semibold transition-all" title="Direct Phone Call">
       <i class="fa-solid fa-phone text-xs"></i>
@@ -1357,13 +1371,13 @@
     </a>
 
     <!-- Print CV Action -->
-    <button onclick="printCV()" type="button" class="px-3 py-2 rounded-full bg-slate-900 hover:bg-slate-800 dark:bg-slate-700 dark:hover:bg-slate-600 text-white flex items-center gap-1.5 text-xs font-semibold transition-all" title="Print or Save CV PDF">
+    <button onclick="printCV()" type="button" class="px-3 py-2 rounded-full bg-zinc-900 hover:bg-zinc-800 dark:bg-zinc-700 dark:hover:bg-zinc-600 text-white flex items-center gap-1.5 text-xs font-semibold transition-all" title="Print or Save CV PDF">
       <i class="fa-solid fa-print text-xs"></i>
       <span class="hidden sm:inline" data-i18n="dock_cv">CV</span>
     </button>
 
     <!-- Language Quick Toggle -->
-    <button type="button" class="lang-toggle-btn px-3 py-2 rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 text-xs font-bold transition-all" title="Toggle English / বাংলা">
+    <button type="button" class="lang-toggle-btn px-3 py-2 rounded-full bg-zinc-100 hover:bg-zinc-200 dark:bg-zinc-800 dark:hover:bg-zinc-700 text-zinc-800 dark:text-zinc-100 text-xs font-bold transition-all" title="Toggle English / বাংলা">
       <i class="fa-solid fa-language text-brand-500 mr-1"></i>
       <span class="lang-display-text">বাংলা</span>
     </button>

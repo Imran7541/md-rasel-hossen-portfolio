@@ -537,6 +537,8 @@ document.addEventListener('DOMContentLoaded', () => {
   setupMobileMenu();
   setupContactForm();
   setupBackToTop();
+  setupSmoothScroll();
+  setupInteractiveCards();
 });
 
 /**
@@ -1044,5 +1046,46 @@ function setupBackToTop() {
 
   backToTopBtn.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+}
+
+/**
+ * Smooth Scrolling with 85px Sticky Header Offset & Clean URL Hash Handling
+ */
+function setupSmoothScroll() {
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const targetId = this.getAttribute('href');
+      if (!targetId || targetId === '#') return;
+      const targetEl = document.querySelector(targetId);
+      if (targetEl) {
+        e.preventDefault();
+        const headerOffset = 85;
+        const elementPosition = targetEl.getBoundingClientRect().top;
+        const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+        window.scrollTo({
+          top: offsetPosition,
+          behavior: 'smooth'
+        });
+
+        // Clean hash from URL so it doesn't clutter address bar or cause jumpy renders
+        if (window.history && window.history.replaceState) {
+          window.history.replaceState(null, '', window.location.pathname);
+        }
+      }
+    });
+  });
+}
+
+/**
+ * Interactive Beam Cards Click Pulse Effect
+ */
+function setupInteractiveCards() {
+  document.querySelectorAll('.interactive-beam-card').forEach(card => {
+    card.addEventListener('click', () => {
+      card.classList.add('is-active');
+      setTimeout(() => card.classList.remove('is-active'), 650);
+    });
   });
 }

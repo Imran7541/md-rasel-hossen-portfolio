@@ -69,10 +69,11 @@
 - [x] Updated 3-way portrait switcher (`Client (520x570)` ⇄ `Luminous Backlight` ⇄ `Original Photo`)
 - [x] Preloaded critical assets and verified 100% test pass rate across all suites
 
-### Phase 7: Final Verification & Localhost Deployment (@verifier)
-- [x] Validated image dimensions (exact 520x570, aspect ratio 0.9123) and DOM container rendering
-- [x] Verified zero distortion, clipping, or awkward cropping on both desktop and mobile viewports
-- [x] Executed automated headless browser CDP verification suite (`npm test`) with 100% pass rate
-- [x] Localhost development server active in background on `http://localhost:5000` responding with HTTP 200 OK
-- [x] All assets, bilingual toggle, typewriter animation, interactive filters, and CV layout verified
-- [x] Final production sign-off complete
+### Phase 8: Unslop & Luxury Obsidian Redesign (@frontend, @designer)
+- [x] Removed all images from `#cv-preview` and `#printable-cv` for a clean, document-grade typographic CV
+- [x] Swapped dark theme palette from navy blue (`slate-950/900/800`) to luxury obsidian / dark zinc (`zinc-950` / `#09090b`, `zinc-900` / `#18181b`, `zinc-800` / `#27272a`), retaining crisp white for light mode
+- [x] Implemented `.interactive-beam-card` with glowing side-border color sweep rising on hover/active and click pulse
+- [x] Configured smooth scroll navigation with 85px sticky header offset and clean URL hash handling via `history.replaceState`
+- [x] Updated `server.py` with SPA fallback routing, modern MIME types, and disabled caching headers for local development
+- [x] Verified full suite with `npm test` (100% pass rate, zero console errors, zero images in CV section)
+
