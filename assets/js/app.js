@@ -489,15 +489,15 @@ function toBengaliNumerals(numStr) {
   return String(numStr).replace(/[0-9]/g, digit => bnDigits[digit]);
 }
 
-// Portrait switcher (Executive Smiling vs Studio vs Original)
+// Portrait switcher (Client Portrait vs Luminous vs Original)
 function setPortraitMode(mode) {
   const img = document.getElementById('hero-profile-img');
-  const btnExecutive = document.getElementById('btn-portrait-executive');
-  const btnStudio = document.getElementById('btn-portrait-studio');
+  const btnClient = document.getElementById('btn-portrait-client');
+  const btnLuminous = document.getElementById('btn-portrait-luminous');
   const btnOriginal = document.getElementById('btn-portrait-original');
   if (!img) return;
 
-  const buttons = [btnExecutive, btnStudio, btnOriginal].filter(Boolean);
+  const buttons = [btnClient, btnLuminous, btnOriginal].filter(Boolean);
   buttons.forEach(btn => {
     btn.classList.remove('bg-brand-600', 'text-white');
     btn.classList.add('bg-transparent', 'text-slate-600', 'dark:text-slate-300');
@@ -510,20 +510,20 @@ function setPortraitMode(mode) {
       btnOriginal.classList.remove('bg-transparent', 'text-slate-600', 'dark:text-slate-300');
     }
     showToast(currentLang === 'bn' ? 'মূল ছবি প্রদর্শন করা হচ্ছে' : 'Showing original photograph', 'info');
-  } else if (mode === 'studio') {
-    img.src = 'assets/images/profile-professional.png';
-    if (btnStudio) {
-      btnStudio.classList.add('bg-brand-600', 'text-white');
-      btnStudio.classList.remove('bg-transparent', 'text-slate-600', 'dark:text-slate-300');
-    }
-    showToast(currentLang === 'bn' ? 'স্টুডিও পোর্ট্রেট প্রদর্শিত' : 'Showing studio portrait', 'info');
-  } else {
+  } else if (mode === 'luminous') {
     img.src = 'assets/images/profile-luminous.png';
-    if (btnExecutive) {
-      btnExecutive.classList.add('bg-brand-600', 'text-white');
-      btnExecutive.classList.remove('bg-transparent', 'text-slate-600', 'dark:text-slate-300');
+    if (btnLuminous) {
+      btnLuminous.classList.add('bg-brand-600', 'text-white');
+      btnLuminous.classList.remove('bg-transparent', 'text-slate-600', 'dark:text-slate-300');
     }
-    showToast(currentLang === 'bn' ? 'আলোকোজ্জ্বল হাসিমুখ এক্সিকিউটিভ পোর্ট্রেট প্রদর্শিত' : 'Showing luminous smiling executive portrait', 'info');
+    showToast(currentLang === 'bn' ? 'আলোকোজ্জ্বল স্টুডিও ব্যাকলাইট পোর্ট্রেট' : 'Showing luminous studio backlight portrait', 'info');
+  } else {
+    img.src = 'assets/images/profile-client.jpg';
+    if (btnClient) {
+      btnClient.classList.add('bg-brand-600', 'text-white');
+      btnClient.classList.remove('bg-transparent', 'text-slate-600', 'dark:text-slate-300');
+    }
+    showToast(currentLang === 'bn' ? 'ক্লায়েন্ট পোর্ট্রেট প্রদর্শিত' : 'Showing client portrait', 'info');
   }
 }
 

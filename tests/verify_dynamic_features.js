@@ -150,25 +150,28 @@ async function run() {
   }
   console.log('[PASS] Language switcher dynamically updated content to বাংলা');
 
-  // 5. Test Portrait Switcher
+  // 5. Test Portrait Switcher & Aspect Ratio
   const initialImg = await evaluate('document.getElementById("hero-profile-img").src');
+  if (!initialImg.includes('profile-client.jpg')) throw new Error('Default hero portrait is not profile-client.jpg');
+  console.log('[PASS] Default portrait is client provided image (520x570)');
+
   await evaluate('document.getElementById("btn-portrait-original").click()');
   await new Promise(r => setTimeout(r, 200));
   const originalImg = await evaluate('document.getElementById("hero-profile-img").src');
   if (!originalImg.includes('profile.jpg')) throw new Error('Portrait switcher failed to switch to profile.jpg');
   console.log('[PASS] Portrait switcher switched to original photo');
 
-  await evaluate('document.getElementById("btn-portrait-studio").click()');
-  await new Promise(r => setTimeout(r, 200));
-  const studioImg = await evaluate('document.getElementById("hero-profile-img").src');
-  if (!studioImg.includes('profile-professional.png')) throw new Error('Portrait switcher failed to switch to studio portrait');
-  console.log('[PASS] Portrait switcher switched to studio portrait');
-
-  await evaluate('document.getElementById("btn-portrait-executive").click()');
+  await evaluate('document.getElementById("btn-portrait-luminous").click()');
   await new Promise(r => setTimeout(r, 200));
   const luminousImg = await evaluate('document.getElementById("hero-profile-img").src');
   if (!luminousImg.includes('profile-luminous.png')) throw new Error('Portrait switcher failed to switch to luminous portrait');
-  console.log('[PASS] Portrait switcher switched to smiling luminous executive portrait');
+  console.log('[PASS] Portrait switcher switched to luminous studio backlight portrait');
+
+  await evaluate('document.getElementById("btn-portrait-client").click()');
+  await new Promise(r => setTimeout(r, 200));
+  const clientImg = await evaluate('document.getElementById("hero-profile-img").src');
+  if (!clientImg.includes('profile-client.jpg')) throw new Error('Portrait switcher failed to switch back to client portrait');
+  console.log('[PASS] Portrait switcher switched back to client portrait');
 
   // Capture Screenshot of Bengali state
   const bnScreenshot = await client.send('Page.captureScreenshot', { format: 'png' });

@@ -54,20 +54,17 @@
 - [x] Automated CDP dynamic test suite passed (`tests/verify_dynamic_features.js`)
 
 ### Phase 5: Localhost Developer Environment & Smiling Luminous Portrait (@frontend, @designer)
-- [x] Staged photorealistic executive portrait with radiant backlight, gentle smiling expression, and crisp collar (`assets/images/profile-executive.png`)
-- [x] Integrated 3-way portrait toggle (`Luminous Executive` ⇄ `Studio` ⇄ `Original`)
+- [x] Staged photorealistic executive portrait with radiant backlight, gentle smiling expression, and crisp collar (`assets/images/profile-executive.png`, `assets/images/profile-luminous.png`)
 - [x] Created `package.json` with npm scripts (`start`, `dev`, `serve`, `test`)
 - [x] Created `start.sh` with auto tool detection (Python 3 / Node.js) and executable permissions
 - [x] Created zero-dependency `server.py` with port conflict auto-fallback and graceful shutdown
 - [x] Created zero-dependency `server.js` with port conflict auto-fallback
 - [x] Created comprehensive bilingual `README.md` with localhost execution guide
-- [x] 100% automated test suites verified across all server and asset configurations
 
-### Phase 6: Final Quality Assurance & Localhost Verification (@verifier)
-- [x] Verified zero-dependency `server.py` and `server.js` with port conflict auto-fallback to free ports
-- [x] Verified `start.sh` automatic environment detection and instant launch
-- [x] Verified `npm start`, `npm run dev`, `npm run serve`, and `npm test` scripts
-- [x] Verified all endpoints return HTTP 200 (HTML, CSS, JS, and all portrait images)
-- [x] Verified 3-way portrait mode toggle (`Luminous Executive`, `Studio Portrait`, `Original Photo`)
-- [x] Verified updated test screenshot artifacts
-- [x] Project signed off as 100% production-ready for client delivery and local execution
+### Phase 6: Client Provided 520x570 Portrait Integration (@frontend)
+- [x] Added `assets/images/profile-client.jpg` (520x570 dimensions)
+- [x] Updated Hero portrait container to exact 520/570 aspect ratio (`aspect-[520/570]`, `style="aspect-ratio: 520 / 570;"`)
+- [x] Updated CV thumbnail to match 520/570 aspect ratio
+- [x] Configured `profile-client.jpg` as the default primary portrait across hero and CV
+- [x] Updated 3-way portrait switcher (`Client (520x570)` ⇄ `Luminous Backlight` ⇄ `Original Photo`)
+- [x] Preloaded critical assets and verified 100% test pass rate across all suites

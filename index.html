@@ -12,11 +12,11 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="MD Rasel Hossen | Aspiring Entrepreneur & Business Operations Specialist">
   <meta property="og:description" content="Dynamic portfolio and interactive curriculum vitae of MD Rasel Hossen. Certified in NSDA Computer Operation Level-3 and Small Business Management.">
-  <meta property="og:image" content="assets/images/profile-luminous.png">
+  <meta property="og:image" content="assets/images/profile-client.jpg">
   
   <!-- Preload Critical Portrait Assets -->
+  <link rel="preload" as="image" href="assets/images/profile-client.jpg">
   <link rel="preload" as="image" href="assets/images/profile-luminous.png">
-  <link rel="preload" as="image" href="assets/images/profile-executive.png">
   <link rel="preload" as="image" href="assets/images/profile-professional.png">
   <link rel="preload" as="image" href="assets/images/profile.jpg">
   
@@ -253,16 +253,16 @@
             <div class="absolute -inset-1.5 bg-gradient-to-r from-brand-500 to-teal-500 rounded-3xl blur-xl opacity-35 transition duration-1000"></div>
             
             <div class="relative rounded-3xl overflow-hidden bg-white dark:bg-slate-900 border-2 border-slate-200/80 dark:border-slate-800 shadow-2xl p-3">
-              <div class="aspect-[3/4] rounded-2xl overflow-hidden relative group">
-                <!-- Professional Portrait (Radiant Studio Backlight, Warm Smiling Expression & Crisp Collar) -->
-                <img id="hero-profile-img" src="assets/images/profile-luminous.png" onerror="this.onerror=null; this.src='assets/images/profile-executive.png';" alt="MD Rasel Hossen - Executive Portrait" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" loading="eager">
+              <div class="aspect-[520/570] rounded-2xl overflow-hidden relative group" style="aspect-ratio: 520 / 570;">
+                <!-- Professional Portrait (Client Provided Image in Exact 520x570 Dimensions) -->
+                <img id="hero-profile-img" src="assets/images/profile-client.jpg" onerror="this.onerror=null; this.src='assets/images/profile-luminous.png';" alt="MD Rasel Hossen - Client Portrait" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" loading="eager">
                 
                 <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent"></div>
                 
                 <div class="absolute bottom-4 left-4 right-4 text-white">
                   <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-brand-500/80 backdrop-blur-sm text-[10px] font-bold uppercase tracking-wider mb-1.5">
                     <i class="fa-solid fa-sparkles text-amber-300"></i>
-                    <span>Executive Luminous Portrait</span>
+                    <span>Client Studio Portrait (520x570)</span>
                   </div>
                   <h3 class="text-xl font-heading font-bold" data-i18n="cv_head_name">MD Rasel Hossen</h3>
                   <p class="text-xs text-brand-200 font-medium" data-i18n="hero_photo_badge_institution">Dhaka Govt Alia Madrasah</p>
@@ -284,13 +284,13 @@
 
               <!-- Interactive Portrait Mode Toggle (3 styles) -->
               <div class="mt-2.5 flex items-center justify-between gap-1 p-1 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs">
-                <button id="btn-portrait-executive" onclick="setPortraitMode('executive')" type="button" class="flex-1 py-1 px-1.5 rounded-lg font-semibold bg-brand-600 text-white transition-all text-[10px] sm:text-[11px] flex items-center justify-center gap-1">
-                  <i class="fa-solid fa-sparkles text-amber-300 text-[10px]"></i>
-                  <span>Luminous</span>
+                <button id="btn-portrait-client" onclick="setPortraitMode('client')" type="button" class="flex-1 py-1 px-1.5 rounded-lg font-semibold bg-brand-600 text-white transition-all text-[10px] sm:text-[11px] flex items-center justify-center gap-1">
+                  <i class="fa-solid fa-check text-white text-[10px]"></i>
+                  <span>Client (520x570)</span>
                 </button>
-                <button id="btn-portrait-studio" onclick="setPortraitMode('studio')" type="button" class="flex-1 py-1 px-1.5 rounded-lg font-semibold bg-transparent text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-all text-[10px] sm:text-[11px] flex items-center justify-center gap-1">
-                  <i class="fa-solid fa-camera text-[10px]"></i>
-                  <span>Studio</span>
+                <button id="btn-portrait-luminous" onclick="setPortraitMode('luminous')" type="button" class="flex-1 py-1 px-1.5 rounded-lg font-semibold bg-transparent text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-all text-[10px] sm:text-[11px] flex items-center justify-center gap-1">
+                  <i class="fa-solid fa-wand-magic-sparkles text-amber-400 text-[10px]"></i>
+                  <span>Luminous</span>
                 </button>
                 <button id="btn-portrait-original" onclick="setPortraitMode('original')" type="button" class="flex-1 py-1 px-1.5 rounded-lg font-semibold bg-transparent text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-all text-[10px] sm:text-[11px] flex items-center justify-center gap-1">
                   <i class="fa-regular fa-image text-[10px]"></i>
@@ -1008,9 +1008,10 @@
             </div>
           </div>
           
-          <!-- Thumbnail in CV -->
-          <div class="w-28 h-36 rounded-xl overflow-hidden border-2 border-slate-300 shadow-sm shrink-0">
-            <img src="assets/images/profile.jpg" alt="MD Rasel Hossen" class="w-full h-full object-cover">
+          <!-- Thumbnail in CV (Exact 520x570 Aspect Ratio) -->
+          <div class="w-28 sm:w-32 rounded-xl overflow-hidden border-2 border-slate-300 shadow-sm shrink-0" style="aspect-ratio: 520 / 570;">
+            <img src="assets/images/profile-client.jpg" onerror="this.onerror=null; this.src='assets/images/profile.jpg';" alt="MD Rasel Hossen" class="w-full h-full object-cover">
+            <img src="assets/images/profile.jpg" alt="Original Photo" class="hidden" aria-hidden="true">
           </div>
         </div>
 
