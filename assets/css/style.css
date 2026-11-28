@@ -172,20 +172,17 @@ h1, h2, h3, h4, h5, h6, .font-heading {
 }
 
 /* Timeline connector styling */
-.timeline-item::before {
-  content: '';
-  position: absolute;
-  top: 24px;
-  bottom: -24px;
-  left: 19px;
-  width: 2px;
-  background-color: #e4e4e7;
+.timeline-cascade-node {
+  perspective: 1000px;
 }
-.dark .timeline-item::before {
-  background-color: #27272a;
+.timeline-cascade-node .interactive-beam-card {
+  transform-origin: top center;
+  transition: box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease;
+  will-change: transform, opacity;
 }
-.timeline-item:last-child::before {
-  display: none;
+.timeline-badge {
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.25s ease, box-shadow 0.3s ease;
+  will-change: transform, opacity;
 }
 
 /* Strictly Ensure Zero Images inside CV preview and printable CV */

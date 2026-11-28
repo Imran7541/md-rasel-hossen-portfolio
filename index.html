@@ -597,14 +597,18 @@
       </div>
 
       <!-- Vertical Timeline -->
-      <div class="relative pl-6 sm:pl-10 space-y-8">
+      <div id="timeline-scroll-container" class="relative pl-6 sm:pl-10 space-y-8">
+        <!-- Connecting Progress Line -->
+        <div class="absolute left-1 sm:left-4 top-5 bottom-8 w-1 bg-zinc-200 dark:bg-zinc-800 rounded-full overflow-hidden pointer-events-none">
+          <div id="timeline-scroll-progress" class="w-full bg-gradient-to-b from-brand-500 via-teal-500 to-cyan-500 h-0 transition-all duration-150"></div>
+        </div>
         
         <!-- Timeline Item 1: Honours -->
-        <div class="relative timeline-item pl-8 sm:pl-10 pb-8">
-          <div class="absolute -left-5 sm:-left-6 top-1 w-10 h-10 rounded-full bg-brand-600 text-white flex items-center justify-center font-bold text-sm shadow-md ring-4 ring-white dark:ring-zinc-900">
+        <div class="relative timeline-item timeline-cascade-node pl-8 sm:pl-10 pb-8" data-timeline-index="0">
+          <div class="timeline-badge absolute -left-5 sm:-left-6 top-1 w-10 h-10 rounded-full bg-brand-600 text-white flex items-center justify-center font-bold text-sm shadow-md ring-4 ring-white dark:ring-zinc-900 transition-all duration-300">
             <i class="fa-solid fa-graduation-cap text-base"></i>
           </div>
-          <div class="p-6 rounded-2xl bg-zinc-50 dark:bg-zinc-800/60 border border-zinc-200/80 dark:border-zinc-800 hover:border-brand-500/50 transition-colors">
+          <div class="p-6 rounded-2xl bg-zinc-50 dark:bg-zinc-800/60 border border-zinc-200/80 dark:border-zinc-800 hover:border-brand-500/50 transition-all interactive-beam-card shadow-sm">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
               <span class="px-2.5 py-1 text-xs font-bold rounded-lg bg-brand-100 text-brand-800 dark:bg-brand-950/80 dark:text-brand-300" data-i18n="edu_1_status">
                 Current Program (Ongoing)
@@ -626,11 +630,11 @@
         </div>
 
         <!-- Timeline Item 2: Alim (HSC) -->
-        <div class="relative timeline-item pl-8 sm:pl-10 pb-8">
-          <div class="absolute -left-5 sm:-left-6 top-1 w-10 h-10 rounded-full bg-teal-600 text-white flex items-center justify-center font-bold text-sm shadow-md ring-4 ring-white dark:ring-zinc-900">
+        <div class="relative timeline-item timeline-cascade-node pl-8 sm:pl-10 pb-8" data-timeline-index="1">
+          <div class="timeline-badge absolute -left-5 sm:-left-6 top-1 w-10 h-10 rounded-full bg-teal-600 text-white flex items-center justify-center font-bold text-sm shadow-md ring-4 ring-white dark:ring-zinc-900 transition-all duration-300">
             <i class="fa-solid fa-award text-base"></i>
           </div>
-          <div class="p-6 rounded-2xl bg-zinc-50 dark:bg-zinc-800/60 border border-zinc-200/80 dark:border-zinc-800 hover:border-teal-500/50 transition-colors">
+          <div class="p-6 rounded-2xl bg-zinc-50 dark:bg-zinc-800/60 border border-zinc-200/80 dark:border-zinc-800 hover:border-teal-500/50 transition-all interactive-beam-card shadow-sm">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
               <span class="px-2.5 py-1 text-xs font-bold rounded-lg bg-teal-100 text-teal-800 dark:bg-teal-950/80 dark:text-teal-300" data-i18n="edu_2_status">
                 Result: GPA 4.71 / 5.00
@@ -652,11 +656,11 @@
         </div>
 
         <!-- Timeline Item 3: Dakhil (SSC) -->
-        <div class="relative timeline-item pl-8 sm:pl-10 pb-8">
-          <div class="absolute -left-5 sm:-left-6 top-1 w-10 h-10 rounded-full bg-brand-600 text-white flex items-center justify-center font-bold text-sm shadow-md ring-4 ring-white dark:ring-zinc-900">
+        <div class="relative timeline-item timeline-cascade-node pl-8 sm:pl-10 pb-8" data-timeline-index="2">
+          <div class="timeline-badge absolute -left-5 sm:-left-6 top-1 w-10 h-10 rounded-full bg-brand-600 text-white flex items-center justify-center font-bold text-sm shadow-md ring-4 ring-white dark:ring-zinc-900 transition-all duration-300">
             <i class="fa-solid fa-star text-base"></i>
           </div>
-          <div class="p-6 rounded-2xl bg-zinc-50 dark:bg-zinc-800/60 border border-zinc-200/80 dark:border-zinc-800 hover:border-brand-500/50 transition-colors">
+          <div class="p-6 rounded-2xl bg-zinc-50 dark:bg-zinc-800/60 border border-zinc-200/80 dark:border-zinc-800 hover:border-brand-500/50 transition-all interactive-beam-card shadow-sm">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
               <span class="px-2.5 py-1 text-xs font-bold rounded-lg bg-amber-100 text-amber-800 dark:bg-amber-950/80 dark:text-amber-300 flex items-center gap-1">
                 <i class="fa-solid fa-crown text-amber-500"></i>
@@ -679,11 +683,11 @@
         </div>
 
         <!-- Timeline Item 4: JDC -->
-        <div class="relative timeline-item pl-8 sm:pl-10 pb-8">
-          <div class="absolute -left-5 sm:-left-6 top-1 w-10 h-10 rounded-full bg-zinc-600 text-white flex items-center justify-center font-bold text-sm shadow-md ring-4 ring-white dark:ring-zinc-900">
+        <div class="relative timeline-item timeline-cascade-node pl-8 sm:pl-10 pb-8" data-timeline-index="3">
+          <div class="timeline-badge absolute -left-5 sm:-left-6 top-1 w-10 h-10 rounded-full bg-zinc-600 text-white flex items-center justify-center font-bold text-sm shadow-md ring-4 ring-white dark:ring-zinc-900 transition-all duration-300">
             <i class="fa-solid fa-book-open text-base"></i>
           </div>
-          <div class="p-6 rounded-2xl bg-zinc-50 dark:bg-zinc-800/60 border border-zinc-200/80 dark:border-zinc-800 hover:border-zinc-400 transition-colors">
+          <div class="p-6 rounded-2xl bg-zinc-50 dark:bg-zinc-800/60 border border-zinc-200/80 dark:border-zinc-800 hover:border-zinc-400 transition-all interactive-beam-card shadow-sm">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
               <span class="px-2.5 py-1 text-xs font-bold rounded-lg bg-zinc-200 text-zinc-800 dark:bg-zinc-700 dark:text-zinc-200" data-i18n="edu_4_status">
                 Status: Passed
@@ -705,11 +709,11 @@
         </div>
 
         <!-- Timeline Item 5: PSC -->
-        <div class="relative timeline-item pl-8 sm:pl-10">
-          <div class="absolute -left-5 sm:-left-6 top-1 w-10 h-10 rounded-full bg-brand-700 text-white flex items-center justify-center font-bold text-sm shadow-md ring-4 ring-white dark:ring-zinc-900">
+        <div class="relative timeline-item timeline-cascade-node pl-8 sm:pl-10" data-timeline-index="4">
+          <div class="timeline-badge absolute -left-5 sm:-left-6 top-1 w-10 h-10 rounded-full bg-brand-700 text-white flex items-center justify-center font-bold text-sm shadow-md ring-4 ring-white dark:ring-zinc-900 transition-all duration-300">
             <i class="fa-solid fa-school text-base"></i>
           </div>
-          <div class="p-6 rounded-2xl bg-zinc-50 dark:bg-zinc-800/60 border border-zinc-200/80 dark:border-zinc-800 hover:border-brand-500/50 transition-colors">
+          <div class="p-6 rounded-2xl bg-zinc-50 dark:bg-zinc-800/60 border border-zinc-200/80 dark:border-zinc-800 hover:border-brand-500/50 transition-all interactive-beam-card shadow-sm">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
               <span class="px-2.5 py-1 text-xs font-bold rounded-lg bg-brand-100 text-brand-800 dark:bg-brand-950/80 dark:text-brand-300" data-i18n="edu_5_status">
                 Result: GPA 4.56 / 5.00

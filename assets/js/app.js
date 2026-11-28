@@ -539,6 +539,7 @@ document.addEventListener('DOMContentLoaded', () => {
   setupBackToTop();
   setupSmoothScroll();
   setupInteractiveCards();
+  initTimelineCascadeMotion();
 });
 
 /**
@@ -1088,4 +1089,110 @@ function setupInteractiveCards() {
       setTimeout(() => card.classList.remove('is-active'), 650);
     });
   });
+}
+
+/**
+ * Scroll-Driven Cascading Accordion / Telescoping Timeline Motion
+ * Downscroll: Cards drop down sequentially with spring physics & 3D tilt
+ * Upscroll: Cards retract and tuck back up into one another
+ */
+function initTimelineCascadeMotion() {
+  const container = document.getElementById('timeline-scroll-container');
+  if (!container) return;
+  const items = container.querySelectorAll('.timeline-cascade-node');
+  const progressLine = document.getElementById('timeline-scroll-progress');
+  if (!items.length) return;
+
+  // Check for reduced motion preference
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (prefersReducedMotion) {
+    items.forEach(item => {
+      const card = item.querySelector('.interactive-beam-card');
+      if (card) {
+        card.style.opacity = '1';
+        card.style.transform = 'none';
+      }
+    });
+    if (progressLine) progressLine.style.height = '100%';
+    return;
+  }
+
+  let ticking = false;
+
+  function updateCascade() {
+    const viewportHeight = window.innerHeight;
+    // Dynamic trigger line in lower 78% of viewport
+    const triggerOffset = viewportHeight * 0.82;
+
+    items.forEach((item, idx) => {
+      const card = item.querySelector('.interactive-beam-card');
+      const badge = item.querySelector('.timeline-badge');
+      const itemRect = item.getBoundingClientRect();
+
+      // Calculation of scroll progress:
+      // Distance from trigger line to the item's top
+      const distance = triggerOffset - itemRect.top;
+      const transitionRange = Math.max(120, itemRect.height * 0.7);
+      const rawProgress = Math.max(0, Math.min(1, distance / transitionRange));
+
+      // Smooth spring-like cubic bezier easing
+      const eased = rawProgress < 0.5 
+        ? 4 * rawProgress * rawProgress * rawProgress 
+        : 1 - Math.pow(-2 * rawProgress + 2, 3) / 2;
+
+      if (card) {
+        // As you scroll down: card drops down from -48px to 0px
+        // As you scroll up: card retracts and tucks back up into the card above it
+        const translateY = -48 * (1 - eased);
+        const scale = 0.94 + 0.06 * eased;
+        const opacity = Math.max(0.12, Math.min(1, 0.12 + 0.88 * eased));
+        const rotateX = -6 * (1 - eased);
+
+        card.style.transform = `perspective(1000px) translate3d(0, ${translateY.toFixed(2)}px, 0) scale(${scale.toFixed(3)}) rotateX(${rotateX.toFixed(2)}deg)`;
+        card.style.opacity = opacity.toFixed(3);
+        card.style.willChange = 'transform, opacity';
+      }
+
+      if (badge) {
+        const badgeScale = 0.55 + 0.45 * eased;
+        badge.style.transform = `scale(${badgeScale.toFixed(2)})`;
+        badge.style.opacity = (0.35 + 0.65 * eased).toFixed(2);
+        if (eased > 0.85) {
+          badge.classList.add('ring-brand-500/60', 'shadow-brand-500/50');
+        } else {
+          badge.classList.remove('ring-brand-500/60', 'shadow-brand-500/50');
+        }
+      }
+    });
+
+    // Update connecting vertical animated gradient line
+    if (progressLine && items.length > 0) {
+      const firstItem = items[0].getBoundingClientRect();
+      const lastItem = items[items.length - 1].getBoundingClientRect();
+      const totalSpan = lastItem.top - firstItem.top + lastItem.height * 0.7;
+      const currentScroll = Math.max(0, Math.min(totalSpan, triggerOffset - firstItem.top));
+      const linePercent = Math.min(100, Math.max(0, (currentScroll / totalSpan) * 100));
+      progressLine.style.height = `${linePercent.toFixed(1)}%`;
+    }
+
+    ticking = false;
+  }
+
+  // RAF scroll listener for 120fps hardware acceleration
+  window.addEventListener('scroll', () => {
+    if (!ticking) {
+      window.requestAnimationFrame(updateCascade);
+      ticking = true;
+    }
+  }, { passive: true });
+
+  window.addEventListener('resize', () => {
+    if (!ticking) {
+      window.requestAnimationFrame(updateCascade);
+      ticking = true;
+    }
+  }, { passive: true });
+
+  // Initial trigger on load
+  updateCascade();
 }
