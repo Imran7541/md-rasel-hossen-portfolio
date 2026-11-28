@@ -165,7 +165,7 @@ async function run() {
   }
 
   // Verify critical local assets
-  const checkedAssets = ['style.css', 'app.js', 'profile.jpg', 'profile-professional.png'];
+  const checkedAssets = ['style.css', 'app.js', 'profile-client.jpg'];
   checkedAssets.forEach(asset => {
     const found = networkRequests.find(r => r.url.includes(asset) && r.status === 200);
     if (!found) throw new Error(`Asset ${asset} was not loaded with HTTP 200!`);
